@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-11-28T10:37:30.657Z",
+  "updatedAt": "2026-11-29T10:39:10.021Z",
   "items": [
+    {
+      "id": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
+      "title": "Schneier: Tracking incidents of hacking using AI tools",
+      "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "schneier",
+        "tracking",
+        "incidents",
+        "hacking",
+        "using"
+      ],
+      "foundAt": "2026-11-29T09:47:56.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/OpenSourceAGI",
+      "title": "Open Source AI Tools for Extracting URLs",
+      "url": "https://github.com/OpenSourceAGI",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "source",
+        "tools",
+        "extracting",
+        "urls"
+      ],
+      "foundAt": "2026-11-29T07:05:02.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://calyban.com",
+      "title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "url": "https://calyban.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "appstore",
+        "your",
+        "also",
+        "checks"
+      ],
+      "foundAt": "2026-11-29T05:27:07.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://fleetlayer.ai",
       "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
@@ -100,40 +150,6 @@
         "observation-guided"
       ],
       "foundAt": "2026-11-27T15:07:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://youraitimelines.com",
-      "title": "Show HN: Place AI and math breakthroughs on a timeline vs. Scott Aaronson",
-      "url": "https://youraitimelines.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "place",
-        "math",
-        "breakthroughs",
-        "timeline"
-      ],
-      "foundAt": "2026-11-27T14:28:08.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://hiitbuilder.app",
-      "title": "Show HN: No-equipment workout generator with 3D-to-2D SVG figures",
-      "url": "https://hiitbuilder.app",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "no-equipment",
-        "workout",
-        "generator",
-        "d-to-2d"
-      ],
-      "foundAt": "2026-11-27T13:09:12.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -257,23 +273,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw",
-      "title": "Anthropic Created a Honeypot to Lure AI Agents into Misbehaving",
-      "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "anthropic",
-        "created",
-        "honeypot",
-        "lure",
-        "agents"
-      ],
-      "foundAt": "2026-11-26T07:30:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://talira.ai",
       "title": "Show HN: Talira – Search engine for software, built for AI agents",
       "url": "https://talira.ai",
@@ -354,6 +353,23 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://mailtopdf.top/en",
+      "title": "Show HN: Convert EML/MBOX mailboxes to PDF in the browser, no upload",
+      "url": "https://mailtopdf.top/en",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "convert",
+        "eml",
+        "mbox",
+        "mailboxes"
+      ],
+      "foundAt": "2026-11-18T01:39:06.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://www.aivideototext.org",
       "title": "AI Video to Text – Free Online Video to Text and Audio to Text Converter",
       "url": "https://www.aivideototext.org",
@@ -367,6 +383,40 @@
         "audio"
       ],
       "foundAt": "2026-11-16T14:27:45.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://galleries.artfish.ai/aquarium",
+      "title": "Show HN: AquarIum – pick your favorite (AI-generated) fish tank",
+      "url": "https://galleries.artfish.ai/aquarium",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "aquarium",
+        "pick",
+        "your",
+        "favorite"
+      ],
+      "foundAt": "2026-11-16T01:56:34.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://blog.v0.net/converting-obsolete-sports-tech-into-ai-glasses-part-1",
+      "title": "Hacked 2013 Recon Jet sports glasses into a Linux camera/voice AI assistant",
+      "url": "https://blog.v0.net/converting-obsolete-sports-tech-into-ai-glasses-part-1",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "hacked",
+        "recon",
+        "jet",
+        "sports",
+        "glasses"
+      ],
+      "foundAt": "2026-11-14T19:01:34.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -455,6 +505,22 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://github.com/datalab-to/marker",
+      "title": "Convert PDF to Markdown and JSON",
+      "url": "https://github.com/datalab-to/marker",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "convert",
+        "pdf",
+        "markdown",
+        "json"
+      ],
+      "foundAt": "2026-11-12T07:50:57.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://simplecaseconverter.com",
       "title": "Show HN: Case converter with AP/APA/Chicago/MLA title case",
       "url": "https://simplecaseconverter.com",
@@ -472,87 +538,19 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://riplet.cc",
-      "title": "I made a safe YouTube to MP3 (plus MP4;) converter that's free of ads",
-      "url": "https://riplet.cc",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "made",
-        "safe",
-        "youtube",
-        "mp3",
-        "plus"
-      ],
-      "foundAt": "2026-11-06T17:52:44.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://formatide.com/converter",
-      "title": "Show HN: Formatide – Batch image conversion and collages without uploading",
-      "url": "https://formatide.com/converter",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "formatide",
-        "batch",
-        "image",
-        "conversion"
-      ],
-      "foundAt": "2026-11-05T08:16:02.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://minimax-converter.com",
-      "title": "A Swiss army knife file converter",
-      "url": "https://minimax-converter.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "swiss",
-        "army",
-        "knife",
-        "file",
-        "converter"
-      ],
-      "foundAt": "2026-09-29T09:19:42.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/orkunisitmak/nashi-app",
-      "title": "Nashi: Open-source file converter and editor app with a drag-wheel interaction",
-      "url": "https://github.com/orkunisitmak/nashi-app",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "nashi",
-        "open-source",
-        "file",
-        "converter",
-        "editor"
-      ],
-      "foundAt": "2026-11-01T23:28:02.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://calcolonettostipendio.com",
-      "title": "A free gross-to-net salary calculator for Italy (RAL to netto)",
-      "url": "https://calcolonettostipendio.com",
+      "id": "https://counciltaxcost.co.uk/tools",
+      "title": "Show HN: CouncilTaxCost – 2026/27 UK Council Tax and 1991 HPI Band Calculator",
+      "url": "https://counciltaxcost.co.uk/tools",
       "source": "Hacker News",
       "category": "计算器",
       "keywords": [
-        "free",
-        "gross-to-net",
-        "salary",
-        "calculator",
-        "italy"
+        "show",
+        "counciltaxcost",
+        "council",
+        "tax",
+        "hpi"
       ],
-      "foundAt": "2026-11-27T22:41:04.000Z",
+      "foundAt": "2026-11-29T09:37:27.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -574,6 +572,23 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://pizzapad.web.app",
+      "title": "Show HN: PizzaPad – a pizza dough calculator that adapts to your own bakes",
+      "url": "https://pizzapad.web.app",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "pizzapad",
+        "pizza",
+        "dough",
+        "calculator"
+      ],
+      "foundAt": "2026-11-28T16:50:45.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://www.yourdatingassistant.com/anniversary-calculator",
       "title": "Show HN: Anniversary Calculator",
       "url": "https://www.yourdatingassistant.com/anniversary-calculator",
@@ -585,6 +600,23 @@
         "calculator"
       ],
       "foundAt": "2026-11-25T20:43:25.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://calcolonettostipendio.com",
+      "title": "A free gross-to-net salary calculator for Italy (RAL to netto)",
+      "url": "https://calcolonettostipendio.com",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "free",
+        "gross-to-net",
+        "salary",
+        "calculator",
+        "italy"
+      ],
+      "foundAt": "2026-11-27T22:41:04.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -636,6 +668,23 @@
         "calculator"
       ],
       "foundAt": "2026-11-23T15:06:32.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://saturnsql.com/context-layer",
+      "title": "Show HN: SaturnSQL Context, telling AI tools what the database means",
+      "url": "https://saturnsql.com/context-layer",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "saturnsql",
+        "context",
+        "telling",
+        "tools"
+      ],
+      "foundAt": "2026-11-20T23:31:55.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -721,6 +770,125 @@
         "extraction"
       ],
       "foundAt": "2026-11-13T19:01:32.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://youraitimelines.com",
+      "title": "Show HN: Place AI and math breakthroughs on a timeline vs. Scott Aaronson",
+      "url": "https://youraitimelines.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "place",
+        "math",
+        "breakthroughs",
+        "timeline"
+      ],
+      "foundAt": "2026-11-27T14:28:08.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://hiitbuilder.app",
+      "title": "Show HN: No-equipment workout generator with 3D-to-2D SVG figures",
+      "url": "https://hiitbuilder.app",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "show",
+        "no-equipment",
+        "workout",
+        "generator",
+        "d-to-2d"
+      ],
+      "foundAt": "2026-11-27T13:09:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw",
+      "title": "Anthropic Created a Honeypot to Lure AI Agents into Misbehaving",
+      "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "anthropic",
+        "created",
+        "honeypot",
+        "lure",
+        "agents"
+      ],
+      "foundAt": "2026-11-26T07:30:49.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://riplet.cc",
+      "title": "I made a safe YouTube to MP3 (plus MP4;) converter that's free of ads",
+      "url": "https://riplet.cc",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "made",
+        "safe",
+        "youtube",
+        "mp3",
+        "plus"
+      ],
+      "foundAt": "2026-11-06T17:52:44.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://formatide.com/converter",
+      "title": "Show HN: Formatide – Batch image conversion and collages without uploading",
+      "url": "https://formatide.com/converter",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "formatide",
+        "batch",
+        "image",
+        "conversion"
+      ],
+      "foundAt": "2026-11-05T08:16:02.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://minimax-converter.com",
+      "title": "A Swiss army knife file converter",
+      "url": "https://minimax-converter.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "swiss",
+        "army",
+        "knife",
+        "file",
+        "converter"
+      ],
+      "foundAt": "2026-09-29T09:19:42.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/orkunisitmak/nashi-app",
+      "title": "Nashi: Open-source file converter and editor app with a drag-wheel interaction",
+      "url": "https://github.com/orkunisitmak/nashi-app",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "nashi",
+        "open-source",
+        "file",
+        "converter",
+        "editor"
+      ],
+      "foundAt": "2026-11-01T23:28:02.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -1512,23 +1680,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://saturnsql.com/context-layer",
-      "title": "Show HN: SaturnSQL Context, telling AI tools what the database means",
-      "url": "https://saturnsql.com/context-layer",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "saturnsql",
-        "context",
-        "telling",
-        "tools"
-      ],
-      "foundAt": "2026-11-20T23:31:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://api.github.com/repos/marilyncardoso/suno-ai",
       "title": "suno-ai",
       "url": "https://api.github.com/repos/marilyncardoso/suno-ai",
@@ -1898,40 +2049,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://mailtopdf.top/en",
-      "title": "Show HN: Convert EML/MBOX mailboxes to PDF in the browser, no upload",
-      "url": "https://mailtopdf.top/en",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "convert",
-        "eml",
-        "mbox",
-        "mailboxes"
-      ],
-      "foundAt": "2026-11-18T01:39:06.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://galleries.artfish.ai/aquarium",
-      "title": "Show HN: AquarIum – pick your favorite (AI-generated) fish tank",
-      "url": "https://galleries.artfish.ai/aquarium",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "aquarium",
-        "pick",
-        "your",
-        "favorite"
-      ],
-      "foundAt": "2026-11-16T01:56:34.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://www.youtube.com/watch",
       "title": "Lego Analog calculator (BDP) [video]",
       "url": "https://www.youtube.com/watch",
@@ -1945,39 +2062,6 @@
         "video"
       ],
       "foundAt": "2026-10-03T12:07:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://blog.v0.net/converting-obsolete-sports-tech-into-ai-glasses-part-1",
-      "title": "Hacked 2013 Recon Jet sports glasses into a Linux camera/voice AI assistant",
-      "url": "https://blog.v0.net/converting-obsolete-sports-tech-into-ai-glasses-part-1",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "hacked",
-        "recon",
-        "jet",
-        "sports",
-        "glasses"
-      ],
-      "foundAt": "2026-11-14T19:01:34.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/datalab-to/marker",
-      "title": "Convert PDF to Markdown and JSON",
-      "url": "https://github.com/datalab-to/marker",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "convert",
-        "pdf",
-        "markdown",
-        "json"
-      ],
-      "foundAt": "2026-11-12T07:50:57.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2374,89 +2458,6 @@
         "camping"
       ],
       "foundAt": "2026-11-02T07:25:50.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://disposable.xify.kr/en",
-      "title": "Show HN: Disposable – Share small AI-made tools so others can rebuild them",
-      "url": "https://disposable.xify.kr/en",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "disposable",
-        "share",
-        "small",
-        "ai-made"
-      ],
-      "foundAt": "2026-11-19T03:02:34.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://orthosetter.com",
-      "title": "Show HN: A deterministic typesetting tool for Orthodox Music",
-      "url": "https://orthosetter.com",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "deterministic",
-        "typesetting",
-        "tool",
-        "orthodox"
-      ],
-      "foundAt": "2026-11-18T18:34:51.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://assess.poh.org",
-      "title": "Show HN: Can an AI Agent Bypass Your Website Security?",
-      "url": "https://assess.poh.org",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "can",
-        "agent",
-        "bypass",
-        "your"
-      ],
-      "foundAt": "2026-11-18T16:40:57.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/taoeffect/dez",
-      "title": "Show HN: Dez – plaintext open source AI multimedia studio",
-      "url": "https://github.com/taoeffect/dez",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "dez",
-        "plaintext",
-        "source",
-        "multimedia"
-      ],
-      "foundAt": "2026-11-18T16:01:28.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.modulos.ai/tools/chief-ai-officer",
-      "title": "Chief AI Officer Game",
-      "url": "https://www.modulos.ai/tools/chief-ai-officer",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "chief",
-        "officer",
-        "game"
-      ],
-      "foundAt": "2026-11-18T15:46:00.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
