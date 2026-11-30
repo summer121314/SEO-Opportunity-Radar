@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-11-29T10:39:10.021Z",
+  "updatedAt": "2026-11-30T11:52:31.411Z",
   "items": [
+    {
+      "id": "https://keen.cloud",
+      "title": "Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)",
+      "url": "https://keen.cloud",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "show",
+        "keen",
+        "key",
+        "evidence",
+        "engine"
+      ],
+      "foundAt": "2026-11-30T05:17:44.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
       "title": "Schneier: Tracking incidents of hacking using AI tools",
@@ -290,6 +307,23 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://github.com/insanai/sibuna",
+      "title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
+      "url": "https://github.com/insanai/sibuna",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "sibuna",
+        "foss",
+        "easy",
+        "clustered"
+      ],
+      "foundAt": "2026-11-30T03:26:08.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://play.google.com/store/apps/details",
       "title": "Age Calculator",
       "url": "https://play.google.com/store/apps/details",
@@ -404,6 +438,23 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://www.youtube.com/watch",
+      "title": "Lego Analog calculator (BDP) [video]",
+      "url": "https://www.youtube.com/watch",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "lego",
+        "analog",
+        "calculator",
+        "bdp",
+        "video"
+      ],
+      "foundAt": "2026-10-03T12:07:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://blog.v0.net/converting-obsolete-sports-tech-into-ai-glasses-part-1",
       "title": "Hacked 2013 Recon Jet sports glasses into a Linux camera/voice AI assistant",
       "url": "https://blog.v0.net/converting-obsolete-sports-tech-into-ai-glasses-part-1",
@@ -471,69 +522,36 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://kahei.app",
-      "title": "I built an offline camera currency converter it's free lifetime if grab it now",
-      "url": "https://kahei.app",
+      "id": "https://solederlego8-a11y.github.io/fers",
+      "title": "Show HN: FERS Annuity Calculator – sick-leave conversion using OPM's Chart 2",
+      "url": "https://solederlego8-a11y.github.io/fers",
       "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "built",
-        "offline",
-        "camera",
-        "currency",
-        "converter"
-      ],
-      "foundAt": "2026-11-13T21:21:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://convertflow.cc",
-      "title": "ConvertFlow – All-in-One Video, Audio and Image Converter",
-      "url": "https://convertflow.cc",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "convertflow",
-        "all-in-one",
-        "video",
-        "audio",
-        "image"
-      ],
-      "foundAt": "2026-11-13T07:27:30.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/datalab-to/marker",
-      "title": "Convert PDF to Markdown and JSON",
-      "url": "https://github.com/datalab-to/marker",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "convert",
-        "pdf",
-        "markdown",
-        "json"
-      ],
-      "foundAt": "2026-11-12T07:50:57.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://simplecaseconverter.com",
-      "title": "Show HN: Case converter with AP/APA/Chicago/MLA title case",
-      "url": "https://simplecaseconverter.com",
-      "source": "Hacker News",
-      "category": "文件工具",
+      "category": "计算器",
       "keywords": [
         "show",
-        "case",
-        "converter",
-        "apa",
-        "chicago"
+        "fers",
+        "annuity",
+        "calculator",
+        "sick-leave"
       ],
-      "foundAt": "2026-11-10T05:33:29.000Z",
+      "foundAt": "2026-11-30T09:13:34.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://migrate.rztech.web.id",
+      "title": "Show HN: Zapier/Make vs. self-hosted n8n cost calculator",
+      "url": "https://migrate.rztech.web.id",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "zapier",
+        "make",
+        "self-hosted",
+        "n8n"
+      ],
+      "foundAt": "2026-11-29T14:04:15.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -551,23 +569,6 @@
         "hpi"
       ],
       "foundAt": "2026-11-29T09:37:27.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "may",
-        "soon",
-        "change",
-        "what",
-        "means"
-      ],
-      "foundAt": "2026-11-26T14:24:03.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -672,23 +673,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://saturnsql.com/context-layer",
-      "title": "Show HN: SaturnSQL Context, telling AI tools what the database means",
-      "url": "https://saturnsql.com/context-layer",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "saturnsql",
-        "context",
-        "telling",
-        "tools"
-      ],
-      "foundAt": "2026-11-20T23:31:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://github.com/gabrielmfern/forbear",
       "title": "Show HN: Forbear - React-style native UI in C; a calculator in 3.6MB, 10MB RAM",
       "url": "https://github.com/gabrielmfern/forbear",
@@ -770,125 +754,6 @@
         "extraction"
       ],
       "foundAt": "2026-11-13T19:01:32.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://youraitimelines.com",
-      "title": "Show HN: Place AI and math breakthroughs on a timeline vs. Scott Aaronson",
-      "url": "https://youraitimelines.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "place",
-        "math",
-        "breakthroughs",
-        "timeline"
-      ],
-      "foundAt": "2026-11-27T14:28:08.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://hiitbuilder.app",
-      "title": "Show HN: No-equipment workout generator with 3D-to-2D SVG figures",
-      "url": "https://hiitbuilder.app",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "no-equipment",
-        "workout",
-        "generator",
-        "d-to-2d"
-      ],
-      "foundAt": "2026-11-27T13:09:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw",
-      "title": "Anthropic Created a Honeypot to Lure AI Agents into Misbehaving",
-      "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "anthropic",
-        "created",
-        "honeypot",
-        "lure",
-        "agents"
-      ],
-      "foundAt": "2026-11-26T07:30:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://riplet.cc",
-      "title": "I made a safe YouTube to MP3 (plus MP4;) converter that's free of ads",
-      "url": "https://riplet.cc",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "made",
-        "safe",
-        "youtube",
-        "mp3",
-        "plus"
-      ],
-      "foundAt": "2026-11-06T17:52:44.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://formatide.com/converter",
-      "title": "Show HN: Formatide – Batch image conversion and collages without uploading",
-      "url": "https://formatide.com/converter",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "formatide",
-        "batch",
-        "image",
-        "conversion"
-      ],
-      "foundAt": "2026-11-05T08:16:02.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://minimax-converter.com",
-      "title": "A Swiss army knife file converter",
-      "url": "https://minimax-converter.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "swiss",
-        "army",
-        "knife",
-        "file",
-        "converter"
-      ],
-      "foundAt": "2026-09-29T09:19:42.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/orkunisitmak/nashi-app",
-      "title": "Nashi: Open-source file converter and editor app with a drag-wheel interaction",
-      "url": "https://github.com/orkunisitmak/nashi-app",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "nashi",
-        "open-source",
-        "file",
-        "converter",
-        "editor"
-      ],
-      "foundAt": "2026-11-01T23:28:02.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -1042,6 +907,252 @@
         "states"
       ],
       "foundAt": "2026-11-09T13:43:28.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/Nest5599/windows-pdf-editor",
+      "title": "windows-pdf-editor",
+      "url": "https://api.github.com/repos/Nest5599/windows-pdf-editor",
+      "source": "GitHub",
+      "category": "文件工具",
+      "keywords": [
+        "windows-pdf-editor"
+      ],
+      "foundAt": "2026-11-29T09:07:47.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/saadhall941/mem-ai-labs",
+      "title": "mem-ai-labs",
+      "url": "https://api.github.com/repos/saadhall941/mem-ai-labs",
+      "source": "GitHub",
+      "category": "AI工具",
+      "keywords": [
+        "mem-ai-labs"
+      ],
+      "foundAt": "2026-11-28T14:35:25.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://kahei.app",
+      "title": "I built an offline camera currency converter it's free lifetime if grab it now",
+      "url": "https://kahei.app",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "built",
+        "offline",
+        "camera",
+        "currency",
+        "converter"
+      ],
+      "foundAt": "2026-11-13T21:21:49.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://convertflow.cc",
+      "title": "ConvertFlow – All-in-One Video, Audio and Image Converter",
+      "url": "https://convertflow.cc",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "convertflow",
+        "all-in-one",
+        "video",
+        "audio",
+        "image"
+      ],
+      "foundAt": "2026-11-13T07:27:30.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/datalab-to/marker",
+      "title": "Convert PDF to Markdown and JSON",
+      "url": "https://github.com/datalab-to/marker",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "convert",
+        "pdf",
+        "markdown",
+        "json"
+      ],
+      "foundAt": "2026-11-12T07:50:57.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://simplecaseconverter.com",
+      "title": "Show HN: Case converter with AP/APA/Chicago/MLA title case",
+      "url": "https://simplecaseconverter.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "case",
+        "converter",
+        "apa",
+        "chicago"
+      ],
+      "foundAt": "2026-11-10T05:33:29.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
+      "title": "AI may soon change what it means to be a theoretical physicist",
+      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "may",
+        "soon",
+        "change",
+        "what",
+        "means"
+      ],
+      "foundAt": "2026-11-26T14:24:03.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://saturnsql.com/context-layer",
+      "title": "Show HN: SaturnSQL Context, telling AI tools what the database means",
+      "url": "https://saturnsql.com/context-layer",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "saturnsql",
+        "context",
+        "telling",
+        "tools"
+      ],
+      "foundAt": "2026-11-20T23:31:55.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://youraitimelines.com",
+      "title": "Show HN: Place AI and math breakthroughs on a timeline vs. Scott Aaronson",
+      "url": "https://youraitimelines.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "place",
+        "math",
+        "breakthroughs",
+        "timeline"
+      ],
+      "foundAt": "2026-11-27T14:28:08.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://hiitbuilder.app",
+      "title": "Show HN: No-equipment workout generator with 3D-to-2D SVG figures",
+      "url": "https://hiitbuilder.app",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "show",
+        "no-equipment",
+        "workout",
+        "generator",
+        "d-to-2d"
+      ],
+      "foundAt": "2026-11-27T13:09:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw",
+      "title": "Anthropic Created a Honeypot to Lure AI Agents into Misbehaving",
+      "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "anthropic",
+        "created",
+        "honeypot",
+        "lure",
+        "agents"
+      ],
+      "foundAt": "2026-11-26T07:30:49.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://riplet.cc",
+      "title": "I made a safe YouTube to MP3 (plus MP4;) converter that's free of ads",
+      "url": "https://riplet.cc",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "made",
+        "safe",
+        "youtube",
+        "mp3",
+        "plus"
+      ],
+      "foundAt": "2026-11-06T17:52:44.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://formatide.com/converter",
+      "title": "Show HN: Formatide – Batch image conversion and collages without uploading",
+      "url": "https://formatide.com/converter",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "formatide",
+        "batch",
+        "image",
+        "conversion"
+      ],
+      "foundAt": "2026-11-05T08:16:02.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://minimax-converter.com",
+      "title": "A Swiss army knife file converter",
+      "url": "https://minimax-converter.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "swiss",
+        "army",
+        "knife",
+        "file",
+        "converter"
+      ],
+      "foundAt": "2026-09-29T09:19:42.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/orkunisitmak/nashi-app",
+      "title": "Nashi: Open-source file converter and editor app with a drag-wheel interaction",
+      "url": "https://github.com/orkunisitmak/nashi-app",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "nashi",
+        "open-source",
+        "file",
+        "converter",
+        "editor"
+      ],
+      "foundAt": "2026-11-01T23:28:02.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2049,23 +2160,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.youtube.com/watch",
-      "title": "Lego Analog calculator (BDP) [video]",
-      "url": "https://www.youtube.com/watch",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "lego",
-        "analog",
-        "calculator",
-        "bdp",
-        "video"
-      ],
-      "foundAt": "2026-10-03T12:07:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://github.com/hubzoid/hubzoid",
       "title": "Show HN: Hubzoid – Turns a folder of Markdown into an AI agent your team can use",
       "url": "https://github.com/hubzoid/hubzoid",
@@ -2362,103 +2456,6 @@
       ],
       "foundAt": "2026-11-21T15:49:42.000Z",
       "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.astralcodexten.com/p/the-ai-forecasting-agenda",
-      "title": "The AI Forecasting Agenda",
-      "url": "https://www.astralcodexten.com/p/the-ai-forecasting-agenda",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "forecasting",
-        "agenda"
-      ],
-      "foundAt": "2026-11-20T16:21:41.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/samir-sarwar/samir-vllm/blob/main/InferenceFromScratch.pdf",
-      "title": "Show HN: AI Inference for Beginners: 6 hours of video and 85 pages of notes [pdf]",
-      "url": "https://github.com/samir-sarwar/samir-vllm/blob/main/InferenceFromScratch.pdf",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "inference",
-        "beginners",
-        "hours",
-        "video"
-      ],
-      "foundAt": "2026-11-20T14:39:15.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://interconnected.org/home/2026/11/20/flex",
-      "title": "Cool Flex AI Bro",
-      "url": "https://interconnected.org/home/2026/11/20/flex",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "cool",
-        "flex",
-        "bro"
-      ],
-      "foundAt": "2026-11-20T10:10:39.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://lecturetobook.com",
-      "title": "Show HN: Convert recorded class lectures into PDF/eBooks",
-      "url": "https://lecturetobook.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "convert",
-        "recorded",
-        "class",
-        "lectures"
-      ],
-      "foundAt": "2026-11-06T00:52:05.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://techfuelhq.com/tools/transfer-time-calculator",
-      "title": "Transfer-time calculator with network efficiency and disk-speed bottlenecks",
-      "url": "https://techfuelhq.com/tools/transfer-time-calculator",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "transfer-time",
-        "calculator",
-        "network",
-        "efficiency",
-        "disk-speed"
-      ],
-      "foundAt": "2026-11-02T19:47:20.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://camppowercalc.com/en/calculator/battery-runtime",
-      "title": "Show HN: A battery runtime calculator for camping and off-grid loads",
-      "url": "https://camppowercalc.com/en/calculator/battery-runtime",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "battery",
-        "runtime",
-        "calculator",
-        "camping"
-      ],
-      "foundAt": "2026-11-02T07:25:50.000Z",
-      "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
   ],
