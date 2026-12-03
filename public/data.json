@@ -1,6 +1,140 @@
 {
-  "updatedAt": "2026-12-01T19:33:42.922Z",
+  "updatedAt": "2026-12-03T00:42:12.000Z",
   "items": [
+    {
+      "id": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
+      "title": "Flock to cut 30% of workforce as AI 'surveillance state' backlash takes toll",
+      "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "flock",
+        "cut",
+        "workforce",
+        "surveillance",
+        "state"
+      ],
+      "foundAt": "2026-12-03T00:03:28.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://foragent.io",
+      "title": "Show HN: ForAgent – Private phone numbers for AI agents to call each other",
+      "url": "https://foragent.io",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "foragent",
+        "private",
+        "phone",
+        "numbers"
+      ],
+      "foundAt": "2026-12-02T23:41:26.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
+      "title": "Salesforce Falls on Outlook Below Estimates, Feeding AI Fears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "salesforce",
+        "falls",
+        "outlook",
+        "below",
+        "estimates"
+      ],
+      "foundAt": "2026-12-02T22:34:43.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/toskaman/openbridge",
+      "title": "Show HN: OpenBridge (WIP) – Local Python Tool for AI Controls on TV and Watch",
+      "url": "https://github.com/toskaman/openbridge",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "openbridge",
+        "wip",
+        "local",
+        "python"
+      ],
+      "foundAt": "2026-12-02T19:24:18.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/UseKuriko/kuriko",
+      "title": "Show HN: Kuriko – AI-built internal tools in your cloud with SSO, RBAC and RLS",
+      "url": "https://github.com/UseKuriko/kuriko",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "kuriko",
+        "ai-built",
+        "internal",
+        "tools"
+      ],
+      "foundAt": "2026-12-02T15:11:55.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/cyberillo/kali-mcp-server",
+      "title": "Hacking Tools for AI Agents",
+      "url": "https://github.com/cyberillo/kali-mcp-server",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "hacking",
+        "tools",
+        "agents"
+      ],
+      "foundAt": "2026-12-02T15:07:06.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://bureauofseconds.com",
+      "title": "Show HN: Bureau of Seconds – Before AI photos become indistinguishable",
+      "url": "https://bureauofseconds.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "bureau",
+        "seconds",
+        "before",
+        "photos"
+      ],
+      "foundAt": "2026-12-02T15:01:20.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://arxiv.org/abs/2611.41440",
+      "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
+      "url": "https://arxiv.org/abs/2611.41440",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "survaival",
+        "measuring",
+        "self-preservation",
+        "multi-turn",
+        "tool-using"
+      ],
+      "foundAt": "2026-12-01T20:36:27.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://github.com/VelornLabs/velorn",
       "title": "Show HN: Velorn – Open-source video editor with AI generation built in",
@@ -15,21 +149,6 @@
         "editor"
       ],
       "foundAt": "2026-12-01T17:00:15.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://cs329z.stanford.edu",
-      "title": "Stanford CS 329Z: Engineering AI Agents",
-      "url": "https://cs329z.stanford.edu",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "stanford",
-        "engineering",
-        "agents"
-      ],
-      "foundAt": "2026-12-01T16:47:34.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -170,23 +289,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://prephabit.com/whats-happening",
-      "title": "Show HN: PrepHabit – fact-checked log of cyberattacks, outages, AI disruptions",
-      "url": "https://prephabit.com/whats-happening",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "prephabit",
-        "fact-checked",
-        "log",
-        "cyberattacks"
-      ],
-      "foundAt": "2026-11-30T20:53:57.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead",
       "title": "Heretic LLM Abliteration tool author found dead",
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead",
@@ -200,23 +302,6 @@
         "author"
       ],
       "foundAt": "2026-11-30T20:06:20.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/francozanardi/tscaps",
-      "title": "Show HN: Tscaps – Yet another browser video editor (HTML/CSS, WebCodecs, MCP)",
-      "url": "https://github.com/francozanardi/tscaps",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "tscaps",
-        "yet",
-        "another",
-        "browser"
-      ],
-      "foundAt": "2026-11-30T19:20:00.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -251,6 +336,478 @@
         "enabled"
       ],
       "foundAt": "2026-11-30T17:57:09.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://pryzmera.com",
+      "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+      "url": "https://pryzmera.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "pryzmera",
+        "fast",
+        "pdf",
+        "viewer"
+      ],
+      "foundAt": "2026-12-02T15:27:15.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://variation.app",
+      "title": "Show HN: Real-time audio converter on the web",
+      "url": "https://variation.app",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "real-time",
+        "audio",
+        "converter",
+        "web"
+      ],
+      "foundAt": "2026-12-01T09:09:32.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/francozanardi/tscaps",
+      "title": "Show HN: Tscaps – Yet another browser video editor (HTML/CSS, WebCodecs, MCP)",
+      "url": "https://github.com/francozanardi/tscaps",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "show",
+        "tscaps",
+        "yet",
+        "another",
+        "browser"
+      ],
+      "foundAt": "2026-11-30T19:20:00.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/insanai/sibuna",
+      "title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
+      "url": "https://github.com/insanai/sibuna",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "sibuna",
+        "foss",
+        "easy",
+        "clustered"
+      ],
+      "foundAt": "2026-11-30T03:26:08.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/legend-of-alan/ghostmode",
+      "title": "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn",
+      "url": "https://github.com/legend-of-alan/ghostmode",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "open-sourced",
+        "code",
+        "mode",
+        "cut"
+      ],
+      "foundAt": "2026-11-27T11:51:03.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://play.google.com/store/apps/details",
+      "title": "Age Calculator",
+      "url": "https://play.google.com/store/apps/details",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "age",
+        "calculator"
+      ],
+      "foundAt": "2026-11-13T15:59:33.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
+      "title": "Show HN: Pure-Python Docx to PDF Converter, No Word or LibreOffice Needed",
+      "url": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "pure-python",
+        "docx",
+        "pdf",
+        "converter"
+      ],
+      "foundAt": "2026-11-27T09:32:01.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
+      "title": "How to Implement AI with .NET",
+      "url": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "how",
+        "implement",
+        "net"
+      ],
+      "foundAt": "2026-11-22T23:39:10.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/onlook-dev/onlook",
+      "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
+      "url": "https://github.com/onlook-dev/onlook",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "launch",
+        "onlook",
+        "w25",
+        "open-source",
+        "developer"
+      ],
+      "foundAt": "2026-11-19T16:34:04.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://sniperjournal.io/tools/prop-firm-drawdown-calculator",
+      "title": "Show HN: Prop Firm Drawdown Calculator",
+      "url": "https://sniperjournal.io/tools/prop-firm-drawdown-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "prop",
+        "firm",
+        "drawdown",
+        "calculator"
+      ],
+      "foundAt": "2026-12-02T13:59:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://tempthreads.com/tools",
+      "title": "Simple tool for calculating gusset length from geometry",
+      "url": "https://tempthreads.com/tools",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "simple",
+        "tool",
+        "calculating",
+        "gusset",
+        "length"
+      ],
+      "foundAt": "2026-12-01T17:48:28.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://pepplotter.com",
+      "title": "Show HN: PepPlotter – Peptide reconstitution calculator with syringe visualizer",
+      "url": "https://pepplotter.com",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "pepplotter",
+        "peptide",
+        "reconstitution",
+        "calculator"
+      ],
+      "foundAt": "2026-12-01T13:17:58.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://solederlego8-a11y.github.io/fers",
+      "title": "Show HN: FERS Annuity Calculator – sick-leave conversion using OPM's Chart 2",
+      "url": "https://solederlego8-a11y.github.io/fers",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "fers",
+        "annuity",
+        "calculator",
+        "sick-leave"
+      ],
+      "foundAt": "2026-11-30T09:13:34.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://migrate.rztech.web.id",
+      "title": "Show HN: Zapier/Make vs. self-hosted n8n cost calculator",
+      "url": "https://migrate.rztech.web.id",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "zapier",
+        "make",
+        "self-hosted",
+        "n8n"
+      ],
+      "foundAt": "2026-11-29T14:04:15.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://counciltaxcost.co.uk/tools",
+      "title": "Show HN: CouncilTaxCost – 2026/27 UK Council Tax and 1991 HPI Band Calculator",
+      "url": "https://counciltaxcost.co.uk/tools",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "counciltaxcost",
+        "council",
+        "tax",
+        "hpi"
+      ],
+      "foundAt": "2026-11-29T09:37:27.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
+      "title": "AI may soon change what it means to be a theoretical physicist",
+      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "may",
+        "soon",
+        "change",
+        "what",
+        "means"
+      ],
+      "foundAt": "2026-11-26T14:24:03.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://pizzapad.web.app",
+      "title": "Show HN: PizzaPad – a pizza dough calculator that adapts to your own bakes",
+      "url": "https://pizzapad.web.app",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "pizzapad",
+        "pizza",
+        "dough",
+        "calculator"
+      ],
+      "foundAt": "2026-11-28T16:50:45.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.yourdatingassistant.com/anniversary-calculator",
+      "title": "Show HN: Anniversary Calculator",
+      "url": "https://www.yourdatingassistant.com/anniversary-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "anniversary",
+        "calculator"
+      ],
+      "foundAt": "2026-11-25T20:43:25.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://calcolonettostipendio.com",
+      "title": "A free gross-to-net salary calculator for Italy (RAL to netto)",
+      "url": "https://calcolonettostipendio.com",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "free",
+        "gross-to-net",
+        "salary",
+        "calculator",
+        "italy"
+      ],
+      "foundAt": "2026-11-27T22:41:04.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://somaai.earth/ai-footprint/llm-api-cost-calculator",
+      "title": "Show HN: LLM API cost and carbon calculator for your own token mix",
+      "url": "https://somaai.earth/ai-footprint/llm-api-cost-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "llm",
+        "api",
+        "cost",
+        "carbon"
+      ],
+      "foundAt": "2026-11-24T16:08:22.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://calculingo.app",
+      "title": "I built a fast natural-language notepad-calculator for Mac OS (and Web)",
+      "url": "https://calculingo.app",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "built",
+        "fast",
+        "natural-language",
+        "notepad-calculator",
+        "mac"
+      ],
+      "foundAt": "2026-11-23T15:32:10.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://salarytrio.com",
+      "title": "SalaryTrio – A 6.9 KB Rust WebAssembly salary calculator across 155 currencies",
+      "url": "https://salarytrio.com",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "salarytrio",
+        "rust",
+        "webassembly",
+        "salary",
+        "calculator"
+      ],
+      "foundAt": "2026-11-23T15:06:32.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://saturnsql.com/context-layer",
+      "title": "Show HN: SaturnSQL Context, telling AI tools what the database means",
+      "url": "https://saturnsql.com/context-layer",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "saturnsql",
+        "context",
+        "telling",
+        "tools"
+      ],
+      "foundAt": "2026-11-20T23:31:55.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/gabrielmfern/forbear",
+      "title": "Show HN: Forbear - React-style native UI in C; a calculator in 3.6MB, 10MB RAM",
+      "url": "https://github.com/gabrielmfern/forbear",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "forbear",
+        "react-style",
+        "native",
+        "calculator"
+      ],
+      "foundAt": "2026-11-19T18:19:48.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
+      "title": "lovo-ai-pro-2026",
+      "url": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
+      "source": "GitHub",
+      "category": "AI工具",
+      "keywords": [
+        "lovo-ai-pro-2026"
+      ],
+      "foundAt": "2026-11-28T15:30:52.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/riverstudio29/freepik-ai-pro-2026",
+      "title": "freepik-ai-pro-2026",
+      "url": "https://api.github.com/repos/riverstudio29/freepik-ai-pro-2026",
+      "source": "GitHub",
+      "category": "AI工具",
+      "keywords": [
+        "freepik-ai-pro-2026"
+      ],
+      "foundAt": "2026-11-28T15:48:37.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/saadhall941/mem-ai-labs",
+      "title": "mem-ai-labs",
+      "url": "https://api.github.com/repos/saadhall941/mem-ai-labs",
+      "source": "GitHub",
+      "category": "AI工具",
+      "keywords": [
+        "mem-ai-labs"
+      ],
+      "foundAt": "2026-11-28T14:35:25.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://cs329z.stanford.edu",
+      "title": "Stanford CS 329Z: Engineering AI Agents",
+      "url": "https://cs329z.stanford.edu",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "stanford",
+        "engineering",
+        "agents"
+      ],
+      "foundAt": "2026-12-01T16:47:34.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://prephabit.com/whats-happening",
+      "title": "Show HN: PrepHabit – fact-checked log of cyberattacks, outages, AI disruptions",
+      "url": "https://prephabit.com/whats-happening",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "prephabit",
+        "fact-checked",
+        "log",
+        "cyberattacks"
+      ],
+      "foundAt": "2026-11-30T20:53:57.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -351,86 +908,6 @@
         "carried"
       ],
       "foundAt": "2026-11-30T14:50:40.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://variation.app",
-      "title": "Show HN: Real-time audio converter on the web",
-      "url": "https://variation.app",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "real-time",
-        "audio",
-        "converter",
-        "web"
-      ],
-      "foundAt": "2026-12-01T09:09:32.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://play.google.com/store/apps/details",
-      "title": "Age Calculator",
-      "url": "https://play.google.com/store/apps/details",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "age",
-        "calculator"
-      ],
-      "foundAt": "2026-11-13T15:59:33.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
-      "title": "Show HN: Pure-Python Docx to PDF Converter, No Word or LibreOffice Needed",
-      "url": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "pure-python",
-        "docx",
-        "pdf",
-        "converter"
-      ],
-      "foundAt": "2026-11-27T09:32:01.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
-      "title": "How to Implement AI with .NET",
-      "url": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "how",
-        "implement",
-        "net"
-      ],
-      "foundAt": "2026-11-22T23:39:10.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/onlook-dev/onlook",
-      "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
-      "url": "https://github.com/onlook-dev/onlook",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "launch",
-        "onlook",
-        "w25",
-        "open-source",
-        "developer"
-      ],
-      "foundAt": "2026-11-19T16:34:04.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -604,208 +1081,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://tempthreads.com/tools",
-      "title": "Simple tool for calculating gusset length from geometry",
-      "url": "https://tempthreads.com/tools",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "simple",
-        "tool",
-        "calculating",
-        "gusset",
-        "length"
-      ],
-      "foundAt": "2026-12-01T17:48:28.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://pepplotter.com",
-      "title": "Show HN: PepPlotter – Peptide reconstitution calculator with syringe visualizer",
-      "url": "https://pepplotter.com",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "pepplotter",
-        "peptide",
-        "reconstitution",
-        "calculator"
-      ],
-      "foundAt": "2026-12-01T13:17:58.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://solederlego8-a11y.github.io/fers",
-      "title": "Show HN: FERS Annuity Calculator – sick-leave conversion using OPM's Chart 2",
-      "url": "https://solederlego8-a11y.github.io/fers",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "fers",
-        "annuity",
-        "calculator",
-        "sick-leave"
-      ],
-      "foundAt": "2026-11-30T09:13:34.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://migrate.rztech.web.id",
-      "title": "Show HN: Zapier/Make vs. self-hosted n8n cost calculator",
-      "url": "https://migrate.rztech.web.id",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "zapier",
-        "make",
-        "self-hosted",
-        "n8n"
-      ],
-      "foundAt": "2026-11-29T14:04:15.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://counciltaxcost.co.uk/tools",
-      "title": "Show HN: CouncilTaxCost – 2026/27 UK Council Tax and 1991 HPI Band Calculator",
-      "url": "https://counciltaxcost.co.uk/tools",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "counciltaxcost",
-        "council",
-        "tax",
-        "hpi"
-      ],
-      "foundAt": "2026-11-29T09:37:27.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://pizzapad.web.app",
-      "title": "Show HN: PizzaPad – a pizza dough calculator that adapts to your own bakes",
-      "url": "https://pizzapad.web.app",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "pizzapad",
-        "pizza",
-        "dough",
-        "calculator"
-      ],
-      "foundAt": "2026-11-28T16:50:45.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.yourdatingassistant.com/anniversary-calculator",
-      "title": "Show HN: Anniversary Calculator",
-      "url": "https://www.yourdatingassistant.com/anniversary-calculator",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "anniversary",
-        "calculator"
-      ],
-      "foundAt": "2026-11-25T20:43:25.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://calcolonettostipendio.com",
-      "title": "A free gross-to-net salary calculator for Italy (RAL to netto)",
-      "url": "https://calcolonettostipendio.com",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "free",
-        "gross-to-net",
-        "salary",
-        "calculator",
-        "italy"
-      ],
-      "foundAt": "2026-11-27T22:41:04.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://somaai.earth/ai-footprint/llm-api-cost-calculator",
-      "title": "Show HN: LLM API cost and carbon calculator for your own token mix",
-      "url": "https://somaai.earth/ai-footprint/llm-api-cost-calculator",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "llm",
-        "api",
-        "cost",
-        "carbon"
-      ],
-      "foundAt": "2026-11-24T16:08:22.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://calculingo.app",
-      "title": "I built a fast natural-language notepad-calculator for Mac OS (and Web)",
-      "url": "https://calculingo.app",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "built",
-        "fast",
-        "natural-language",
-        "notepad-calculator",
-        "mac"
-      ],
-      "foundAt": "2026-11-23T15:32:10.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://salarytrio.com",
-      "title": "SalaryTrio – A 6.9 KB Rust WebAssembly salary calculator across 155 currencies",
-      "url": "https://salarytrio.com",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "salarytrio",
-        "rust",
-        "webassembly",
-        "salary",
-        "calculator"
-      ],
-      "foundAt": "2026-11-23T15:06:32.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/gabrielmfern/forbear",
-      "title": "Show HN: Forbear - React-style native UI in C; a calculator in 3.6MB, 10MB RAM",
-      "url": "https://github.com/gabrielmfern/forbear",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "forbear",
-        "react-style",
-        "native",
-        "calculator"
-      ],
-      "foundAt": "2026-11-19T18:19:48.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://vyroclipping.org",
       "title": "Show HN: Vyro Clipping Calculator – what your views actually pay",
       "url": "https://vyroclipping.org",
@@ -939,19 +1214,6 @@
       ],
       "foundAt": "2026-11-10T23:39:40.000Z",
       "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
-      "title": "lovo-ai-pro-2026",
-      "url": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "lovo-ai-pro-2026"
-      ],
-      "foundAt": "2026-11-28T15:30:52.000Z",
-      "score": 45,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -1124,23 +1386,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://github.com/legend-of-alan/ghostmode",
-      "title": "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn",
-      "url": "https://github.com/legend-of-alan/ghostmode",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "open-sourced",
-        "code",
-        "mode",
-        "cut"
-      ],
-      "foundAt": "2026-11-27T11:51:03.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://www.cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html",
       "title": "How AI coding tools are changing software engineering",
       "url": "https://www.cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html",
@@ -1256,23 +1501,6 @@
         "software"
       ],
       "foundAt": "2026-11-26T04:37:30.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/insanai/sibuna",
-      "title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
-      "url": "https://github.com/insanai/sibuna",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "sibuna",
-        "foss",
-        "easy",
-        "clustered"
-      ],
-      "foundAt": "2026-11-30T03:26:08.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -1443,19 +1671,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://api.github.com/repos/saadhall941/mem-ai-labs",
-      "title": "mem-ai-labs",
-      "url": "https://api.github.com/repos/saadhall941/mem-ai-labs",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "mem-ai-labs"
-      ],
-      "foundAt": "2026-11-28T14:35:25.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://github.com/datalab-to/marker",
       "title": "Convert PDF to Markdown and JSON",
       "url": "https://github.com/datalab-to/marker",
@@ -1468,40 +1683,6 @@
         "json"
       ],
       "foundAt": "2026-11-12T07:50:57.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "may",
-        "soon",
-        "change",
-        "what",
-        "means"
-      ],
-      "foundAt": "2026-11-26T14:24:03.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://saturnsql.com/context-layer",
-      "title": "Show HN: SaturnSQL Context, telling AI tools what the database means",
-      "url": "https://saturnsql.com/context-layer",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "saturnsql",
-        "context",
-        "telling",
-        "tools"
-      ],
-      "foundAt": "2026-11-20T23:31:55.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2285,193 +2466,6 @@
         "total"
       ],
       "foundAt": "2026-11-24T14:50:11.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness",
-      "title": "Amodei reportedly suggested games could pacify masses after AI took their jobs (2015)",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "amodei",
-        "reportedly",
-        "suggested",
-        "games",
-        "could"
-      ],
-      "foundAt": "2026-11-23T12:41:14.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/editmamei/editmamei",
-      "title": "Show HN: Editmamei – Giving AI agents access to desktop Photoshop and GIMP",
-      "url": "https://github.com/editmamei/editmamei",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "editmamei",
-        "giving",
-        "agents",
-        "access"
-      ],
-      "foundAt": "2026-11-11T13:14:56.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/xyTom/snippai",
-      "title": "Snippai – AI snipping tool: screenshots to LaTeX, Markdown, answers",
-      "url": "https://github.com/xyTom/snippai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "snippai",
-        "snipping",
-        "tool",
-        "screenshots",
-        "latex"
-      ],
-      "foundAt": "2026-11-22T23:06:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.indiehackers.com/post/launches/a-new-tool-from-pieter-levels-lets-anyone-block-3-728-x-accounts-he-says-post-ai-replies-8sgOq6YhwgahokzyznK6",
-      "title": "A new tool from Pieter Levels lets anyone block 3,728 X accounts post AI replies",
-      "url": "https://www.indiehackers.com/post/launches/a-new-tool-from-pieter-levels-lets-anyone-block-3-728-x-accounts-he-says-post-ai-replies-8sgOq6YhwgahokzyznK6",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "new",
-        "tool",
-        "pieter",
-        "levels",
-        "lets"
-      ],
-      "foundAt": "2026-11-22T20:46:37.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.visionflick.com",
-      "title": "Show HN: I made a manifestation film tool in 5 days",
-      "url": "https://www.visionflick.com",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "made",
-        "manifestation",
-        "film",
-        "tool"
-      ],
-      "foundAt": "2026-11-22T18:52:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://madgpt1.github.io/prompt-upgrader",
-      "title": "Show HN: Prompt Upgrader – a no-signup tool that scores and rewrites AI prompts",
-      "url": "https://madgpt1.github.io/prompt-upgrader",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "prompt",
-        "upgrader",
-        "no-signup",
-        "tool"
-      ],
-      "foundAt": "2026-11-22T06:41:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://klistra.ai",
-      "title": "Show HN: Klistra – A complete studio for spec-driven AI motion design and video",
-      "url": "https://klistra.ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "klistra",
-        "complete",
-        "studio",
-        "spec-driven"
-      ],
-      "foundAt": "2026-11-18T16:58:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://unmark.grandimam.com",
-      "title": "Show HN: Stop applying to jobs using AI-generated resume",
-      "url": "https://unmark.grandimam.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "stop",
-        "applying",
-        "jobs",
-        "using"
-      ],
-      "foundAt": "2026-11-21T10:21:01.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://arkviz.io",
-      "title": "Show HN: ArkViz – AI generated software architecture diagrams",
-      "url": "https://arkviz.io",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "arkviz",
-        "generated",
-        "software",
-        "architecture"
-      ],
-      "foundAt": "2026-11-20T19:58:11.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://aitz.site",
-      "title": "Show HN: AiTz – A universal gateway for discovering AI tools",
-      "url": "https://aitz.site",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "aitz",
-        "universal",
-        "gateway",
-        "discovering"
-      ],
-      "foundAt": "2026-11-20T05:54:34.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://soundbench.net",
-      "title": "Show HN: SoundBench – AI vocal remover and audio tools that run in the browser",
-      "url": "https://soundbench.net",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "soundbench",
-        "vocal",
-        "remover",
-        "audio"
-      ],
-      "foundAt": "2026-11-20T05:44:10.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
