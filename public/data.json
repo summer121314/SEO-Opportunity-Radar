@@ -1,6 +1,88 @@
 {
-  "updatedAt": "2026-12-03T00:42:12.000Z",
+  "updatedAt": "2026-12-04T03:19:58.414Z",
   "items": [
+    {
+      "id": "https://www.deepcutnews.com/p/from-brisbane-to-brimbank-israeli",
+      "title": "From Brisbane to Brimbank – Israeli AI in operation at public swimming pools",
+      "url": "https://www.deepcutnews.com/p/from-brisbane-to-brimbank-israeli",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "brisbane",
+        "brimbank",
+        "israeli",
+        "operation",
+        "public"
+      ],
+      "foundAt": "2026-12-03T23:45:38.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort",
+      "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "try",
+        "pillowfort",
+        "experimental",
+        "game",
+        "creation"
+      ],
+      "foundAt": "2026-12-03T18:21:24.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.aikeyboard.in",
+      "title": "Show HN: AI Keyboard",
+      "url": "https://www.aikeyboard.in",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "keyboard"
+      ],
+      "foundAt": "2026-12-03T14:14:23.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://octonous.com",
+      "title": "Octonous: AI workflows across the tools we use",
+      "url": "https://octonous.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "octonous",
+        "workflows",
+        "across",
+        "tools",
+        "use"
+      ],
+      "foundAt": "2026-12-03T13:07:55.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://heyatom.ai",
+      "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+      "url": "https://heyatom.ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "heyatom",
+        "turning",
+        "coding",
+        "agent"
+      ],
+      "foundAt": "2026-12-03T01:53:54.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
       "title": "Flock to cut 30% of workforce as AI 'surveillance state' backlash takes toll",
@@ -119,223 +201,19 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://arxiv.org/abs/2611.41440",
-      "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
-      "url": "https://arxiv.org/abs/2611.41440",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "survaival",
-        "measuring",
-        "self-preservation",
-        "multi-turn",
-        "tool-using"
-      ],
-      "foundAt": "2026-12-01T20:36:27.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/VelornLabs/velorn",
-      "title": "Show HN: Velorn – Open-source video editor with AI generation built in",
-      "url": "https://github.com/VelornLabs/velorn",
+      "id": "https://visualci.com",
+      "title": "Show HN: VisualCI – Visual regression and snapshot testing for AI agents",
+      "url": "https://visualci.com",
       "source": "Hacker News",
       "category": "AI工具",
       "keywords": [
         "show",
-        "velorn",
-        "open-source",
-        "video",
-        "editor"
+        "visualci",
+        "visual",
+        "regression",
+        "snapshot"
       ],
-      "foundAt": "2026-12-01T17:00:15.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://swb.one",
-      "title": "Show HN: SwB, an open source switchboard for AI agents in their own apps",
-      "url": "https://swb.one",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "swb",
-        "source",
-        "switchboard",
-        "agents"
-      ],
-      "foundAt": "2026-12-01T15:47:30.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.everydev.ai/tools/codra",
-      "title": "Codra: Self-hosted AI code review for GitHub pull requests",
-      "url": "https://www.everydev.ai/tools/codra",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "codra",
-        "self-hosted",
-        "code",
-        "review",
-        "pull"
-      ],
-      "foundAt": "2026-12-01T15:43:38.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://apps.apple.com/us/app/elfclean-dev-cache-cleaner/id6819001057",
-      "title": "Show HN: ElfClean, a sandboxed Mac cleaner for AI tool junk that reads .git",
-      "url": "https://apps.apple.com/us/app/elfclean-dev-cache-cleaner/id6819001057",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "elfclean",
-        "sandboxed",
-        "mac",
-        "cleaner"
-      ],
-      "foundAt": "2026-12-01T13:07:19.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/ai-agenticlife/canary",
-      "title": "Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs)",
-      "url": "https://github.com/ai-agenticlife/canary",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "giving",
-        "llm",
-        "agent",
-        "tools",
-        "instead"
-      ],
-      "foundAt": "2026-12-01T13:01:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://prspktvs.github.io/helios9-demo",
-      "title": "Don't blame the AI for the accident. Blame its tools",
-      "url": "https://prspktvs.github.io/helios9-demo",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "don",
-        "blame",
-        "accident",
-        "its",
-        "tools"
-      ],
-      "foundAt": "2026-12-01T11:47:31.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://weidev.nl/blog/deterministic-tools-with-probabilistic-interfaces",
-      "title": "Deterministic tools with probabilistic interfaces are the future of AI",
-      "url": "https://weidev.nl/blog/deterministic-tools-with-probabilistic-interfaces",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "deterministic",
-        "tools",
-        "probabilistic",
-        "interfaces",
-        "are"
-      ],
-      "foundAt": "2026-11-30T23:32:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-      "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-      "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "college",
-        "board",
-        "says",
-        "hackers",
-        "used"
-      ],
-      "foundAt": "2026-11-30T23:14:00.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech",
-      "title": "Meta, TikTok, EU sponsoring AI tools to detect anti-Israel speech",
-      "url": "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "meta",
-        "tiktok",
-        "sponsoring",
-        "tools",
-        "detect"
-      ],
-      "foundAt": "2026-11-30T20:57:51.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead",
-      "title": "Heretic LLM Abliteration tool author found dead",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "heretic",
-        "llm",
-        "abliteration",
-        "tool",
-        "author"
-      ],
-      "foundAt": "2026-11-30T20:06:20.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/vicotrbb/cubebot",
-      "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
-      "url": "https://github.com/vicotrbb/cubebot",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "cubebot",
-        "self-hosted",
-        "agents",
-        "their"
-      ],
-      "foundAt": "2026-11-30T19:19:16.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham",
-      "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools'",
-      "url": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "cyberattack",
-        "welfare",
-        "ministry",
-        "was",
-        "enabled"
-      ],
-      "foundAt": "2026-11-30T17:57:09.000Z",
+      "foundAt": "2026-12-02T06:59:19.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -387,23 +265,6 @@
         "browser"
       ],
       "foundAt": "2026-11-30T19:20:00.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/insanai/sibuna",
-      "title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
-      "url": "https://github.com/insanai/sibuna",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "sibuna",
-        "foss",
-        "easy",
-        "clustered"
-      ],
-      "foundAt": "2026-11-30T03:26:08.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -484,6 +345,141 @@
         "developer"
       ],
       "foundAt": "2026-11-19T16:34:04.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.aivideototext.org",
+      "title": "AI Video to Text – Free Online Video to Text and Audio to Text Converter",
+      "url": "https://www.aivideototext.org",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "video",
+        "text",
+        "free",
+        "online",
+        "audio"
+      ],
+      "foundAt": "2026-11-16T14:27:45.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
+      "title": "Score Perfect to MusicXML Converter",
+      "url": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "score",
+        "perfect",
+        "musicxml",
+        "converter"
+      ],
+      "foundAt": "2026-11-14T14:17:51.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://structurify.io/en/playground",
+      "title": "Show HN: Xdoc – High-fidelity Offline PPTX viewer and pdf converter",
+      "url": "https://structurify.io/en/playground",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "xdoc",
+        "high-fidelity",
+        "offline",
+        "pptx"
+      ],
+      "foundAt": "2026-11-14T00:44:58.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://twitter.com/mathewpregasen/status/2121356951682752809",
+      "title": "Show HN: 1:1 Webflow to Claude Code converter",
+      "url": "https://twitter.com/mathewpregasen/status/2121356951682752809",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "webflow",
+        "claude",
+        "code",
+        "converter"
+      ],
+      "foundAt": "2026-11-13T21:44:19.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://kahei.app",
+      "title": "I built an offline camera currency converter it's free lifetime if grab it now",
+      "url": "https://kahei.app",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "built",
+        "offline",
+        "camera",
+        "currency",
+        "converter"
+      ],
+      "foundAt": "2026-11-13T21:21:49.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://convertflow.cc",
+      "title": "ConvertFlow – All-in-One Video, Audio and Image Converter",
+      "url": "https://convertflow.cc",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "convertflow",
+        "all-in-one",
+        "video",
+        "audio",
+        "image"
+      ],
+      "foundAt": "2026-11-13T07:27:30.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://simplecaseconverter.com",
+      "title": "Show HN: Case converter with AP/APA/Chicago/MLA title case",
+      "url": "https://simplecaseconverter.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "case",
+        "converter",
+        "apa",
+        "chicago"
+      ],
+      "foundAt": "2026-11-10T05:33:29.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://calculator.fatlosstimeline.workers.dev",
+      "title": "Fat loss calculator based on the Hall dynamic model (no sign-up, no tracking)",
+      "url": "https://calculator.fatlosstimeline.workers.dev",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "fat",
+        "loss",
+        "calculator",
+        "based",
+        "hall"
+      ],
+      "foundAt": "2026-12-03T14:19:42.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -724,23 +720,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://github.com/gabrielmfern/forbear",
-      "title": "Show HN: Forbear - React-style native UI in C; a calculator in 3.6MB, 10MB RAM",
-      "url": "https://github.com/gabrielmfern/forbear",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "forbear",
-        "react-style",
-        "native",
-        "calculator"
-      ],
-      "foundAt": "2026-11-19T18:19:48.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
       "title": "lovo-ai-pro-2026",
       "url": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
@@ -764,6 +743,261 @@
       ],
       "foundAt": "2026-11-28T15:48:37.000Z",
       "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://arxiv.org/abs/2611.41440",
+      "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
+      "url": "https://arxiv.org/abs/2611.41440",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "survaival",
+        "measuring",
+        "self-preservation",
+        "multi-turn",
+        "tool-using"
+      ],
+      "foundAt": "2026-12-01T20:36:27.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/VelornLabs/velorn",
+      "title": "Show HN: Velorn – Open-source video editor with AI generation built in",
+      "url": "https://github.com/VelornLabs/velorn",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "velorn",
+        "open-source",
+        "video",
+        "editor"
+      ],
+      "foundAt": "2026-12-01T17:00:15.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://swb.one",
+      "title": "Show HN: SwB, an open source switchboard for AI agents in their own apps",
+      "url": "https://swb.one",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "swb",
+        "source",
+        "switchboard",
+        "agents"
+      ],
+      "foundAt": "2026-12-01T15:47:30.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.everydev.ai/tools/codra",
+      "title": "Codra: Self-hosted AI code review for GitHub pull requests",
+      "url": "https://www.everydev.ai/tools/codra",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "codra",
+        "self-hosted",
+        "code",
+        "review",
+        "pull"
+      ],
+      "foundAt": "2026-12-01T15:43:38.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://apps.apple.com/us/app/elfclean-dev-cache-cleaner/id6819001057",
+      "title": "Show HN: ElfClean, a sandboxed Mac cleaner for AI tool junk that reads .git",
+      "url": "https://apps.apple.com/us/app/elfclean-dev-cache-cleaner/id6819001057",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "elfclean",
+        "sandboxed",
+        "mac",
+        "cleaner"
+      ],
+      "foundAt": "2026-12-01T13:07:19.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/ai-agenticlife/canary",
+      "title": "Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs)",
+      "url": "https://github.com/ai-agenticlife/canary",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "giving",
+        "llm",
+        "agent",
+        "tools",
+        "instead"
+      ],
+      "foundAt": "2026-12-01T13:01:49.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://prspktvs.github.io/helios9-demo",
+      "title": "Don't blame the AI for the accident. Blame its tools",
+      "url": "https://prspktvs.github.io/helios9-demo",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "don",
+        "blame",
+        "accident",
+        "its",
+        "tools"
+      ],
+      "foundAt": "2026-12-01T11:47:31.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://weidev.nl/blog/deterministic-tools-with-probabilistic-interfaces",
+      "title": "Deterministic tools with probabilistic interfaces are the future of AI",
+      "url": "https://weidev.nl/blog/deterministic-tools-with-probabilistic-interfaces",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "deterministic",
+        "tools",
+        "probabilistic",
+        "interfaces",
+        "are"
+      ],
+      "foundAt": "2026-11-30T23:32:49.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+      "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+      "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "college",
+        "board",
+        "says",
+        "hackers",
+        "used"
+      ],
+      "foundAt": "2026-11-30T23:14:00.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech",
+      "title": "Meta, TikTok, EU sponsoring AI tools to detect anti-Israel speech",
+      "url": "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "meta",
+        "tiktok",
+        "sponsoring",
+        "tools",
+        "detect"
+      ],
+      "foundAt": "2026-11-30T20:57:51.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead",
+      "title": "Heretic LLM Abliteration tool author found dead",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "heretic",
+        "llm",
+        "abliteration",
+        "tool",
+        "author"
+      ],
+      "foundAt": "2026-11-30T20:06:20.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/vicotrbb/cubebot",
+      "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
+      "url": "https://github.com/vicotrbb/cubebot",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "cubebot",
+        "self-hosted",
+        "agents",
+        "their"
+      ],
+      "foundAt": "2026-11-30T19:19:16.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham",
+      "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools'",
+      "url": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "cyberattack",
+        "welfare",
+        "ministry",
+        "was",
+        "enabled"
+      ],
+      "foundAt": "2026-11-30T17:57:09.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/insanai/sibuna",
+      "title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
+      "url": "https://github.com/insanai/sibuna",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "sibuna",
+        "foss",
+        "easy",
+        "clustered"
+      ],
+      "foundAt": "2026-11-30T03:26:08.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/gabrielmfern/forbear",
+      "title": "Show HN: Forbear - React-style native UI in C; a calculator in 3.6MB, 10MB RAM",
+      "url": "https://github.com/gabrielmfern/forbear",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "forbear",
+        "react-style",
+        "native",
+        "calculator"
+      ],
+      "foundAt": "2026-11-19T18:19:48.000Z",
+      "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -908,124 +1142,6 @@
         "carried"
       ],
       "foundAt": "2026-11-30T14:50:40.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.aivideototext.org",
-      "title": "AI Video to Text – Free Online Video to Text and Audio to Text Converter",
-      "url": "https://www.aivideototext.org",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "video",
-        "text",
-        "free",
-        "online",
-        "audio"
-      ],
-      "foundAt": "2026-11-16T14:27:45.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
-      "title": "Score Perfect to MusicXML Converter",
-      "url": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "score",
-        "perfect",
-        "musicxml",
-        "converter"
-      ],
-      "foundAt": "2026-11-14T14:17:51.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://structurify.io/en/playground",
-      "title": "Show HN: Xdoc – High-fidelity Offline PPTX viewer and pdf converter",
-      "url": "https://structurify.io/en/playground",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "xdoc",
-        "high-fidelity",
-        "offline",
-        "pptx"
-      ],
-      "foundAt": "2026-11-14T00:44:58.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://twitter.com/mathewpregasen/status/2121356951682752809",
-      "title": "Show HN: 1:1 Webflow to Claude Code converter",
-      "url": "https://twitter.com/mathewpregasen/status/2121356951682752809",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "webflow",
-        "claude",
-        "code",
-        "converter"
-      ],
-      "foundAt": "2026-11-13T21:44:19.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://kahei.app",
-      "title": "I built an offline camera currency converter it's free lifetime if grab it now",
-      "url": "https://kahei.app",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "built",
-        "offline",
-        "camera",
-        "currency",
-        "converter"
-      ],
-      "foundAt": "2026-11-13T21:21:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://convertflow.cc",
-      "title": "ConvertFlow – All-in-One Video, Audio and Image Converter",
-      "url": "https://convertflow.cc",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "convertflow",
-        "all-in-one",
-        "video",
-        "audio",
-        "image"
-      ],
-      "foundAt": "2026-11-13T07:27:30.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://simplecaseconverter.com",
-      "title": "Show HN: Case converter with AP/APA/Chicago/MLA title case",
-      "url": "https://simplecaseconverter.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "case",
-        "converter",
-        "apa",
-        "chicago"
-      ],
-      "foundAt": "2026-11-10T05:33:29.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2351,121 +2467,6 @@
         "converter"
       ],
       "foundAt": "2026-10-25T15:51:34.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://nouploadconverter.com",
-      "title": "NoUploadConverter – In-browser file converter running 100% in RAM",
-      "url": "https://nouploadconverter.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "nouploadconverter",
-        "in-browser",
-        "file",
-        "converter",
-        "running"
-      ],
-      "foundAt": "2026-10-25T15:05:37.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/yeabat8tcap/glm-5.3-flash-tensorfold",
-      "title": "GLM-5.3-Flash TensorFold Pipeline and Converter",
-      "url": "https://github.com/yeabat8tcap/glm-5.3-flash-tensorfold",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "glm-5",
-        "flash",
-        "tensorfold",
-        "pipeline",
-        "converter"
-      ],
-      "foundAt": "2026-10-18T16:58:57.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/marilyncardoso/suno-ai",
-      "title": "suno-ai",
-      "url": "https://api.github.com/repos/marilyncardoso/suno-ai",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "suno-ai"
-      ],
-      "foundAt": "2026-11-24T11:55:21.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
-      "title": "AI employees sound alarm: models too powerful to ever release",
-      "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "employees",
-        "sound",
-        "alarm",
-        "models",
-        "too"
-      ],
-      "foundAt": "2026-11-25T01:37:38.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.natesilver.net/p/ai-is-moving-way-too-fast",
-      "title": "AI is moving way too fast (Nate Silver)",
-      "url": "https://www.natesilver.net/p/ai-is-moving-way-too-fast",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "moving",
-        "way",
-        "too",
-        "fast",
-        "nate"
-      ],
-      "foundAt": "2026-11-24T22:31:37.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://joonoo.art/create-comic",
-      "title": "Show HN: Keeping faces and features consistent across 24 AI-driven comic pages",
-      "url": "https://joonoo.art/create-comic",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "keeping",
-        "faces",
-        "features",
-        "consistent"
-      ],
-      "foundAt": "2026-11-24T17:53:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://twitter.com/rsa/status/2125227949163180409",
-      "title": "Tidal removes all AI songs (29M total / 80k per day)",
-      "url": "https://twitter.com/rsa/status/2125227949163180409",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "tidal",
-        "removes",
-        "all",
-        "songs",
-        "total"
-      ],
-      "foundAt": "2026-11-24T14:50:11.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
