@@ -1,20 +1,105 @@
 {
-  "updatedAt": "2026-12-04T03:19:58.414Z",
+  "updatedAt": "2026-12-05T10:54:25.645Z",
   "items": [
     {
-      "id": "https://www.deepcutnews.com/p/from-brisbane-to-brimbank-israeli",
-      "title": "From Brisbane to Brimbank – Israeli AI in operation at public swimming pools",
-      "url": "https://www.deepcutnews.com/p/from-brisbane-to-brimbank-israeli",
+      "id": "https://github.com/akadeepesh/contextzip",
+      "title": "Show HN: I've built contextzip, a tool to package codebase for a free AI chat",
+      "url": "https://github.com/akadeepesh/contextzip",
       "source": "Hacker News",
       "category": "AI工具",
       "keywords": [
-        "brisbane",
-        "brimbank",
-        "israeli",
-        "operation",
-        "public"
+        "show",
+        "built",
+        "contextzip",
+        "tool",
+        "package"
       ],
-      "foundAt": "2026-12-03T23:45:38.000Z",
+      "foundAt": "2026-12-05T08:19:10.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://vektormemory.com/blog/ai-coding-agents-2027",
+      "title": "AI coding agents in 2027: market report on 40 tools",
+      "url": "https://vektormemory.com/blog/ai-coding-agents-2027",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "coding",
+        "agents",
+        "market",
+        "report",
+        "tools"
+      ],
+      "foundAt": "2026-12-05T02:12:01.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://offlaneai.com",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "tools",
+        "run",
+        "browser",
+        "via"
+      ],
+      "foundAt": "2026-12-04T20:58:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://today.ucsd.edu/story/new-ai-powered-tool-aims-to-support-professional-fact-checkers",
+      "title": "New AI-Powered Tool Aims to Support Professional Fact-Checkers",
+      "url": "https://today.ucsd.edu/story/new-ai-powered-tool-aims-to-support-professional-fact-checkers",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "new",
+        "ai-powered",
+        "tool",
+        "aims",
+        "support"
+      ],
+      "foundAt": "2026-12-04T19:44:09.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.summagraph.com/best-ai-infographic-generators",
+      "title": "Show HN: We fed 1 article into 8 AI infographic tools – raw outputs",
+      "url": "https://www.summagraph.com/best-ai-infographic-generators",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "fed",
+        "article",
+        "into",
+        "infographic"
+      ],
+      "foundAt": "2026-12-04T16:07:34.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.padar.ai",
+      "title": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
+      "url": "https://www.padar.ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "padar",
+        "multiplayer",
+        "workspace",
+        "agentic"
+      ],
+      "foundAt": "2026-12-04T11:16:33.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -84,140 +169,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
-      "title": "Flock to cut 30% of workforce as AI 'surveillance state' backlash takes toll",
-      "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "flock",
-        "cut",
-        "workforce",
-        "surveillance",
-        "state"
-      ],
-      "foundAt": "2026-12-03T00:03:28.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://foragent.io",
-      "title": "Show HN: ForAgent – Private phone numbers for AI agents to call each other",
-      "url": "https://foragent.io",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "foragent",
-        "private",
-        "phone",
-        "numbers"
-      ],
-      "foundAt": "2026-12-02T23:41:26.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
-      "title": "Salesforce Falls on Outlook Below Estimates, Feeding AI Fears",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "salesforce",
-        "falls",
-        "outlook",
-        "below",
-        "estimates"
-      ],
-      "foundAt": "2026-12-02T22:34:43.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/toskaman/openbridge",
-      "title": "Show HN: OpenBridge (WIP) – Local Python Tool for AI Controls on TV and Watch",
-      "url": "https://github.com/toskaman/openbridge",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "openbridge",
-        "wip",
-        "local",
-        "python"
-      ],
-      "foundAt": "2026-12-02T19:24:18.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/UseKuriko/kuriko",
-      "title": "Show HN: Kuriko – AI-built internal tools in your cloud with SSO, RBAC and RLS",
-      "url": "https://github.com/UseKuriko/kuriko",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "kuriko",
-        "ai-built",
-        "internal",
-        "tools"
-      ],
-      "foundAt": "2026-12-02T15:11:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/cyberillo/kali-mcp-server",
-      "title": "Hacking Tools for AI Agents",
-      "url": "https://github.com/cyberillo/kali-mcp-server",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "hacking",
-        "tools",
-        "agents"
-      ],
-      "foundAt": "2026-12-02T15:07:06.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://bureauofseconds.com",
-      "title": "Show HN: Bureau of Seconds – Before AI photos become indistinguishable",
-      "url": "https://bureauofseconds.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "bureau",
-        "seconds",
-        "before",
-        "photos"
-      ],
-      "foundAt": "2026-12-02T15:01:20.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://visualci.com",
-      "title": "Show HN: VisualCI – Visual regression and snapshot testing for AI agents",
-      "url": "https://visualci.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "visualci",
-        "visual",
-        "regression",
-        "snapshot"
-      ],
-      "foundAt": "2026-12-02T06:59:19.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://pryzmera.com",
       "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
       "url": "https://pryzmera.com",
@@ -265,6 +216,23 @@
         "browser"
       ],
       "foundAt": "2026-11-30T19:20:00.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/insanai/sibuna",
+      "title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
+      "url": "https://github.com/insanai/sibuna",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "sibuna",
+        "foss",
+        "easy",
+        "clustered"
+      ],
+      "foundAt": "2026-11-30T03:26:08.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -349,120 +317,19 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.aivideototext.org",
-      "title": "AI Video to Text – Free Online Video to Text and Audio to Text Converter",
-      "url": "https://www.aivideototext.org",
+      "id": "https://martechpricing.com/tools/email-tco-calculator",
+      "title": "Show HN: 12-Month Email Marketing TCO Calculator (list growth and tier jumps)",
+      "url": "https://martechpricing.com/tools/email-tco-calculator",
       "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "video",
-        "text",
-        "free",
-        "online",
-        "audio"
-      ],
-      "foundAt": "2026-11-16T14:27:45.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
-      "title": "Score Perfect to MusicXML Converter",
-      "url": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "score",
-        "perfect",
-        "musicxml",
-        "converter"
-      ],
-      "foundAt": "2026-11-14T14:17:51.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://structurify.io/en/playground",
-      "title": "Show HN: Xdoc – High-fidelity Offline PPTX viewer and pdf converter",
-      "url": "https://structurify.io/en/playground",
-      "source": "Hacker News",
-      "category": "文件工具",
+      "category": "计算器",
       "keywords": [
         "show",
-        "xdoc",
-        "high-fidelity",
-        "offline",
-        "pptx"
+        "month",
+        "email",
+        "marketing",
+        "tco"
       ],
-      "foundAt": "2026-11-14T00:44:58.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://twitter.com/mathewpregasen/status/2121356951682752809",
-      "title": "Show HN: 1:1 Webflow to Claude Code converter",
-      "url": "https://twitter.com/mathewpregasen/status/2121356951682752809",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "webflow",
-        "claude",
-        "code",
-        "converter"
-      ],
-      "foundAt": "2026-11-13T21:44:19.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://kahei.app",
-      "title": "I built an offline camera currency converter it's free lifetime if grab it now",
-      "url": "https://kahei.app",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "built",
-        "offline",
-        "camera",
-        "currency",
-        "converter"
-      ],
-      "foundAt": "2026-11-13T21:21:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://convertflow.cc",
-      "title": "ConvertFlow – All-in-One Video, Audio and Image Converter",
-      "url": "https://convertflow.cc",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "convertflow",
-        "all-in-one",
-        "video",
-        "audio",
-        "image"
-      ],
-      "foundAt": "2026-11-13T07:27:30.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://simplecaseconverter.com",
-      "title": "Show HN: Case converter with AP/APA/Chicago/MLA title case",
-      "url": "https://simplecaseconverter.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "case",
-        "converter",
-        "apa",
-        "chicago"
-      ],
-      "foundAt": "2026-11-10T05:33:29.000Z",
+      "foundAt": "2026-12-04T13:45:03.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -703,23 +570,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://saturnsql.com/context-layer",
-      "title": "Show HN: SaturnSQL Context, telling AI tools what the database means",
-      "url": "https://saturnsql.com/context-layer",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "saturnsql",
-        "context",
-        "telling",
-        "tools"
-      ],
-      "foundAt": "2026-11-20T23:31:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
       "title": "lovo-ai-pro-2026",
       "url": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
@@ -743,6 +593,292 @@
       ],
       "foundAt": "2026-11-28T15:48:37.000Z",
       "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.deepcutnews.com/p/from-brisbane-to-brimbank-israeli",
+      "title": "From Brisbane to Brimbank – Israeli AI in operation at public swimming pools",
+      "url": "https://www.deepcutnews.com/p/from-brisbane-to-brimbank-israeli",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "brisbane",
+        "brimbank",
+        "israeli",
+        "operation",
+        "public"
+      ],
+      "foundAt": "2026-12-03T23:45:38.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
+      "title": "Flock to cut 30% of workforce as AI 'surveillance state' backlash takes toll",
+      "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "flock",
+        "cut",
+        "workforce",
+        "surveillance",
+        "state"
+      ],
+      "foundAt": "2026-12-03T00:03:28.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://foragent.io",
+      "title": "Show HN: ForAgent – Private phone numbers for AI agents to call each other",
+      "url": "https://foragent.io",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "foragent",
+        "private",
+        "phone",
+        "numbers"
+      ],
+      "foundAt": "2026-12-02T23:41:26.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
+      "title": "Salesforce Falls on Outlook Below Estimates, Feeding AI Fears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "salesforce",
+        "falls",
+        "outlook",
+        "below",
+        "estimates"
+      ],
+      "foundAt": "2026-12-02T22:34:43.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/toskaman/openbridge",
+      "title": "Show HN: OpenBridge (WIP) – Local Python Tool for AI Controls on TV and Watch",
+      "url": "https://github.com/toskaman/openbridge",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "openbridge",
+        "wip",
+        "local",
+        "python"
+      ],
+      "foundAt": "2026-12-02T19:24:18.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/UseKuriko/kuriko",
+      "title": "Show HN: Kuriko – AI-built internal tools in your cloud with SSO, RBAC and RLS",
+      "url": "https://github.com/UseKuriko/kuriko",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "kuriko",
+        "ai-built",
+        "internal",
+        "tools"
+      ],
+      "foundAt": "2026-12-02T15:11:55.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/cyberillo/kali-mcp-server",
+      "title": "Hacking Tools for AI Agents",
+      "url": "https://github.com/cyberillo/kali-mcp-server",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "hacking",
+        "tools",
+        "agents"
+      ],
+      "foundAt": "2026-12-02T15:07:06.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://bureauofseconds.com",
+      "title": "Show HN: Bureau of Seconds – Before AI photos become indistinguishable",
+      "url": "https://bureauofseconds.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "bureau",
+        "seconds",
+        "before",
+        "photos"
+      ],
+      "foundAt": "2026-12-02T15:01:20.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://visualci.com",
+      "title": "Show HN: VisualCI – Visual regression and snapshot testing for AI agents",
+      "url": "https://visualci.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "visualci",
+        "visual",
+        "regression",
+        "snapshot"
+      ],
+      "foundAt": "2026-12-02T06:59:19.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.aivideototext.org",
+      "title": "AI Video to Text – Free Online Video to Text and Audio to Text Converter",
+      "url": "https://www.aivideototext.org",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "video",
+        "text",
+        "free",
+        "online",
+        "audio"
+      ],
+      "foundAt": "2026-11-16T14:27:45.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
+      "title": "Score Perfect to MusicXML Converter",
+      "url": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "score",
+        "perfect",
+        "musicxml",
+        "converter"
+      ],
+      "foundAt": "2026-11-14T14:17:51.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://structurify.io/en/playground",
+      "title": "Show HN: Xdoc – High-fidelity Offline PPTX viewer and pdf converter",
+      "url": "https://structurify.io/en/playground",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "xdoc",
+        "high-fidelity",
+        "offline",
+        "pptx"
+      ],
+      "foundAt": "2026-11-14T00:44:58.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://twitter.com/mathewpregasen/status/2121356951682752809",
+      "title": "Show HN: 1:1 Webflow to Claude Code converter",
+      "url": "https://twitter.com/mathewpregasen/status/2121356951682752809",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "webflow",
+        "claude",
+        "code",
+        "converter"
+      ],
+      "foundAt": "2026-11-13T21:44:19.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://kahei.app",
+      "title": "I built an offline camera currency converter it's free lifetime if grab it now",
+      "url": "https://kahei.app",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "built",
+        "offline",
+        "camera",
+        "currency",
+        "converter"
+      ],
+      "foundAt": "2026-11-13T21:21:49.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://convertflow.cc",
+      "title": "ConvertFlow – All-in-One Video, Audio and Image Converter",
+      "url": "https://convertflow.cc",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "convertflow",
+        "all-in-one",
+        "video",
+        "audio",
+        "image"
+      ],
+      "foundAt": "2026-11-13T07:27:30.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://simplecaseconverter.com",
+      "title": "Show HN: Case converter with AP/APA/Chicago/MLA title case",
+      "url": "https://simplecaseconverter.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "case",
+        "converter",
+        "apa",
+        "chicago"
+      ],
+      "foundAt": "2026-11-10T05:33:29.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://saturnsql.com/context-layer",
+      "title": "Show HN: SaturnSQL Context, telling AI tools what the database means",
+      "url": "https://saturnsql.com/context-layer",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "saturnsql",
+        "context",
+        "telling",
+        "tools"
+      ],
+      "foundAt": "2026-11-20T23:31:55.000Z",
+      "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -963,23 +1099,6 @@
         "enabled"
       ],
       "foundAt": "2026-11-30T17:57:09.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/insanai/sibuna",
-      "title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
-      "url": "https://github.com/insanai/sibuna",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "sibuna",
-        "foss",
-        "easy",
-        "clustered"
-      ],
-      "foundAt": "2026-11-30T03:26:08.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2349,124 +2468,6 @@
         "built"
       ],
       "foundAt": "2026-11-23T16:17:11.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github",
-      "title": "'The Code Is Copied Everywhere': The AI Hacking Tool Causing Havoc",
-      "url": "https://www.404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "code",
-        "copied",
-        "everywhere",
-        "hacking",
-        "tool"
-      ],
-      "foundAt": "2026-11-23T16:09:17.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/bohmian-ai/wyrd",
-      "title": "Show HN: Wyrd (OSS) – Real-time verification for AI systems",
-      "url": "https://github.com/bohmian-ai/wyrd",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "wyrd",
-        "oss",
-        "real-time",
-        "verification"
-      ],
-      "foundAt": "2026-11-23T15:57:06.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://chszlab.github.io/AgenticAlgorithmEngineering",
-      "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
-      "url": "https://chszlab.github.io/AgenticAlgorithmEngineering",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "agent",
-        "skill",
-        "optimizes",
-        "code"
-      ],
-      "foundAt": "2026-11-23T14:02:15.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.gostudio.ai",
-      "title": "Gostudio.ai – AI photo and video studio with 38 one-click tools",
-      "url": "https://www.gostudio.ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "gostudio",
-        "photo",
-        "video",
-        "studio",
-        "one-click"
-      ],
-      "foundAt": "2026-11-23T11:48:42.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/ameesme/shoebox",
-      "title": "Show HN: Crazy simple AI agent orchestration with Markdown and Containers",
-      "url": "https://github.com/ameesme/shoebox",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "crazy",
-        "simple",
-        "agent",
-        "orchestration"
-      ],
-      "foundAt": "2026-11-23T11:07:29.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.haproxy.com/blog/on-the-use-of-ai-based-tools-to-find-bugs-in-open-source-software",
-      "title": "On The Use of AI-Based Tools to Find Bugs in Open Source Software",
-      "url": "https://www.haproxy.com/blog/on-the-use-of-ai-based-tools-to-find-bugs-in-open-source-software",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "use",
-        "ai-based",
-        "tools",
-        "find",
-        "bugs"
-      ],
-      "foundAt": "2026-11-19T23:34:03.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://birdspeech.mitpit.com",
-      "title": "Speech to Bird Song Converter",
-      "url": "https://birdspeech.mitpit.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "speech",
-        "bird",
-        "song",
-        "converter"
-      ],
-      "foundAt": "2026-10-25T15:51:34.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
