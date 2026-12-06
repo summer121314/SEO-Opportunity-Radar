@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-05T10:54:25.645Z",
+  "updatedAt": "2026-12-06T10:33:32.726Z",
   "items": [
+    {
+      "id": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "title": "I told it to never call me again:AI bots wreak havoc with UK restaurant bookings",
+      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "told",
+        "never",
+        "call",
+        "again",
+        "bots"
+      ],
+      "foundAt": "2026-12-06T03:41:01.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
+      "title": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
+      "url": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "effective",
+        "altruism",
+        "too",
+        "tied",
+        "industry"
+      ],
+      "foundAt": "2026-12-06T02:26:00.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort",
+      "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "try",
+        "pillowfort",
+        "experimental",
+        "game",
+        "creation"
+      ],
+      "foundAt": "2026-12-03T18:21:24.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://nyneon.net/tools/ai-detector",
+      "title": "Free Private AI Text Detector in the Browser",
+      "url": "https://nyneon.net/tools/ai-detector",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "free",
+        "private",
+        "text",
+        "detector",
+        "browser"
+      ],
+      "foundAt": "2026-12-05T20:43:03.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://vrek.dasfad.com",
+      "title": "VREK A local lightweight knowledge graph toolkit to help guide your AI",
+      "url": "https://vrek.dasfad.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "vrek",
+        "local",
+        "lightweight",
+        "knowledge",
+        "graph"
+      ],
+      "foundAt": "2026-12-05T18:11:38.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/allenjoseph05/pithio",
+      "title": "Show HN: Fewer AI tokens. Better context. No silent information loss",
+      "url": "https://github.com/allenjoseph05/pithio",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "fewer",
+        "tokens",
+        "better",
+        "context"
+      ],
+      "foundAt": "2026-12-05T18:02:40.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://gojent.com",
+      "title": "Show HN: Gojent – A small typed agent runtime for Go",
+      "url": "https://gojent.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "gojent",
+        "small",
+        "typed",
+        "agent"
+      ],
+      "foundAt": "2026-12-05T16:05:51.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.theatlantic.com/books/2026/12/ai-tolstoy-does-not-want-you-use-ai/689660",
+      "title": "AI Has Resurrected the Wrong Writers",
+      "url": "https://www.theatlantic.com/books/2026/12/ai-tolstoy-does-not-want-you-use-ai/689660",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "has",
+        "resurrected",
+        "wrong",
+        "writers"
+      ],
+      "foundAt": "2026-12-05T12:39:04.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://github.com/akadeepesh/contextzip",
       "title": "Show HN: I've built contextzip, a tool to package codebase for a free AI chat",
@@ -104,71 +239,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort",
-      "title": "Try Pillowfort, an experimental game creation tool built with game creators",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "try",
-        "pillowfort",
-        "experimental",
-        "game",
-        "creation"
-      ],
-      "foundAt": "2026-12-03T18:21:24.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.aikeyboard.in",
-      "title": "Show HN: AI Keyboard",
-      "url": "https://www.aikeyboard.in",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "keyboard"
-      ],
-      "foundAt": "2026-12-03T14:14:23.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://octonous.com",
-      "title": "Octonous: AI workflows across the tools we use",
-      "url": "https://octonous.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "octonous",
-        "workflows",
-        "across",
-        "tools",
-        "use"
-      ],
-      "foundAt": "2026-12-03T13:07:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://heyatom.ai",
-      "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
-      "url": "https://heyatom.ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "heyatom",
-        "turning",
-        "coding",
-        "agent"
-      ],
-      "foundAt": "2026-12-03T01:53:54.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://pryzmera.com",
       "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
       "url": "https://pryzmera.com",
@@ -216,23 +286,6 @@
         "browser"
       ],
       "foundAt": "2026-11-30T19:20:00.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/insanai/sibuna",
-      "title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
-      "url": "https://github.com/insanai/sibuna",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "sibuna",
-        "foss",
-        "easy",
-        "clustered"
-      ],
-      "foundAt": "2026-11-30T03:26:08.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -300,19 +353,137 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://github.com/onlook-dev/onlook",
-      "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
-      "url": "https://github.com/onlook-dev/onlook",
+      "id": "https://www.aivideototext.org",
+      "title": "AI Video to Text – Free Online Video to Text and Audio to Text Converter",
+      "url": "https://www.aivideototext.org",
       "source": "Hacker News",
-      "category": "效率工具",
+      "category": "文件工具",
       "keywords": [
-        "launch",
-        "onlook",
-        "w25",
-        "open-source",
-        "developer"
+        "video",
+        "text",
+        "free",
+        "online",
+        "audio"
       ],
-      "foundAt": "2026-11-19T16:34:04.000Z",
+      "foundAt": "2026-11-16T14:27:45.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
+      "title": "Score Perfect to MusicXML Converter",
+      "url": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "score",
+        "perfect",
+        "musicxml",
+        "converter"
+      ],
+      "foundAt": "2026-11-14T14:17:51.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://structurify.io/en/playground",
+      "title": "Show HN: Xdoc – High-fidelity Offline PPTX viewer and pdf converter",
+      "url": "https://structurify.io/en/playground",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "xdoc",
+        "high-fidelity",
+        "offline",
+        "pptx"
+      ],
+      "foundAt": "2026-11-14T00:44:58.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://twitter.com/mathewpregasen/status/2121356951682752809",
+      "title": "Show HN: 1:1 Webflow to Claude Code converter",
+      "url": "https://twitter.com/mathewpregasen/status/2121356951682752809",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "webflow",
+        "claude",
+        "code",
+        "converter"
+      ],
+      "foundAt": "2026-11-13T21:44:19.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://kahei.app",
+      "title": "I built an offline camera currency converter it's free lifetime if grab it now",
+      "url": "https://kahei.app",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "built",
+        "offline",
+        "camera",
+        "currency",
+        "converter"
+      ],
+      "foundAt": "2026-11-13T21:21:49.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://convertflow.cc",
+      "title": "ConvertFlow – All-in-One Video, Audio and Image Converter",
+      "url": "https://convertflow.cc",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "convertflow",
+        "all-in-one",
+        "video",
+        "audio",
+        "image"
+      ],
+      "foundAt": "2026-11-13T07:27:30.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://simplecaseconverter.com",
+      "title": "Show HN: Case converter with AP/APA/Chicago/MLA title case",
+      "url": "https://simplecaseconverter.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "case",
+        "converter",
+        "apa",
+        "chicago"
+      ],
+      "foundAt": "2026-11-10T05:33:29.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://riplet.cc",
+      "title": "I made a safe YouTube to MP3 (plus MP4;) converter that's free of ads",
+      "url": "https://riplet.cc",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "made",
+        "safe",
+        "youtube",
+        "mp3",
+        "plus"
+      ],
+      "foundAt": "2026-11-06T17:52:44.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -364,23 +535,6 @@
         "calculator"
       ],
       "foundAt": "2026-12-02T13:59:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://tempthreads.com/tools",
-      "title": "Simple tool for calculating gusset length from geometry",
-      "url": "https://tempthreads.com/tools",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "simple",
-        "tool",
-        "calculating",
-        "gusset",
-        "length"
-      ],
-      "foundAt": "2026-12-01T17:48:28.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -449,23 +603,6 @@
         "hpi"
       ],
       "foundAt": "2026-11-29T09:37:27.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "may",
-        "soon",
-        "change",
-        "what",
-        "means"
-      ],
-      "foundAt": "2026-11-26T14:24:03.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -570,6 +707,74 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://github.com/gabrielmfern/forbear",
+      "title": "Show HN: Forbear - React-style native UI in C; a calculator in 3.6MB, 10MB RAM",
+      "url": "https://github.com/gabrielmfern/forbear",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "forbear",
+        "react-style",
+        "native",
+        "calculator"
+      ],
+      "foundAt": "2026-11-19T18:19:48.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://vyroclipping.org",
+      "title": "Show HN: Vyro Clipping Calculator – what your views actually pay",
+      "url": "https://vyroclipping.org",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "vyro",
+        "clipping",
+        "calculator",
+        "what"
+      ],
+      "foundAt": "2026-11-17T22:51:06.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://llmcost.pitropatro.com",
+      "title": "Show HN: LLM cost calculator for agent runs (45 models, prompt caching included)",
+      "url": "https://llmcost.pitropatro.com",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "llm",
+        "cost",
+        "calculator",
+        "agent"
+      ],
+      "foundAt": "2026-11-17T17:09:55.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
+      "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "brazil",
+        "tax",
+        "authority",
+        "open-sources",
+        "its"
+      ],
+      "foundAt": "2026-11-17T15:22:57.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
       "title": "lovo-ai-pro-2026",
       "url": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
@@ -593,6 +798,122 @@
       ],
       "foundAt": "2026-11-28T15:48:37.000Z",
       "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.aikeyboard.in",
+      "title": "Show HN: AI Keyboard",
+      "url": "https://www.aikeyboard.in",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "keyboard"
+      ],
+      "foundAt": "2026-12-03T14:14:23.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://octonous.com",
+      "title": "Octonous: AI workflows across the tools we use",
+      "url": "https://octonous.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "octonous",
+        "workflows",
+        "across",
+        "tools",
+        "use"
+      ],
+      "foundAt": "2026-12-03T13:07:55.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://heyatom.ai",
+      "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+      "url": "https://heyatom.ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "heyatom",
+        "turning",
+        "coding",
+        "agent"
+      ],
+      "foundAt": "2026-12-03T01:53:54.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/insanai/sibuna",
+      "title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
+      "url": "https://github.com/insanai/sibuna",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "sibuna",
+        "foss",
+        "easy",
+        "clustered"
+      ],
+      "foundAt": "2026-11-30T03:26:08.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/onlook-dev/onlook",
+      "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
+      "url": "https://github.com/onlook-dev/onlook",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "launch",
+        "onlook",
+        "w25",
+        "open-source",
+        "developer"
+      ],
+      "foundAt": "2026-11-19T16:34:04.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://tempthreads.com/tools",
+      "title": "Simple tool for calculating gusset length from geometry",
+      "url": "https://tempthreads.com/tools",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "simple",
+        "tool",
+        "calculating",
+        "gusset",
+        "length"
+      ],
+      "foundAt": "2026-12-01T17:48:28.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
+      "title": "AI may soon change what it means to be a theoretical physicist",
+      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "may",
+        "soon",
+        "change",
+        "what",
+        "means"
+      ],
+      "foundAt": "2026-11-26T14:24:03.000Z",
+      "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -743,124 +1064,6 @@
         "snapshot"
       ],
       "foundAt": "2026-12-02T06:59:19.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.aivideototext.org",
-      "title": "AI Video to Text – Free Online Video to Text and Audio to Text Converter",
-      "url": "https://www.aivideototext.org",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "video",
-        "text",
-        "free",
-        "online",
-        "audio"
-      ],
-      "foundAt": "2026-11-16T14:27:45.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
-      "title": "Score Perfect to MusicXML Converter",
-      "url": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "score",
-        "perfect",
-        "musicxml",
-        "converter"
-      ],
-      "foundAt": "2026-11-14T14:17:51.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://structurify.io/en/playground",
-      "title": "Show HN: Xdoc – High-fidelity Offline PPTX viewer and pdf converter",
-      "url": "https://structurify.io/en/playground",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "xdoc",
-        "high-fidelity",
-        "offline",
-        "pptx"
-      ],
-      "foundAt": "2026-11-14T00:44:58.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://twitter.com/mathewpregasen/status/2121356951682752809",
-      "title": "Show HN: 1:1 Webflow to Claude Code converter",
-      "url": "https://twitter.com/mathewpregasen/status/2121356951682752809",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "webflow",
-        "claude",
-        "code",
-        "converter"
-      ],
-      "foundAt": "2026-11-13T21:44:19.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://kahei.app",
-      "title": "I built an offline camera currency converter it's free lifetime if grab it now",
-      "url": "https://kahei.app",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "built",
-        "offline",
-        "camera",
-        "currency",
-        "converter"
-      ],
-      "foundAt": "2026-11-13T21:21:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://convertflow.cc",
-      "title": "ConvertFlow – All-in-One Video, Audio and Image Converter",
-      "url": "https://convertflow.cc",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "convertflow",
-        "all-in-one",
-        "video",
-        "audio",
-        "image"
-      ],
-      "foundAt": "2026-11-13T07:27:30.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://simplecaseconverter.com",
-      "title": "Show HN: Case converter with AP/APA/Chicago/MLA title case",
-      "url": "https://simplecaseconverter.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "case",
-        "converter",
-        "apa",
-        "chicago"
-      ],
-      "foundAt": "2026-11-10T05:33:29.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -1103,23 +1306,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://github.com/gabrielmfern/forbear",
-      "title": "Show HN: Forbear - React-style native UI in C; a calculator in 3.6MB, 10MB RAM",
-      "url": "https://github.com/gabrielmfern/forbear",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "forbear",
-        "react-style",
-        "native",
-        "calculator"
-      ],
-      "foundAt": "2026-11-19T18:19:48.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://api.github.com/repos/saadhall941/mem-ai-labs",
       "title": "mem-ai-labs",
       "url": "https://api.github.com/repos/saadhall941/mem-ai-labs",
@@ -1265,23 +1451,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://riplet.cc",
-      "title": "I made a safe YouTube to MP3 (plus MP4;) converter that's free of ads",
-      "url": "https://riplet.cc",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "made",
-        "safe",
-        "youtube",
-        "mp3",
-        "plus"
-      ],
-      "foundAt": "2026-11-06T17:52:44.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://formatide.com/converter",
       "title": "Show HN: Formatide – Batch image conversion and collages without uploading",
       "url": "https://formatide.com/converter",
@@ -1312,57 +1481,6 @@
         "converter"
       ],
       "foundAt": "2026-09-29T09:19:42.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://vyroclipping.org",
-      "title": "Show HN: Vyro Clipping Calculator – what your views actually pay",
-      "url": "https://vyroclipping.org",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "vyro",
-        "clipping",
-        "calculator",
-        "what"
-      ],
-      "foundAt": "2026-11-17T22:51:06.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://llmcost.pitropatro.com",
-      "title": "Show HN: LLM cost calculator for agent runs (45 models, prompt caching included)",
-      "url": "https://llmcost.pitropatro.com",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "llm",
-        "cost",
-        "calculator",
-        "agent"
-      ],
-      "foundAt": "2026-11-17T17:09:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
-      "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "brazil",
-        "tax",
-        "authority",
-        "open-sources",
-        "its"
-      ],
-      "foundAt": "2026-11-17T15:22:57.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2351,124 +2469,6 @@
       ],
       "foundAt": "2026-11-24T09:47:06.000Z",
       "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://designverse.ai/resources/ai-coding-drift-report",
-      "title": "The cost: AI coding tools without company context – 000s of hours to fix",
-      "url": "https://designverse.ai/resources/ai-coding-drift-report",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "cost",
-        "coding",
-        "tools",
-        "without",
-        "company"
-      ],
-      "foundAt": "2026-11-24T14:59:30.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/RonakRahane/costcatch",
-      "title": "Show HN: Costcatch – A CLI tool for Agent cost tracking and Debugging",
-      "url": "https://github.com/RonakRahane/costcatch",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "costcatch",
-        "cli",
-        "tool",
-        "agent"
-      ],
-      "foundAt": "2026-11-24T13:30:26.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/AIME-TECH-UK-LIMITED/signafaide-sdk",
-      "title": "SignafAIde- check AI agent tool calls before they run, verify offline",
-      "url": "https://github.com/AIME-TECH-UK-LIMITED/signafaide-sdk",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "signafaide-",
-        "check",
-        "agent",
-        "tool",
-        "calls"
-      ],
-      "foundAt": "2026-11-24T09:41:21.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://vektormemory.com/research",
-      "title": "Humanizer and AI-text detection tools",
-      "url": "https://vektormemory.com/research",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "humanizer",
-        "ai-text",
-        "detection",
-        "tools"
-      ],
-      "foundAt": "2026-11-23T21:36:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://trucehq.com/agents",
-      "title": "Show HN: Truce – a neutral mediator that AI agents can call to settle disputes",
-      "url": "https://trucehq.com/agents",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "truce",
-        "neutral",
-        "mediator",
-        "agents"
-      ],
-      "foundAt": "2026-11-23T21:08:14.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/verfy-dev/verfy",
-      "title": "Show HN: Verfy – checks an AI coding agent's tool calls before they run",
-      "url": "https://github.com/verfy-dev/verfy",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "verfy",
-        "checks",
-        "coding",
-        "agent"
-      ],
-      "foundAt": "2026-11-23T16:49:26.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://codeyam.com/apps/cadyam",
-      "title": "Show HN: A free creative suite, built in Rust, for AI collaboration",
-      "url": "https://codeyam.com/apps/cadyam",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "free",
-        "creative",
-        "suite",
-        "built"
-      ],
-      "foundAt": "2026-11-23T16:17:11.000Z",
-      "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
   ],
