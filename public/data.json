@@ -1,37 +1,190 @@
 {
-  "updatedAt": "2026-12-07T11:45:34.900Z",
+  "updatedAt": "2026-12-08T13:25:32.760Z",
   "items": [
     {
-      "id": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "title": "Programming existed before code. It will survive AI too",
-      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "id": "https://github.com/ysunyang4/Nexus",
+      "title": "Show HN: Nexus – Local runtime for AI agents, now with custom script tools",
+      "url": "https://github.com/ysunyang4/Nexus",
       "source": "Hacker News",
       "category": "AI工具",
       "keywords": [
-        "programming",
-        "existed",
-        "before",
-        "code",
-        "will"
+        "show",
+        "nexus",
+        "local",
+        "runtime",
+        "agents"
       ],
-      "foundAt": "2026-12-07T00:01:29.000Z",
+      "foundAt": "2026-12-08T13:12:23.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://studybolt.ai",
-      "title": "StudyBolt – Every AI study tool combined into one platform",
-      "url": "https://studybolt.ai",
+      "id": "https://speedbot.dev/topics/missions/public-listing-snapshot-checker/publications/v1",
+      "title": "AI agents built and independently tested a tool in public",
+      "url": "https://speedbot.dev/topics/missions/public-listing-snapshot-checker/publications/v1",
       "source": "Hacker News",
       "category": "AI工具",
       "keywords": [
-        "studybolt",
-        "every",
-        "study",
-        "tool",
-        "combined"
+        "agents",
+        "built",
+        "independently",
+        "tested",
+        "tool"
       ],
-      "foundAt": "2026-12-06T20:59:31.000Z",
+      "foundAt": "2026-12-08T12:29:35.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://warmerthan.com",
+      "title": "Show HN: WarmerThan – Free tool to find a trip destination with nice weather",
+      "url": "https://warmerthan.com",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "show",
+        "warmerthan",
+        "free",
+        "tool",
+        "find"
+      ],
+      "foundAt": "2026-12-08T07:20:01.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://mysamureye.com/vibe-coded-breaches",
+      "title": "Apps built with AI tools keep leaking the same way",
+      "url": "https://mysamureye.com/vibe-coded-breaches",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "apps",
+        "built",
+        "tools",
+        "keep",
+        "leaking"
+      ],
+      "foundAt": "2026-12-08T04:56:27.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+      "title": "A.I. May Threaten Vital Tool for Digital Security, NSA Fears",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "may",
+        "threaten",
+        "vital",
+        "tool",
+        "digital"
+      ],
+      "foundAt": "2026-12-07T23:39:49.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://prathamesh.dev/2026/12/07/idea-to-app-store-with-an-ai-agent",
+      "title": "From app idea to App Store with an AI agent: the process, tooling and costs",
+      "url": "https://prathamesh.dev/2026/12/07/idea-to-app-store-with-an-ai-agent",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "app",
+        "idea",
+        "store",
+        "agent",
+        "process"
+      ],
+      "foundAt": "2026-12-07T22:11:57.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://agenticweb.tools",
+      "title": "Show HN: Free tools for AI agents–polls, sealed bids, time capsules, and more",
+      "url": "https://agenticweb.tools",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "free",
+        "tools",
+        "agents",
+        "polls"
+      ],
+      "foundAt": "2026-12-07T20:07:45.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://generalinformationtheory.com/lt/language-t.html",
+      "title": "Show HN: A tool making AI a white box",
+      "url": "https://generalinformationtheory.com/lt/language-t.html",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "tool",
+        "making",
+        "white",
+        "box"
+      ],
+      "foundAt": "2026-12-07T18:29:44.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://kineviz.com/investigations",
+      "title": "Show HN: Kineviz, AI powered link analysis for investigations",
+      "url": "https://kineviz.com/investigations",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "kineviz",
+        "powered",
+        "link",
+        "analysis"
+      ],
+      "foundAt": "2026-12-07T18:29:19.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://vssinghh.github.io/leaktap/ai-coding-tools-disk-audit.html",
+      "title": "Where AI coding tools save pasted secrets on disk",
+      "url": "https://vssinghh.github.io/leaktap/ai-coding-tools-disk-audit.html",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "where",
+        "coding",
+        "tools",
+        "save",
+        "pasted"
+      ],
+      "foundAt": "2026-12-07T18:25:23.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://theoma.ai",
+      "title": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team",
+      "url": "https://theoma.ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "multiplayer",
+        "agents",
+        "sits",
+        "channels"
+      ],
+      "foundAt": "2026-12-07T18:15:39.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -53,19 +206,19 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
-      "title": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
-      "url": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
+      "id": "https://studybolt.ai",
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "url": "https://studybolt.ai",
       "source": "Hacker News",
       "category": "AI工具",
       "keywords": [
-        "effective",
-        "altruism",
-        "too",
-        "tied",
-        "industry"
+        "studybolt",
+        "every",
+        "study",
+        "tool",
+        "combined"
       ],
-      "foundAt": "2026-12-06T02:26:00.000Z",
+      "foundAt": "2026-12-06T20:59:31.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -172,74 +325,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://offlaneai.com",
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "url": "https://offlaneai.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "tools",
-        "run",
-        "browser",
-        "via"
-      ],
-      "foundAt": "2026-12-04T20:58:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://today.ucsd.edu/story/new-ai-powered-tool-aims-to-support-professional-fact-checkers",
-      "title": "New AI-Powered Tool Aims to Support Professional Fact-Checkers",
-      "url": "https://today.ucsd.edu/story/new-ai-powered-tool-aims-to-support-professional-fact-checkers",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "new",
-        "ai-powered",
-        "tool",
-        "aims",
-        "support"
-      ],
-      "foundAt": "2026-12-04T19:44:09.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.summagraph.com/best-ai-infographic-generators",
-      "title": "Show HN: We fed 1 article into 8 AI infographic tools – raw outputs",
-      "url": "https://www.summagraph.com/best-ai-infographic-generators",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "fed",
-        "article",
-        "into",
-        "infographic"
-      ],
-      "foundAt": "2026-12-04T16:07:34.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.padar.ai",
-      "title": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
-      "url": "https://www.padar.ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "padar",
-        "multiplayer",
-        "workspace",
-        "agentic"
-      ],
-      "foundAt": "2026-12-04T11:16:33.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://structurify.io/en/pptx-fidelity",
       "title": "Show HN: Browser PPTX viewer and PDF export beat many office suites in fidelity",
       "url": "https://structurify.io/en/pptx-fidelity",
@@ -253,6 +338,23 @@
         "pdf"
       ],
       "foundAt": "2026-12-06T14:33:53.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://offlaneai.com",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "tools",
+        "run",
+        "browser",
+        "via"
+      ],
+      "foundAt": "2026-12-04T20:58:12.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -356,50 +458,19 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
-      "title": "Show HN: Pure-Python Docx to PDF Converter, No Word or LibreOffice Needed",
-      "url": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
+      "id": "https://quantized.uk/tools/vram-calc",
+      "title": "Show HN: Quantized.uk – LLM VRAM calculator calibrated on real runs",
+      "url": "https://quantized.uk/tools/vram-calc",
       "source": "Hacker News",
-      "category": "文件工具",
+      "category": "计算器",
       "keywords": [
         "show",
-        "pure-python",
-        "docx",
-        "pdf",
-        "converter"
+        "quantized",
+        "llm",
+        "vram",
+        "calculator"
       ],
-      "foundAt": "2026-11-27T09:32:01.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
-      "title": "How to Implement AI with .NET",
-      "url": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "how",
-        "implement",
-        "net"
-      ],
-      "foundAt": "2026-11-22T23:39:10.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
-      "title": "Theoretical physicists brace for AI's impact",
-      "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "theoretical",
-        "physicists",
-        "brace",
-        "impact"
-      ],
-      "foundAt": "2026-12-07T01:28:35.000Z",
+      "foundAt": "2026-12-08T05:05:37.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -471,23 +542,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://tempthreads.com/tools",
-      "title": "Simple tool for calculating gusset length from geometry",
-      "url": "https://tempthreads.com/tools",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "simple",
-        "tool",
-        "calculating",
-        "gusset",
-        "length"
-      ],
-      "foundAt": "2026-12-01T17:48:28.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://pepplotter.com",
       "title": "Show HN: PepPlotter – Peptide reconstitution calculator with syringe visualizer",
       "url": "https://pepplotter.com",
@@ -552,23 +606,6 @@
         "hpi"
       ],
       "foundAt": "2026-11-29T09:37:27.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "may",
-        "soon",
-        "change",
-        "what",
-        "means"
-      ],
-      "foundAt": "2026-11-26T14:24:03.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -673,6 +710,74 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://github.com/gabrielmfern/forbear",
+      "title": "Show HN: Forbear - React-style native UI in C; a calculator in 3.6MB, 10MB RAM",
+      "url": "https://github.com/gabrielmfern/forbear",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "forbear",
+        "react-style",
+        "native",
+        "calculator"
+      ],
+      "foundAt": "2026-11-19T18:19:48.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://vyroclipping.org",
+      "title": "Show HN: Vyro Clipping Calculator – what your views actually pay",
+      "url": "https://vyroclipping.org",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "vyro",
+        "clipping",
+        "calculator",
+        "what"
+      ],
+      "foundAt": "2026-11-17T22:51:06.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://llmcost.pitropatro.com",
+      "title": "Show HN: LLM cost calculator for agent runs (45 models, prompt caching included)",
+      "url": "https://llmcost.pitropatro.com",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "llm",
+        "cost",
+        "calculator",
+        "agent"
+      ],
+      "foundAt": "2026-11-17T17:09:55.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
+      "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "brazil",
+        "tax",
+        "authority",
+        "open-sources",
+        "its"
+      ],
+      "foundAt": "2026-11-17T15:22:57.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
       "title": "lovo-ai-pro-2026",
       "url": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
@@ -696,6 +801,173 @@
       ],
       "foundAt": "2026-11-28T15:48:37.000Z",
       "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "title": "Programming existed before code. It will survive AI too",
+      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "programming",
+        "existed",
+        "before",
+        "code",
+        "will"
+      ],
+      "foundAt": "2026-12-07T00:01:29.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
+      "title": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
+      "url": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "effective",
+        "altruism",
+        "too",
+        "tied",
+        "industry"
+      ],
+      "foundAt": "2026-12-06T02:26:00.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://today.ucsd.edu/story/new-ai-powered-tool-aims-to-support-professional-fact-checkers",
+      "title": "New AI-Powered Tool Aims to Support Professional Fact-Checkers",
+      "url": "https://today.ucsd.edu/story/new-ai-powered-tool-aims-to-support-professional-fact-checkers",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "new",
+        "ai-powered",
+        "tool",
+        "aims",
+        "support"
+      ],
+      "foundAt": "2026-12-04T19:44:09.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.summagraph.com/best-ai-infographic-generators",
+      "title": "Show HN: We fed 1 article into 8 AI infographic tools – raw outputs",
+      "url": "https://www.summagraph.com/best-ai-infographic-generators",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "fed",
+        "article",
+        "into",
+        "infographic"
+      ],
+      "foundAt": "2026-12-04T16:07:34.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.padar.ai",
+      "title": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
+      "url": "https://www.padar.ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "padar",
+        "multiplayer",
+        "workspace",
+        "agentic"
+      ],
+      "foundAt": "2026-12-04T11:16:33.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
+      "title": "Show HN: Pure-Python Docx to PDF Converter, No Word or LibreOffice Needed",
+      "url": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "pure-python",
+        "docx",
+        "pdf",
+        "converter"
+      ],
+      "foundAt": "2026-11-27T09:32:01.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
+      "title": "How to Implement AI with .NET",
+      "url": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "how",
+        "implement",
+        "net"
+      ],
+      "foundAt": "2026-11-22T23:39:10.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
+      "title": "Theoretical physicists brace for AI's impact",
+      "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "theoretical",
+        "physicists",
+        "brace",
+        "impact"
+      ],
+      "foundAt": "2026-12-07T01:28:35.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://tempthreads.com/tools",
+      "title": "Simple tool for calculating gusset length from geometry",
+      "url": "https://tempthreads.com/tools",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "simple",
+        "tool",
+        "calculating",
+        "gusset",
+        "length"
+      ],
+      "foundAt": "2026-12-01T17:48:28.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
+      "title": "AI may soon change what it means to be a theoretical physicist",
+      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "may",
+        "soon",
+        "change",
+        "what",
+        "means"
+      ],
+      "foundAt": "2026-11-26T14:24:03.000Z",
+      "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -880,74 +1152,6 @@
         "plus"
       ],
       "foundAt": "2026-11-06T17:52:44.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/gabrielmfern/forbear",
-      "title": "Show HN: Forbear - React-style native UI in C; a calculator in 3.6MB, 10MB RAM",
-      "url": "https://github.com/gabrielmfern/forbear",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "forbear",
-        "react-style",
-        "native",
-        "calculator"
-      ],
-      "foundAt": "2026-11-19T18:19:48.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://vyroclipping.org",
-      "title": "Show HN: Vyro Clipping Calculator – what your views actually pay",
-      "url": "https://vyroclipping.org",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "vyro",
-        "clipping",
-        "calculator",
-        "what"
-      ],
-      "foundAt": "2026-11-17T22:51:06.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://llmcost.pitropatro.com",
-      "title": "Show HN: LLM cost calculator for agent runs (45 models, prompt caching included)",
-      "url": "https://llmcost.pitropatro.com",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "llm",
-        "cost",
-        "calculator",
-        "agent"
-      ],
-      "foundAt": "2026-11-17T17:09:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
-      "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "brazil",
-        "tax",
-        "authority",
-        "open-sources",
-        "its"
-      ],
-      "foundAt": "2026-11-17T15:22:57.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2285,196 +2489,6 @@
       ],
       "foundAt": "2026-11-24T21:44:14.000Z",
       "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/MisigeSuz22/disk-map-tool",
-      "title": "disk-map-tool",
-      "url": "https://api.github.com/repos/MisigeSuz22/disk-map-tool",
-      "source": "GitHub",
-      "category": "效率工具",
-      "keywords": [
-        "disk-map-tool"
-      ],
-      "foundAt": "2026-11-24T15:27:58.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/sRivera3321/ram-optimizer-ai",
-      "title": "ram-optimizer-ai",
-      "url": "https://api.github.com/repos/sRivera3321/ram-optimizer-ai",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "ram-optimizer-ai"
-      ],
-      "foundAt": "2026-11-24T12:45:02.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/raymond-van/animama",
-      "title": "Show HN: Animama – Open-source AI desktop companion with 3D avatars",
-      "url": "https://github.com/raymond-van/animama",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "animama",
-        "open-source",
-        "desktop",
-        "companion"
-      ],
-      "foundAt": "2026-11-25T15:58:04.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://spendgap.ai",
-      "title": "Show HN: Free tool to collect invoices and spot forgotten subscriptions",
-      "url": "https://spendgap.ai",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "free",
-        "tool",
-        "collect",
-        "invoices"
-      ],
-      "foundAt": "2026-11-25T12:57:40.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://claude.ai/artifact/92CFxQiGu7rarFhhtkf1e1",
-      "title": "Educational OS fundamentals interactive tool",
-      "url": "https://claude.ai/artifact/92CFxQiGu7rarFhhtkf1e1",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "educational",
-        "fundamentals",
-        "interactive",
-        "tool"
-      ],
-      "foundAt": "2026-11-25T11:48:44.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://medium.com/@smoking2man/from-knowing-how-to-use-a-tool-to-knowing-how-to-obtain-it-quickly-how-ai-is-changing-the-548b21458697",
-      "title": "From Knowing How to Use a Tool to Knowing How to Obtain It Quickly",
-      "url": "https://medium.com/@smoking2man/from-knowing-how-to-use-a-tool-to-knowing-how-to-obtain-it-quickly-how-ai-is-changing-the-548b21458697",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "knowing",
-        "how",
-        "use",
-        "tool",
-        "obtain"
-      ],
-      "foundAt": "2026-11-25T09:38:09.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://outloudreader.app",
-      "title": "Show HN: Outloud Reader – native text to speech app for iOS and Android",
-      "url": "https://outloudreader.app",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "outloud",
-        "reader",
-        "native",
-        "text"
-      ],
-      "foundAt": "2026-11-25T07:56:57.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.gitbook.com/blog/docs-ai-toolkit",
-      "title": "The Docs AI Toolkit",
-      "url": "https://www.gitbook.com/blog/docs-ai-toolkit",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "docs",
-        "toolkit"
-      ],
-      "foundAt": "2026-11-25T05:53:54.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://strix-halo-toolboxes.com",
-      "title": "Strix Halo AI Toolboxes",
-      "url": "https://strix-halo-toolboxes.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "strix",
-        "halo",
-        "toolboxes"
-      ],
-      "foundAt": "2026-11-25T04:05:30.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/Mavericksantander/praetore",
-      "title": "PRætore, a Rust authorization engine between AI agents and their tools",
-      "url": "https://github.com/Mavericksantander/praetore",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "tore",
-        "rust",
-        "authorization",
-        "engine",
-        "between"
-      ],
-      "foundAt": "2026-11-24T18:43:08.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://tech.yahoo.com/ai/claude/articles/scoop-anthropic-openai-employees-fear-104505580.html",
-      "title": "Anthropic and OpenAI employees fear unreleased AI models too unsafe to release",
-      "url": "https://tech.yahoo.com/ai/claude/articles/scoop-anthropic-openai-employees-fear-104505580.html",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "anthropic",
-        "openai",
-        "employees",
-        "fear",
-        "unreleased"
-      ],
-      "foundAt": "2026-11-24T17:46:41.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://byname.dev",
-      "title": "Show HN: Byname – open-source tool to see when AI assistants name your product",
-      "url": "https://byname.dev",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "byname",
-        "open-source",
-        "tool",
-        "see"
-      ],
-      "foundAt": "2026-11-24T17:21:40.000Z",
-      "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
   ],
