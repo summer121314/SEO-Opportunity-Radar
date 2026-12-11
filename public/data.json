@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-10T16:58:31.820Z",
+  "updatedAt": "2026-12-11T18:22:48.810Z",
   "items": [
+    {
+      "id": "https://github.com/ramongougis/sublock",
+      "title": "Show HN: Sublock: Concept-Pair Activation Steering for Deception Reduction in AI",
+      "url": "https://github.com/ramongougis/sublock",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "sublock",
+        "concept-pair",
+        "activation",
+        "steering"
+      ],
+      "foundAt": "2026-12-11T16:29:47.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/pandra-io/pandra",
+      "title": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
+      "url": "https://github.com/pandra-io/pandra",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "pandra",
+        "declarative",
+        "portable",
+        "reproducible"
+      ],
+      "foundAt": "2026-12-11T15:52:00.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.aicredits.space",
+      "title": "Free credits for AI tokens, GPUs and Agentic tools",
+      "url": "https://www.aicredits.space",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "free",
+        "credits",
+        "tokens",
+        "gpus",
+        "agentic"
+      ],
+      "foundAt": "2026-12-11T15:48:58.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
       "title": "Release: Gottheimer, Moolenaar Bill Halts Cybercriminals' Open-Source AI Tools",
@@ -15,6 +66,40 @@
         "halts"
       ],
       "foundAt": "2026-12-10T16:17:18.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://merrai.co",
+      "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
+      "url": "https://merrai.co",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "merrai",
+        "general",
+        "interface",
+        "interoperable"
+      ],
+      "foundAt": "2026-12-10T18:57:55.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://institute.anthropic.com/your-thoughts-on-ai",
+      "title": "What 490k people told Anthropic they want from AI",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "what",
+        "people",
+        "told",
+        "anthropic",
+        "they"
+      ],
+      "foundAt": "2026-12-10T17:04:23.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -49,6 +134,23 @@
         "betting"
       ],
       "foundAt": "2026-12-10T14:05:03.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://mendoza.nd.edu/news-stories/all-news-stories/who-watches-ai-watchmen",
+      "title": "AI judges may favor machine-written text once AI joins the pool of writers",
+      "url": "https://mendoza.nd.edu/news-stories/all-news-stories/who-watches-ai-watchmen",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "judges",
+        "may",
+        "favor",
+        "machine-written",
+        "text"
+      ],
+      "foundAt": "2026-12-10T10:52:55.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -138,206 +240,53 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.jereme.net/writings/harness-engineering-patterns",
-      "title": "Harness engineering patterns for building with AI coding tools",
-      "url": "https://www.jereme.net/writings/harness-engineering-patterns",
+      "id": "https://www.youtube.com/watch",
+      "title": "Lego Analog calculator (BDP) [video]",
+      "url": "https://www.youtube.com/watch",
       "source": "Hacker News",
-      "category": "AI工具",
+      "category": "计算器",
       "keywords": [
-        "harness",
-        "engineering",
-        "patterns",
-        "building",
-        "coding"
+        "lego",
+        "analog",
+        "calculator",
+        "bdp",
+        "video"
       ],
-      "foundAt": "2026-12-09T00:09:23.000Z",
+      "foundAt": "2026-10-03T12:07:12.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://corepage.ai",
-      "title": "Corepage – An AI-powered start page with news, notes and productivity tools",
-      "url": "https://corepage.ai",
+      "id": "https://birdspeech.mitpit.com",
+      "title": "Show HN: Speech to Bird Song Converter",
+      "url": "https://birdspeech.mitpit.com",
       "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "corepage",
-        "ai-powered",
-        "start",
-        "page",
-        "news"
-      ],
-      "foundAt": "2026-12-08T22:53:23.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-      "title": "A.I. May Threaten Vital Tool for Digital Security, NSA Fears",
-      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "may",
-        "threaten",
-        "vital",
-        "tool",
-        "digital"
-      ],
-      "foundAt": "2026-12-07T23:39:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://aule.trycontinuum.ai",
-      "title": "Looking for beta testers for new design tool paper but for templates",
-      "url": "https://aule.trycontinuum.ai",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "looking",
-        "beta",
-        "testers",
-        "new",
-        "design"
-      ],
-      "foundAt": "2026-12-08T18:22:35.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://blog.dottxt.ai/most-providers-arent-enforcing-your-tool-schemas.html",
-      "title": "Most providers aren't enforcing your tool schemas",
-      "url": "https://blog.dottxt.ai/most-providers-arent-enforcing-your-tool-schemas.html",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "most",
-        "providers",
-        "aren",
-        "enforcing",
-        "your"
-      ],
-      "foundAt": "2026-12-08T17:21:56.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
-      "title": "Nano Banana 3 brings new image tools to Gemini",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "nano",
-        "banana",
-        "brings",
-        "new",
-        "image"
-      ],
-      "foundAt": "2026-12-08T17:19:44.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://hideandseek.bot",
-      "title": "Show HN: Hide and Seek – Find out why AI isn't recommending you",
-      "url": "https://hideandseek.bot",
-      "source": "Hacker News",
-      "category": "AI工具",
+      "category": "文件工具",
       "keywords": [
         "show",
-        "hide",
-        "seek",
-        "find",
-        "out"
+        "speech",
+        "bird",
+        "song",
+        "converter"
       ],
-      "foundAt": "2026-12-08T15:49:59.000Z",
+      "foundAt": "2026-12-11T00:09:39.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://romanzdk.github.io/my-ai-stack",
-      "title": "My AI Stack – share the AI tools you use as one link, no back end",
-      "url": "https://romanzdk.github.io/my-ai-stack",
+      "id": "https://snapshot.hamsterbase.com",
+      "title": "Show HN: Convert HTML, Mhtml, and WebArchive Snapshots to Markdown/PDF Locally",
+      "url": "https://snapshot.hamsterbase.com",
       "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "stack",
-        "share",
-        "tools",
-        "you",
-        "use"
-      ],
-      "foundAt": "2026-12-08T14:01:35.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/ysunyang4/Nexus",
-      "title": "Show HN: Nexus – Local runtime for AI agents, now with custom script tools",
-      "url": "https://github.com/ysunyang4/Nexus",
-      "source": "Hacker News",
-      "category": "AI工具",
+      "category": "文件工具",
       "keywords": [
         "show",
-        "nexus",
-        "local",
-        "runtime",
-        "agents"
+        "convert",
+        "html",
+        "mhtml",
+        "webarchive"
       ],
-      "foundAt": "2026-12-08T13:12:23.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://speedbot.dev/topics/missions/public-listing-snapshot-checker/publications/v1",
-      "title": "AI agents built and independently tested a tool in public",
-      "url": "https://speedbot.dev/topics/missions/public-listing-snapshot-checker/publications/v1",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "agents",
-        "built",
-        "independently",
-        "tested",
-        "tool"
-      ],
-      "foundAt": "2026-12-08T12:29:35.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://warmerthan.com",
-      "title": "Show HN: WarmerThan – Free tool to find a trip destination with nice weather",
-      "url": "https://warmerthan.com",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "warmerthan",
-        "free",
-        "tool",
-        "find"
-      ],
-      "foundAt": "2026-12-08T07:20:01.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://mysamureye.com/vibe-coded-breaches",
-      "title": "Apps built with AI tools keep leaking the same way",
-      "url": "https://mysamureye.com/vibe-coded-breaches",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "apps",
-        "built",
-        "tools",
-        "keep",
-        "leaking"
-      ],
-      "foundAt": "2026-12-08T04:56:27.000Z",
+      "foundAt": "2026-12-10T18:26:12.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -406,6 +355,23 @@
         "web"
       ],
       "foundAt": "2026-12-01T09:09:32.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/legend-of-alan/ghostmode",
+      "title": "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn",
+      "url": "https://github.com/legend-of-alan/ghostmode",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "open-sourced",
+        "code",
+        "mode",
+        "cut"
+      ],
+      "foundAt": "2026-11-27T11:51:03.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -489,121 +455,36 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://structurify.io/en/playground",
-      "title": "Show HN: Xdoc – High-fidelity Offline PPTX viewer and pdf converter",
-      "url": "https://structurify.io/en/playground",
+      "id": "https://whentoscorp.com",
+      "title": "Show HN: 50-state LLC vs. S-Corp break-even calculator (with CA/NYC/DC traps)",
+      "url": "https://whentoscorp.com",
       "source": "Hacker News",
-      "category": "文件工具",
+      "category": "计算器",
       "keywords": [
         "show",
-        "xdoc",
-        "high-fidelity",
-        "offline",
-        "pptx"
+        "state",
+        "llc",
+        "s-corp",
+        "break-even"
       ],
-      "foundAt": "2026-11-14T00:44:58.000Z",
+      "foundAt": "2026-12-11T16:55:23.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://twitter.com/mathewpregasen/status/2121356951682752809",
-      "title": "Show HN: 1:1 Webflow to Claude Code converter",
-      "url": "https://twitter.com/mathewpregasen/status/2121356951682752809",
+      "id": "https://kdpfit.com",
+      "title": "Show HN: KDPFit – free KDP cover size and spine width calculator",
+      "url": "https://kdpfit.com",
       "source": "Hacker News",
-      "category": "文件工具",
+      "category": "计算器",
       "keywords": [
         "show",
-        "webflow",
-        "claude",
-        "code",
-        "converter"
+        "kdpfit",
+        "free",
+        "kdp",
+        "cover"
       ],
-      "foundAt": "2026-11-13T21:44:19.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://kahei.app",
-      "title": "I built an offline camera currency converter it's free lifetime if grab it now",
-      "url": "https://kahei.app",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "built",
-        "offline",
-        "camera",
-        "currency",
-        "converter"
-      ],
-      "foundAt": "2026-11-13T21:21:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://convertflow.cc",
-      "title": "ConvertFlow – All-in-One Video, Audio and Image Converter",
-      "url": "https://convertflow.cc",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "convertflow",
-        "all-in-one",
-        "video",
-        "audio",
-        "image"
-      ],
-      "foundAt": "2026-11-13T07:27:30.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://simplecaseconverter.com",
-      "title": "Show HN: Case converter with AP/APA/Chicago/MLA title case",
-      "url": "https://simplecaseconverter.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "case",
-        "converter",
-        "apa",
-        "chicago"
-      ],
-      "foundAt": "2026-11-10T05:33:29.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://riplet.cc",
-      "title": "I made a safe YouTube to MP3 (plus MP4;) converter that's free of ads",
-      "url": "https://riplet.cc",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "made",
-        "safe",
-        "youtube",
-        "mp3",
-        "plus"
-      ],
-      "foundAt": "2026-11-06T17:52:44.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://formatide.com/converter",
-      "title": "Show HN: Formatide – Batch image conversion and collages without uploading",
-      "url": "https://formatide.com/converter",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "formatide",
-        "batch",
-        "image",
-        "conversion"
-      ],
-      "foundAt": "2026-11-05T08:16:02.000Z",
+      "foundAt": "2026-12-11T07:23:11.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -876,6 +757,355 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://api.github.com/repos/ObsidianPacker/Stirling-PDF",
+      "title": "Stirling-PDF",
+      "url": "https://api.github.com/repos/ObsidianPacker/Stirling-PDF",
+      "source": "GitHub",
+      "category": "文件工具",
+      "keywords": [
+        "stirling-pdf"
+      ],
+      "foundAt": "2026-12-02T21:56:28.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/bugx14/lovo-ai-pro",
+      "title": "lovo-ai-pro",
+      "url": "https://api.github.com/repos/bugx14/lovo-ai-pro",
+      "source": "GitHub",
+      "category": "AI工具",
+      "keywords": [
+        "lovo-ai-pro"
+      ],
+      "foundAt": "2026-11-30T18:50:05.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.jereme.net/writings/harness-engineering-patterns",
+      "title": "Harness engineering patterns for building with AI coding tools",
+      "url": "https://www.jereme.net/writings/harness-engineering-patterns",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "harness",
+        "engineering",
+        "patterns",
+        "building",
+        "coding"
+      ],
+      "foundAt": "2026-12-09T00:09:23.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://corepage.ai",
+      "title": "Corepage – An AI-powered start page with news, notes and productivity tools",
+      "url": "https://corepage.ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "corepage",
+        "ai-powered",
+        "start",
+        "page",
+        "news"
+      ],
+      "foundAt": "2026-12-08T22:53:23.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+      "title": "A.I. May Threaten Vital Tool for Digital Security, NSA Fears",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "may",
+        "threaten",
+        "vital",
+        "tool",
+        "digital"
+      ],
+      "foundAt": "2026-12-07T23:39:49.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://aule.trycontinuum.ai",
+      "title": "Looking for beta testers for new design tool paper but for templates",
+      "url": "https://aule.trycontinuum.ai",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "looking",
+        "beta",
+        "testers",
+        "new",
+        "design"
+      ],
+      "foundAt": "2026-12-08T18:22:35.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://blog.dottxt.ai/most-providers-arent-enforcing-your-tool-schemas.html",
+      "title": "Most providers aren't enforcing your tool schemas",
+      "url": "https://blog.dottxt.ai/most-providers-arent-enforcing-your-tool-schemas.html",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "most",
+        "providers",
+        "aren",
+        "enforcing",
+        "your"
+      ],
+      "foundAt": "2026-12-08T17:21:56.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+      "title": "Nano Banana 3 brings new image tools to Gemini",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "nano",
+        "banana",
+        "brings",
+        "new",
+        "image"
+      ],
+      "foundAt": "2026-12-08T17:19:44.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://hideandseek.bot",
+      "title": "Show HN: Hide and Seek – Find out why AI isn't recommending you",
+      "url": "https://hideandseek.bot",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "hide",
+        "seek",
+        "find",
+        "out"
+      ],
+      "foundAt": "2026-12-08T15:49:59.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://romanzdk.github.io/my-ai-stack",
+      "title": "My AI Stack – share the AI tools you use as one link, no back end",
+      "url": "https://romanzdk.github.io/my-ai-stack",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "stack",
+        "share",
+        "tools",
+        "you",
+        "use"
+      ],
+      "foundAt": "2026-12-08T14:01:35.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/ysunyang4/Nexus",
+      "title": "Show HN: Nexus – Local runtime for AI agents, now with custom script tools",
+      "url": "https://github.com/ysunyang4/Nexus",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "nexus",
+        "local",
+        "runtime",
+        "agents"
+      ],
+      "foundAt": "2026-12-08T13:12:23.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://speedbot.dev/topics/missions/public-listing-snapshot-checker/publications/v1",
+      "title": "AI agents built and independently tested a tool in public",
+      "url": "https://speedbot.dev/topics/missions/public-listing-snapshot-checker/publications/v1",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "agents",
+        "built",
+        "independently",
+        "tested",
+        "tool"
+      ],
+      "foundAt": "2026-12-08T12:29:35.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://warmerthan.com",
+      "title": "Show HN: WarmerThan – Free tool to find a trip destination with nice weather",
+      "url": "https://warmerthan.com",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "show",
+        "warmerthan",
+        "free",
+        "tool",
+        "find"
+      ],
+      "foundAt": "2026-12-08T07:20:01.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://mysamureye.com/vibe-coded-breaches",
+      "title": "Apps built with AI tools keep leaking the same way",
+      "url": "https://mysamureye.com/vibe-coded-breaches",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "apps",
+        "built",
+        "tools",
+        "keep",
+        "leaking"
+      ],
+      "foundAt": "2026-12-08T04:56:27.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://structurify.io/en/playground",
+      "title": "Show HN: Xdoc – High-fidelity Offline PPTX viewer and pdf converter",
+      "url": "https://structurify.io/en/playground",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "xdoc",
+        "high-fidelity",
+        "offline",
+        "pptx"
+      ],
+      "foundAt": "2026-11-14T00:44:58.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://twitter.com/mathewpregasen/status/2121356951682752809",
+      "title": "Show HN: 1:1 Webflow to Claude Code converter",
+      "url": "https://twitter.com/mathewpregasen/status/2121356951682752809",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "webflow",
+        "claude",
+        "code",
+        "converter"
+      ],
+      "foundAt": "2026-11-13T21:44:19.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://kahei.app",
+      "title": "I built an offline camera currency converter it's free lifetime if grab it now",
+      "url": "https://kahei.app",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "built",
+        "offline",
+        "camera",
+        "currency",
+        "converter"
+      ],
+      "foundAt": "2026-11-13T21:21:49.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://convertflow.cc",
+      "title": "ConvertFlow – All-in-One Video, Audio and Image Converter",
+      "url": "https://convertflow.cc",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "convertflow",
+        "all-in-one",
+        "video",
+        "audio",
+        "image"
+      ],
+      "foundAt": "2026-11-13T07:27:30.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://simplecaseconverter.com",
+      "title": "Show HN: Case converter with AP/APA/Chicago/MLA title case",
+      "url": "https://simplecaseconverter.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "case",
+        "converter",
+        "apa",
+        "chicago"
+      ],
+      "foundAt": "2026-11-10T05:33:29.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://riplet.cc",
+      "title": "I made a safe YouTube to MP3 (plus MP4;) converter that's free of ads",
+      "url": "https://riplet.cc",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "made",
+        "safe",
+        "youtube",
+        "mp3",
+        "plus"
+      ],
+      "foundAt": "2026-11-06T17:52:44.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://formatide.com/converter",
+      "title": "Show HN: Formatide – Batch image conversion and collages without uploading",
+      "url": "https://formatide.com/converter",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "formatide",
+        "batch",
+        "image",
+        "conversion"
+      ],
+      "foundAt": "2026-11-05T08:16:02.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://calculingo.app",
       "title": "I built a fast natural-language notepad-calculator for Mac OS (and Web)",
       "url": "https://calculingo.app",
@@ -927,32 +1157,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://api.github.com/repos/ObsidianPacker/Stirling-PDF",
-      "title": "Stirling-PDF",
-      "url": "https://api.github.com/repos/ObsidianPacker/Stirling-PDF",
-      "source": "GitHub",
-      "category": "文件工具",
-      "keywords": [
-        "stirling-pdf"
-      ],
-      "foundAt": "2026-12-02T21:56:28.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/bugx14/lovo-ai-pro",
-      "title": "lovo-ai-pro",
-      "url": "https://api.github.com/repos/bugx14/lovo-ai-pro",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "lovo-ai-pro"
-      ],
-      "foundAt": "2026-11-30T18:50:05.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
       "title": "Don't Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
       "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
@@ -966,23 +1170,6 @@
         "lazy"
       ],
       "foundAt": "2026-12-09T13:34:17.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.youtube.com/watch",
-      "title": "Lego Analog calculator (BDP) [video]",
-      "url": "https://www.youtube.com/watch",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "lego",
-        "analog",
-        "calculator",
-        "bdp",
-        "video"
-      ],
-      "foundAt": "2026-10-03T12:07:12.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -1324,23 +1511,6 @@
         "clustered"
       ],
       "foundAt": "2026-11-30T03:26:08.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/legend-of-alan/ghostmode",
-      "title": "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn",
-      "url": "https://github.com/legend-of-alan/ghostmode",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "open-sourced",
-        "code",
-        "mode",
-        "cut"
-      ],
-      "foundAt": "2026-11-27T11:51:03.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2332,176 +2502,6 @@
         "checks"
       ],
       "foundAt": "2026-11-29T05:27:07.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://fleetlayer.ai",
-      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "url": "https://fleetlayer.ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "fleetlayer",
-        "framework",
-        "running",
-        "many"
-      ],
-      "foundAt": "2026-11-28T08:37:09.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://ristonthomas.com/essays/to_think_or_not_to_think",
-      "title": "To Think or Not to Think: AI tools and the loss of engineering fundamentals",
-      "url": "https://ristonthomas.com/essays/to_think_or_not_to_think",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "think",
-        "not",
-        "tools",
-        "loss",
-        "engineering"
-      ],
-      "foundAt": "2026-11-28T07:03:08.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "woman",
-        "evicted",
-        "after",
-        "landlord",
-        "assistant"
-      ],
-      "foundAt": "2026-11-28T01:32:56.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
-      "title": "Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
-      "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "hackers",
-        "china",
-        "korea",
-        "using",
-        "artex"
-      ],
-      "foundAt": "2026-11-27T21:42:15.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://usecodela.com",
-      "title": "Show HN: I gave my AI Agents Production backed Memory",
-      "url": "https://usecodela.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "gave",
-        "agents",
-        "production",
-        "backed"
-      ],
-      "foundAt": "2026-11-27T19:58:45.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/t-k/targeted-mutation",
-      "title": "Show HN: Targeted Mutation Testing – Observation-guided mutation testing tool",
-      "url": "https://github.com/t-k/targeted-mutation",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "targeted",
-        "mutation",
-        "testing",
-        "observation-guided"
-      ],
-      "foundAt": "2026-11-27T15:07:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html",
-      "title": "How AI coding tools are changing software engineering",
-      "url": "https://www.cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "how",
-        "coding",
-        "tools",
-        "are",
-        "changing"
-      ],
-      "foundAt": "2026-11-27T09:47:02.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.kidneyfund.org/article/using-ai-tool-not-replacement-your-doctor",
-      "title": "Using AI as a tool, not a replacement for your doctor",
-      "url": "https://www.kidneyfund.org/article/using-ai-tool-not-replacement-your-doctor",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "using",
-        "tool",
-        "not",
-        "replacement",
-        "your"
-      ],
-      "foundAt": "2026-11-27T09:39:29.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://muxlio.github.io/muxlio",
-      "title": "Muxlio: Durable workflow orchestration for AI agents and tools",
-      "url": "https://muxlio.github.io/muxlio",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "muxlio",
-        "durable",
-        "workflow",
-        "orchestration",
-        "agents"
-      ],
-      "foundAt": "2026-11-27T09:31:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/nielstron/brushkin",
-      "title": "Show HN: Mobile-friendly image editor inspired by GIMP (layers, selection, etc)",
-      "url": "https://github.com/nielstron/brushkin",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "mobile-friendly",
-        "image",
-        "editor",
-        "inspired"
-      ],
-      "foundAt": "2026-11-27T09:13:22.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
