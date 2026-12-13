@@ -1,6 +1,91 @@
 {
-  "updatedAt": "2026-12-12T17:00:50.884Z",
+  "updatedAt": "2026-12-13T16:12:48.891Z",
   "items": [
+    {
+      "id": "https://play.agentflit.com",
+      "title": "Show HN: I built a fake $10M bank and asked AI agents to rob it",
+      "url": "https://play.agentflit.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "built",
+        "fake",
+        "bank",
+        "asked"
+      ],
+      "foundAt": "2026-12-13T13:53:10.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://atkachenko.com/tools/directories",
+      "title": "Show HN: I let an AI agent submit site to startup directories",
+      "url": "https://atkachenko.com/tools/directories",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "let",
+        "agent",
+        "submit",
+        "site"
+      ],
+      "foundAt": "2026-12-13T12:54:19.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool",
+      "title": "Show HN: Dockhold – Tell your AI tool \"put this online\" and the app stays on",
+      "url": "https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "dockhold",
+        "tell",
+        "your",
+        "tool"
+      ],
+      "foundAt": "2026-12-13T12:37:27.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://toolberry.app",
+      "title": "Show HN: After 15 years building FSM software, AI changed our whole strategy",
+      "url": "https://toolberry.app",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "after",
+        "years",
+        "building",
+        "fsm"
+      ],
+      "foundAt": "2026-12-12T22:07:33.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "title": "Release: Gottheimer, Moolenaar Bill Halts Cybercriminals' Open-Source AI Tools",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "release",
+        "gottheimer",
+        "moolenaar",
+        "bill",
+        "halts"
+      ],
+      "foundAt": "2026-12-10T16:17:18.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://orvain.dev",
       "title": "Orvain UI – 600 React and Vue blocks, with an MCP server for AI tools",
@@ -138,23 +223,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
-      "title": "Release: Gottheimer, Moolenaar Bill Halts Cybercriminals' Open-Source AI Tools",
-      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "release",
-        "gottheimer",
-        "moolenaar",
-        "bill",
-        "halts"
-      ],
-      "foundAt": "2026-12-10T16:17:18.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://merrai.co",
       "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
       "url": "https://merrai.co",
@@ -219,108 +287,6 @@
         "betting"
       ],
       "foundAt": "2026-12-10T14:05:03.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "title": "Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "google",
-        "ultra",
-        "plan",
-        "eligible",
-        "coding"
-      ],
-      "foundAt": "2026-12-09T22:38:06.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://pgveil.com/en/tools",
-      "title": "Pgveil – Zero-AI DB masking and subsetting CLI (6 engines) + 12 local tools",
-      "url": "https://pgveil.com/en/tools",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "pgveil",
-        "zero-ai",
-        "masking",
-        "subsetting",
-        "cli"
-      ],
-      "foundAt": "2026-12-09T21:19:40.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://techgenerous.com",
-      "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
-      "url": "https://techgenerous.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "techgenerous",
-        "directory",
-        "genuinely",
-        "free"
-      ],
-      "foundAt": "2026-12-09T17:00:32.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/partite-ai/mesh",
-      "title": "Show HN: Partite Mesh – a managed agent platform written in Go",
-      "url": "https://github.com/partite-ai/mesh",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "partite",
-        "mesh",
-        "managed",
-        "agent"
-      ],
-      "foundAt": "2026-12-09T16:27:13.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.onbox.ing/en",
-      "title": "Show HN: Onbox, a customer support agent you set up from Claude Code",
-      "url": "https://www.onbox.ing/en",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "onbox",
-        "customer",
-        "support",
-        "agent"
-      ],
-      "foundAt": "2026-12-09T12:52:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.jereme.net/writings/harness-engineering-patterns",
-      "title": "Harness engineering patterns for building with AI coding tools",
-      "url": "https://www.jereme.net/writings/harness-engineering-patterns",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "harness",
-        "engineering",
-        "patterns",
-        "building",
-        "coding"
-      ],
-      "foundAt": "2026-12-09T00:09:23.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -508,6 +474,40 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://lotterytax.app",
+      "title": "Show HN: A US lottery tax and lump-sum vs. annuity calculator",
+      "url": "https://lotterytax.app",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "lottery",
+        "tax",
+        "lump-sum",
+        "annuity"
+      ],
+      "foundAt": "2026-12-13T03:02:25.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.educatum.com/tools/llm-vram-calculator",
+      "title": "Show HN: LLM VRAM and Decode Roofline Calculator (Presets and HF Config.json)",
+      "url": "https://www.educatum.com/tools/llm-vram-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "llm",
+        "vram",
+        "decode",
+        "roofline"
+      ],
+      "foundAt": "2026-12-12T18:31:59.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://privacycmp.com",
       "title": "Show HN: Cookieless calculator for real CMP pricing (subpages vs. pageviews)",
       "url": "https://privacycmp.com",
@@ -643,6 +643,22 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
+      "title": "Theoretical physicists brace for AI's impact",
+      "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "theoretical",
+        "physicists",
+        "brace",
+        "impact"
+      ],
+      "foundAt": "2026-12-07T01:28:35.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://adaysince.com",
       "title": "Show HN: Days Since Calculator",
       "url": "https://adaysince.com",
@@ -720,6 +736,151 @@
         "calculator"
       ],
       "foundAt": "2026-12-02T13:59:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://tempthreads.com/tools",
+      "title": "Simple tool for calculating gusset length from geometry",
+      "url": "https://tempthreads.com/tools",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "simple",
+        "tool",
+        "calculating",
+        "gusset",
+        "length"
+      ],
+      "foundAt": "2026-12-01T17:48:28.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/ObsidianPacker/Stirling-PDF",
+      "title": "Stirling-PDF",
+      "url": "https://api.github.com/repos/ObsidianPacker/Stirling-PDF",
+      "source": "GitHub",
+      "category": "文件工具",
+      "keywords": [
+        "stirling-pdf"
+      ],
+      "foundAt": "2026-12-02T21:56:28.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/bugx14/lovo-ai-pro",
+      "title": "lovo-ai-pro",
+      "url": "https://api.github.com/repos/bugx14/lovo-ai-pro",
+      "source": "GitHub",
+      "category": "AI工具",
+      "keywords": [
+        "lovo-ai-pro"
+      ],
+      "foundAt": "2026-11-30T18:50:05.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "google",
+        "ultra",
+        "plan",
+        "eligible",
+        "coding"
+      ],
+      "foundAt": "2026-12-09T22:38:06.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://pgveil.com/en/tools",
+      "title": "Pgveil – Zero-AI DB masking and subsetting CLI (6 engines) + 12 local tools",
+      "url": "https://pgveil.com/en/tools",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "pgveil",
+        "zero-ai",
+        "masking",
+        "subsetting",
+        "cli"
+      ],
+      "foundAt": "2026-12-09T21:19:40.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://techgenerous.com",
+      "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
+      "url": "https://techgenerous.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "techgenerous",
+        "directory",
+        "genuinely",
+        "free"
+      ],
+      "foundAt": "2026-12-09T17:00:32.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/partite-ai/mesh",
+      "title": "Show HN: Partite Mesh – a managed agent platform written in Go",
+      "url": "https://github.com/partite-ai/mesh",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "partite",
+        "mesh",
+        "managed",
+        "agent"
+      ],
+      "foundAt": "2026-12-09T16:27:13.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.onbox.ing/en",
+      "title": "Show HN: Onbox, a customer support agent you set up from Claude Code",
+      "url": "https://www.onbox.ing/en",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "onbox",
+        "customer",
+        "support",
+        "agent"
+      ],
+      "foundAt": "2026-12-09T12:52:55.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.jereme.net/writings/harness-engineering-patterns",
+      "title": "Harness engineering patterns for building with AI coding tools",
+      "url": "https://www.jereme.net/writings/harness-engineering-patterns",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "harness",
+        "engineering",
+        "patterns",
+        "building",
+        "coding"
+      ],
+      "foundAt": "2026-12-09T00:09:23.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -1005,32 +1166,6 @@
       ],
       "foundAt": "2026-11-14T14:17:51.000Z",
       "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/ObsidianPacker/Stirling-PDF",
-      "title": "Stirling-PDF",
-      "url": "https://api.github.com/repos/ObsidianPacker/Stirling-PDF",
-      "source": "GitHub",
-      "category": "文件工具",
-      "keywords": [
-        "stirling-pdf"
-      ],
-      "foundAt": "2026-12-02T21:56:28.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/bugx14/lovo-ai-pro",
-      "title": "lovo-ai-pro",
-      "url": "https://api.github.com/repos/bugx14/lovo-ai-pro",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "lovo-ai-pro"
-      ],
-      "foundAt": "2026-11-30T18:50:05.000Z",
-      "score": 45,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -1868,39 +2003,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
-      "title": "Theoretical physicists brace for AI's impact",
-      "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "theoretical",
-        "physicists",
-        "brace",
-        "impact"
-      ],
-      "foundAt": "2026-12-07T01:28:35.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://tempthreads.com/tools",
-      "title": "Simple tool for calculating gusset length from geometry",
-      "url": "https://tempthreads.com/tools",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "simple",
-        "tool",
-        "calculating",
-        "gusset",
-        "length"
-      ],
-      "foundAt": "2026-12-01T17:48:28.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
       "title": "AI may soon change what it means to be a theoretical physicist",
       "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
@@ -2401,106 +2503,6 @@
         "their"
       ],
       "foundAt": "2026-11-30T19:19:16.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham",
-      "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools'",
-      "url": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "cyberattack",
-        "welfare",
-        "ministry",
-        "was",
-        "enabled"
-      ],
-      "foundAt": "2026-11-30T17:57:09.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://cs329z.stanford.edu",
-      "title": "Stanford CS 329Z: Engineering AI Agents",
-      "url": "https://cs329z.stanford.edu",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "stanford",
-        "engineering",
-        "agents"
-      ],
-      "foundAt": "2026-12-01T16:47:34.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://prephabit.com/whats-happening",
-      "title": "Show HN: PrepHabit – fact-checked log of cyberattacks, outages, AI disruptions",
-      "url": "https://prephabit.com/whats-happening",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "prephabit",
-        "fact-checked",
-        "log",
-        "cyberattacks"
-      ],
-      "foundAt": "2026-11-30T20:53:57.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
-      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
-      "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "anthropic",
-        "pausing",
-        "release",
-        "advanced",
-        "models"
-      ],
-      "foundAt": "2026-11-30T17:23:22.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://blueping.dev",
-      "title": "Show HN: Secure email infra for AI agents",
-      "url": "https://blueping.dev",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "secure",
-        "email",
-        "infra",
-        "agents"
-      ],
-      "foundAt": "2026-11-30T17:20:56.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://tmap.tools/blog/replace-myself-first",
-      "title": "I Wanted to Replace Myself Before AI Did",
-      "url": "https://tmap.tools/blog/replace-myself-first",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "wanted",
-        "replace",
-        "myself",
-        "before",
-        "did"
-      ],
-      "foundAt": "2026-11-30T16:49:24.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
