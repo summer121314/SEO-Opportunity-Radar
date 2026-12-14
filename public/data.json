@@ -1,6 +1,91 @@
 {
-  "updatedAt": "2026-12-13T16:12:48.891Z",
+  "updatedAt": "2026-12-14T17:41:33.283Z",
   "items": [
+    {
+      "id": "https://www.reuters.com/business/chipotles-new-ai-powered-tool-predicts-how-much-food-cook-restaurants-2026-12-14",
+      "title": "Chipotle's new AI-powered tool predicts how much food to cook at restaurants",
+      "url": "https://www.reuters.com/business/chipotles-new-ai-powered-tool-predicts-how-much-food-cook-restaurants-2026-12-14",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "chipotle",
+        "new",
+        "ai-powered",
+        "tool",
+        "predicts"
+      ],
+      "foundAt": "2026-12-14T15:51:57.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://agentjam.com",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "launch",
+        "agentjam",
+        "w25",
+        "allow",
+        "your"
+      ],
+      "foundAt": "2026-12-14T15:50:47.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://superglass.dev",
+      "title": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
+      "url": "https://superglass.dev",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "superglass",
+        "agent",
+        "friendly",
+        "diagramming"
+      ],
+      "foundAt": "2026-12-13T23:15:13.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and",
+      "title": "Point-and-click hacking is here: what free AI tools can and can't do",
+      "url": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "point-and-click",
+        "hacking",
+        "here",
+        "what",
+        "free"
+      ],
+      "foundAt": "2026-12-13T20:50:22.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://arxiv.org/abs/2609.05364",
+      "title": "Design Docs Are All You Need: An AI-Native Machine-Learning Performance Tool",
+      "url": "https://arxiv.org/abs/2609.05364",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "design",
+        "docs",
+        "are",
+        "all",
+        "you"
+      ],
+      "foundAt": "2026-12-13T19:32:22.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://play.agentflit.com",
       "title": "Show HN: I built a fake $10M bank and asked AI agents to rob it",
@@ -121,23 +206,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://twostrangers.org",
-      "title": "Show HN: I built an anonymous chat site with AI and Cloudflare",
-      "url": "https://twostrangers.org",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "built",
-        "anonymous",
-        "chat",
-        "site"
-      ],
-      "foundAt": "2026-12-12T02:43:09.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
       "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
       "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
@@ -223,70 +291,19 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://merrai.co",
-      "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
-      "url": "https://merrai.co",
+      "id": "https://www.youtube.com/watch",
+      "title": "Lego Analog calculator (BDP) [video]",
+      "url": "https://www.youtube.com/watch",
       "source": "Hacker News",
-      "category": "AI工具",
+      "category": "计算器",
       "keywords": [
-        "show",
-        "merrai",
-        "general",
-        "interface",
-        "interoperable"
+        "lego",
+        "analog",
+        "calculator",
+        "bdp",
+        "video"
       ],
-      "foundAt": "2026-12-10T18:57:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://institute.anthropic.com/your-thoughts-on-ai",
-      "title": "What 490k people told Anthropic they want from AI",
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "what",
-        "people",
-        "told",
-        "anthropic",
-        "they"
-      ],
-      "foundAt": "2026-12-10T17:04:23.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://webrail.dev",
-      "title": "Show HN: Webrail - Compile websites into 0.2s HTTP calls for AI agents",
-      "url": "https://webrail.dev",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "webrail",
-        "compile",
-        "websites",
-        "into"
-      ],
-      "foundAt": "2026-12-10T14:33:36.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "palantir",
-        "alums",
-        "hit",
-        "valuation",
-        "betting"
-      ],
-      "foundAt": "2026-12-10T14:05:03.000Z",
+      "foundAt": "2026-10-03T12:07:12.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -351,23 +368,6 @@
         "converter"
       ],
       "foundAt": "2026-12-12T04:21:47.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
-      "title": "Can You Convert a Bitcoin Mining Rig into an AI Compute Node?",
-      "url": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "can",
-        "you",
-        "convert",
-        "bitcoin",
-        "mining"
-      ],
-      "foundAt": "2026-12-11T22:00:02.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -470,6 +470,38 @@
         "via"
       ],
       "foundAt": "2026-12-04T20:58:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://pryzmera.com",
+      "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+      "url": "https://pryzmera.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "pryzmera",
+        "fast",
+        "pdf",
+        "viewer"
+      ],
+      "foundAt": "2026-12-02T15:27:15.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "llm",
+        "memory",
+        "calculator"
+      ],
+      "foundAt": "2026-12-14T16:01:18.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -736,6 +768,108 @@
         "calculator"
       ],
       "foundAt": "2026-12-02T13:59:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://twostrangers.org",
+      "title": "Show HN: I built an anonymous chat site with AI and Cloudflare",
+      "url": "https://twostrangers.org",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "built",
+        "anonymous",
+        "chat",
+        "site"
+      ],
+      "foundAt": "2026-12-12T02:43:09.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://merrai.co",
+      "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
+      "url": "https://merrai.co",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "merrai",
+        "general",
+        "interface",
+        "interoperable"
+      ],
+      "foundAt": "2026-12-10T18:57:55.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://institute.anthropic.com/your-thoughts-on-ai",
+      "title": "What 490k people told Anthropic they want from AI",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "what",
+        "people",
+        "told",
+        "anthropic",
+        "they"
+      ],
+      "foundAt": "2026-12-10T17:04:23.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://webrail.dev",
+      "title": "Show HN: Webrail - Compile websites into 0.2s HTTP calls for AI agents",
+      "url": "https://webrail.dev",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "webrail",
+        "compile",
+        "websites",
+        "into"
+      ],
+      "foundAt": "2026-12-10T14:33:36.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "palantir",
+        "alums",
+        "hit",
+        "valuation",
+        "betting"
+      ],
+      "foundAt": "2026-12-10T14:05:03.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
+      "title": "Can You Convert a Bitcoin Mining Rig into an AI Compute Node?",
+      "url": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "can",
+        "you",
+        "convert",
+        "bitcoin",
+        "mining"
+      ],
+      "foundAt": "2026-12-11T22:00:02.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -1032,40 +1166,6 @@
         "text"
       ],
       "foundAt": "2026-12-10T10:52:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.youtube.com/watch",
-      "title": "Lego Analog calculator (BDP) [video]",
-      "url": "https://www.youtube.com/watch",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "lego",
-        "analog",
-        "calculator",
-        "bdp",
-        "video"
-      ],
-      "foundAt": "2026-10-03T12:07:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://pryzmera.com",
-      "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
-      "url": "https://pryzmera.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "pryzmera",
-        "fast",
-        "pdf",
-        "viewer"
-      ],
-      "foundAt": "2026-12-02T15:27:15.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2401,108 +2501,6 @@
         "instead"
       ],
       "foundAt": "2026-12-01T13:01:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://prspktvs.github.io/helios9-demo",
-      "title": "Don't blame the AI for the accident. Blame its tools",
-      "url": "https://prspktvs.github.io/helios9-demo",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "don",
-        "blame",
-        "accident",
-        "its",
-        "tools"
-      ],
-      "foundAt": "2026-12-01T11:47:31.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://weidev.nl/blog/deterministic-tools-with-probabilistic-interfaces",
-      "title": "Deterministic tools with probabilistic interfaces are the future of AI",
-      "url": "https://weidev.nl/blog/deterministic-tools-with-probabilistic-interfaces",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "deterministic",
-        "tools",
-        "probabilistic",
-        "interfaces",
-        "are"
-      ],
-      "foundAt": "2026-11-30T23:32:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-      "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-      "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "college",
-        "board",
-        "says",
-        "hackers",
-        "used"
-      ],
-      "foundAt": "2026-11-30T23:14:00.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech",
-      "title": "Meta, TikTok, EU sponsoring AI tools to detect anti-Israel speech",
-      "url": "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "meta",
-        "tiktok",
-        "sponsoring",
-        "tools",
-        "detect"
-      ],
-      "foundAt": "2026-11-30T20:57:51.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead",
-      "title": "Heretic LLM Abliteration tool author found dead",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "heretic",
-        "llm",
-        "abliteration",
-        "tool",
-        "author"
-      ],
-      "foundAt": "2026-11-30T20:06:20.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/vicotrbb/cubebot",
-      "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
-      "url": "https://github.com/vicotrbb/cubebot",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "cubebot",
-        "self-hosted",
-        "agents",
-        "their"
-      ],
-      "foundAt": "2026-11-30T19:19:16.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
