@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-15T21:51:06.257Z",
+  "updatedAt": "2026-12-16T13:34:45.231Z",
   "items": [
+    {
+      "id": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
+      "title": "Show HN: An AI agent for iOS developers who struggle with app marketing",
+      "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "agent",
+        "ios",
+        "developers",
+        "who"
+      ],
+      "foundAt": "2026-12-16T13:02:08.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
+      "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+      "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "general",
+        "purpose",
+        "agent",
+        "coding"
+      ],
+      "foundAt": "2026-12-16T12:35:28.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "attack",
+        "tools",
+        "are",
+        "making",
+        "margin"
+      ],
+      "foundAt": "2026-12-16T03:26:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://github.com/tautvilas/purr",
       "title": "Show HN: Purr – review tool for AI generated code",
@@ -49,23 +100,6 @@
         "plain"
       ],
       "foundAt": "2026-12-15T15:56:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://seeyouelsewhen.com/posts/all-the-ways-ai-fooled-me-while-building-a-programming-language",
-      "title": "All the ways AI fooled me while building a programming language",
-      "url": "https://seeyouelsewhen.com/posts/all-the-ways-ai-fooled-me-while-building-a-programming-language",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "all",
-        "ways",
-        "fooled",
-        "while",
-        "building"
-      ],
-      "foundAt": "2026-12-15T14:43:51.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -135,23 +169,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://app.rekallix.com/try",
-      "title": "Rekallix – a story chat and AI companion that remembers what you told it",
-      "url": "https://app.rekallix.com/try",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "rekallix",
-        "story",
-        "chat",
-        "companion",
-        "remembers"
-      ],
-      "foundAt": "2026-12-14T21:48:02.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://www.infyva.ai/tools/interview-question-generator",
       "title": "Free interview question and rubric generator, no sign-up",
       "url": "https://www.infyva.ai/tools/interview-question-generator",
@@ -203,23 +220,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://agentfoil.com",
-      "title": "Show HN: Agentfoil – collectible cards that AI agents sign for themselves",
-      "url": "https://agentfoil.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "agentfoil",
-        "collectible",
-        "cards",
-        "agents"
-      ],
-      "foundAt": "2026-12-14T18:19:35.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
       "title": "EFF Launches Tool to Help People Take Control of AI",
       "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
@@ -250,6 +250,57 @@
         "predicts"
       ],
       "foundAt": "2026-12-14T15:51:57.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://superglass.dev",
+      "title": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
+      "url": "https://superglass.dev",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "superglass",
+        "agent",
+        "friendly",
+        "diagramming"
+      ],
+      "foundAt": "2026-12-13T23:15:13.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and",
+      "title": "Point-and-click hacking is here: what free AI tools can and can't do",
+      "url": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "point-and-click",
+        "hacking",
+        "here",
+        "what",
+        "free"
+      ],
+      "foundAt": "2026-12-13T20:50:22.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://ycmmm-hub.github.io/pubrescue",
+      "title": "Show HN: Convert Publisher .pub files to PDF in the browser (WASM)",
+      "url": "https://ycmmm-hub.github.io/pubrescue",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "convert",
+        "publisher",
+        "pub",
+        "files"
+      ],
+      "foundAt": "2026-12-16T13:09:44.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -335,6 +386,23 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
+      "title": "Can You Convert a Bitcoin Mining Rig into an AI Compute Node?",
+      "url": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "can",
+        "you",
+        "convert",
+        "bitcoin",
+        "mining"
+      ],
+      "foundAt": "2026-12-11T22:00:02.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://birdspeech.mitpit.com",
       "title": "Show HN: Speech to Bird Song Converter",
       "url": "https://birdspeech.mitpit.com",
@@ -365,6 +433,23 @@
         "webarchive"
       ],
       "foundAt": "2026-12-10T18:26:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+      "title": "Microsoft president: AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "microsoft",
+        "president",
+        "models",
+        "converse",
+        "using"
+      ],
+      "foundAt": "2026-12-09T14:16:39.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -420,65 +505,19 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://variation.app",
-      "title": "Show HN: Real-time audio converter on the web",
-      "url": "https://variation.app",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "real-time",
-        "audio",
-        "converter",
-        "web"
-      ],
-      "foundAt": "2026-12-01T09:09:32.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://play.google.com/store/apps/details",
-      "title": "Age Calculator",
-      "url": "https://play.google.com/store/apps/details",
+      "id": "https://2027militarypaychart.com",
+      "title": "Show HN: 2027 Military Pay Chart – Basic Pay, Bah and Bas Calculator",
+      "url": "https://2027militarypaychart.com",
       "source": "Hacker News",
       "category": "计算器",
       "keywords": [
-        "age",
-        "calculator"
-      ],
-      "foundAt": "2026-11-13T15:59:33.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
-      "title": "Show HN: Pure-Python Docx to PDF Converter, No Word or LibreOffice Needed",
-      "url": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
         "show",
-        "pure-python",
-        "docx",
-        "pdf",
-        "converter"
+        "military",
+        "pay",
+        "chart",
+        "basic"
       ],
-      "foundAt": "2026-11-27T09:32:01.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
-      "title": "How to Implement AI with .NET",
-      "url": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "how",
-        "implement",
-        "net"
-      ],
-      "foundAt": "2026-11-22T23:39:10.000Z",
+      "foundAt": "2026-12-16T01:58:50.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -734,6 +773,20 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://play.google.com/store/apps/details",
+      "title": "Age Calculator",
+      "url": "https://play.google.com/store/apps/details",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "age",
+        "calculator"
+      ],
+      "foundAt": "2026-11-13T15:59:33.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://sniperjournal.io/tools/prop-firm-drawdown-calculator",
       "title": "Show HN: Prop Firm Drawdown Calculator",
       "url": "https://sniperjournal.io/tools/prop-firm-drawdown-calculator",
@@ -819,6 +872,119 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://api.github.com/repos/PorterSqueeze/Offline-PDF-Merge-Split-Studio",
+      "title": "Offline-PDF-Merge-Split-Studio",
+      "url": "https://api.github.com/repos/PorterSqueeze/Offline-PDF-Merge-Split-Studio",
+      "source": "GitHub",
+      "category": "文件工具",
+      "keywords": [
+        "offline-pdf-merge-split-studio"
+      ],
+      "foundAt": "2026-12-13T11:57:24.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://seeyouelsewhen.com/posts/all-the-ways-ai-fooled-me-while-building-a-programming-language",
+      "title": "All the ways AI fooled me while building a programming language",
+      "url": "https://seeyouelsewhen.com/posts/all-the-ways-ai-fooled-me-while-building-a-programming-language",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "all",
+        "ways",
+        "fooled",
+        "while",
+        "building"
+      ],
+      "foundAt": "2026-12-15T14:43:51.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://app.rekallix.com/try",
+      "title": "Rekallix – a story chat and AI companion that remembers what you told it",
+      "url": "https://app.rekallix.com/try",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "rekallix",
+        "story",
+        "chat",
+        "companion",
+        "remembers"
+      ],
+      "foundAt": "2026-12-14T21:48:02.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://agentfoil.com",
+      "title": "Show HN: Agentfoil – collectible cards that AI agents sign for themselves",
+      "url": "https://agentfoil.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "agentfoil",
+        "collectible",
+        "cards",
+        "agents"
+      ],
+      "foundAt": "2026-12-14T18:19:35.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://variation.app",
+      "title": "Show HN: Real-time audio converter on the web",
+      "url": "https://variation.app",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "real-time",
+        "audio",
+        "converter",
+        "web"
+      ],
+      "foundAt": "2026-12-01T09:09:32.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
+      "title": "Show HN: Pure-Python Docx to PDF Converter, No Word or LibreOffice Needed",
+      "url": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "pure-python",
+        "docx",
+        "pdf",
+        "converter"
+      ],
+      "foundAt": "2026-11-27T09:32:01.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
+      "title": "How to Implement AI with .NET",
+      "url": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "how",
+        "implement",
+        "net"
+      ],
+      "foundAt": "2026-11-22T23:39:10.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://pizzapad.web.app",
       "title": "Show HN: PizzaPad – a pizza dough calculator that adapts to your own bakes",
       "url": "https://pizzapad.web.app",
@@ -877,40 +1043,6 @@
         "your"
       ],
       "foundAt": "2026-12-14T15:50:47.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://superglass.dev",
-      "title": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
-      "url": "https://superglass.dev",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "superglass",
-        "agent",
-        "friendly",
-        "diagramming"
-      ],
-      "foundAt": "2026-12-13T23:15:13.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and",
-      "title": "Point-and-click hacking is here: what free AI tools can and can't do",
-      "url": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "point-and-click",
-        "hacking",
-        "here",
-        "what",
-        "free"
-      ],
-      "foundAt": "2026-12-13T20:50:22.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -1153,23 +1285,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
-      "title": "Microsoft president: AI models converse using \"language\" humans don't understand",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "microsoft",
-        "president",
-        "models",
-        "converse",
-        "using"
-      ],
-      "foundAt": "2026-12-09T14:16:39.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
       "title": "Theoretical physicists brace for AI's impact",
       "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
@@ -1267,23 +1382,6 @@
         "betting"
       ],
       "foundAt": "2026-12-10T14:05:03.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
-      "title": "Can You Convert a Bitcoin Mining Rig into an AI Compute Node?",
-      "url": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "can",
-        "you",
-        "convert",
-        "bitcoin",
-        "mining"
-      ],
-      "foundAt": "2026-12-11T22:00:02.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2402,107 +2500,6 @@
         "agent"
       ],
       "foundAt": "2026-12-05T16:05:51.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.theatlantic.com/books/2026/12/ai-tolstoy-does-not-want-you-use-ai/689660",
-      "title": "AI Has Resurrected the Wrong Writers",
-      "url": "https://www.theatlantic.com/books/2026/12/ai-tolstoy-does-not-want-you-use-ai/689660",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "has",
-        "resurrected",
-        "wrong",
-        "writers"
-      ],
-      "foundAt": "2026-12-05T12:39:04.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://octonous.com",
-      "title": "Octonous: AI workflows across the tools we use",
-      "url": "https://octonous.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "octonous",
-        "workflows",
-        "across",
-        "tools",
-        "use"
-      ],
-      "foundAt": "2026-12-03T13:07:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://heyatom.ai",
-      "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
-      "url": "https://heyatom.ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "heyatom",
-        "turning",
-        "coding",
-        "agent"
-      ],
-      "foundAt": "2026-12-03T01:53:54.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/onlook-dev/onlook",
-      "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
-      "url": "https://github.com/onlook-dev/onlook",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "launch",
-        "onlook",
-        "w25",
-        "open-source",
-        "developer"
-      ],
-      "foundAt": "2026-11-19T16:34:04.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.deepcutnews.com/p/from-brisbane-to-brimbank-israeli",
-      "title": "From Brisbane to Brimbank – Israeli AI in operation at public swimming pools",
-      "url": "https://www.deepcutnews.com/p/from-brisbane-to-brimbank-israeli",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "brisbane",
-        "brimbank",
-        "israeli",
-        "operation",
-        "public"
-      ],
-      "foundAt": "2026-12-03T23:45:38.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
-      "title": "Flock to cut 30% of workforce as AI 'surveillance state' backlash takes toll",
-      "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "flock",
-        "cut",
-        "workforce",
-        "surveillance",
-        "state"
-      ],
-      "foundAt": "2026-12-03T00:03:28.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
