@@ -1,6 +1,175 @@
 {
-  "updatedAt": "2026-12-17T08:36:14.774Z",
+  "updatedAt": "2026-12-18T08:28:38.216Z",
   "items": [
+    {
+      "id": "https://rico-agent.com",
+      "title": "Rico – AI agents for your tickets, inside the AI tool you use",
+      "url": "https://rico-agent.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "rico",
+        "agents",
+        "your",
+        "tickets",
+        "inside"
+      ],
+      "foundAt": "2026-12-18T07:49:03.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.bbc.com/news/articles/cm879zv1v791o",
+      "title": "How one AI tool is supercharging hacking",
+      "url": "https://www.bbc.com/news/articles/cm879zv1v791o",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "how",
+        "one",
+        "tool",
+        "supercharging",
+        "hacking"
+      ],
+      "foundAt": "2026-12-18T04:16:22.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/jamesmurdza/awesome-ai-sandboxes",
+      "title": "AI Sandboxes: 120 sandboxing tools for AI agents",
+      "url": "https://github.com/jamesmurdza/awesome-ai-sandboxes",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "sandboxes",
+        "sandboxing",
+        "tools",
+        "agents"
+      ],
+      "foundAt": "2026-12-18T01:17:10.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://axelera.ai/news/axelera-ai-unveils-titania-architecture-hpc-class-ai-responsiveness-without-liquid-cooled-racks-targeting-110b-underserved-market",
+      "title": "Axelera AI Unveils Titania Architecture: HPC-Class AI Responsiveness",
+      "url": "https://axelera.ai/news/axelera-ai-unveils-titania-architecture-hpc-class-ai-responsiveness-without-liquid-cooled-racks-targeting-110b-underserved-market",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "axelera",
+        "unveils",
+        "titania",
+        "architecture",
+        "hpc-class"
+      ],
+      "foundAt": "2026-12-17T19:09:14.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://coderats.llc",
+      "title": "Show HN: Sudoer – a Vim-first IDE built around agent CLIs and actor-driven flows",
+      "url": "https://coderats.llc",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "sudoer",
+        "vim-first",
+        "ide",
+        "built"
+      ],
+      "foundAt": "2026-12-17T17:16:13.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.jotlee.ai",
+      "title": "Show HN: Jotlee – AI-powered career toolkit",
+      "url": "https://www.jotlee.ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "jotlee",
+        "ai-powered",
+        "career",
+        "toolkit"
+      ],
+      "foundAt": "2026-12-17T17:09:13.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.lupovis.io/blog/ai-cve-farm-handover-micollab-pptp-police-domain-admin",
+      "title": "An AI attack farm took a US police domain through its phone system",
+      "url": "https://www.lupovis.io/blog/ai-cve-farm-handover-micollab-pptp-police-domain-admin",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "attack",
+        "farm",
+        "took",
+        "police",
+        "domain"
+      ],
+      "foundAt": "2026-12-17T16:02:03.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/openspans/openspans",
+      "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+      "url": "https://github.com/openspans/openspans",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "openspans",
+        "open-source",
+        "router",
+        "agent"
+      ],
+      "foundAt": "2026-12-17T14:33:08.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+      "title": "Signs of the times: AI tools are taking takeaway posters into the uncanny valley",
+      "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "signs",
+        "times",
+        "tools",
+        "are",
+        "taking"
+      ],
+      "foundAt": "2026-12-17T12:25:45.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "russia",
+        "lured",
+        "foreigners",
+        "fight",
+        "ukraine"
+      ],
+      "foundAt": "2026-12-17T11:32:09.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://github.com/mrsachindixit/dxit",
       "title": "Show HN: Dx it, increasing Accuracy and Saving tokens for AI based coding tools",
@@ -87,203 +256,36 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
-      "title": "Show HN: An AI agent for iOS developers who struggle with app marketing",
-      "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
+      "id": "https://github.com/TomerAberbach/profiler-md",
+      "title": "Show HN: profiler-md – Let your coding agent read performance profiles",
+      "url": "https://github.com/TomerAberbach/profiler-md",
       "source": "Hacker News",
       "category": "AI工具",
       "keywords": [
         "show",
-        "agent",
-        "ios",
-        "developers",
-        "who"
-      ],
-      "foundAt": "2026-12-16T13:02:08.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
-      "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
-      "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "general",
-        "purpose",
-        "agent",
+        "profiler-md",
+        "let",
+        "your",
         "coding"
       ],
-      "foundAt": "2026-12-16T12:35:28.000Z",
+      "foundAt": "2026-12-17T15:52:11.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d",
-      "title": "When Google's AI Told a Teen to Cut Off Her Parents",
-      "url": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d",
+      "id": "https://browsevo.com/arc-export",
+      "title": "Browsevo – Free Arc Export Converter",
+      "url": "https://browsevo.com/arc-export",
       "source": "Hacker News",
-      "category": "AI工具",
+      "category": "文件工具",
       "keywords": [
-        "when",
-        "google",
-        "told",
-        "teen",
-        "cut"
-      ],
-      "foundAt": "2026-12-16T08:05:07.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "attack",
-        "tools",
-        "are",
-        "making",
-        "margin"
-      ],
-      "foundAt": "2026-12-16T03:26:39.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/tautvilas/purr",
-      "title": "Show HN: Purr – review tool for AI generated code",
-      "url": "https://github.com/tautvilas/purr",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "purr",
-        "review",
-        "tool",
-        "generated"
-      ],
-      "foundAt": "2026-12-15T18:02:28.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/rajrajak99/kavach-ai",
-      "title": "Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches",
-      "url": "https://github.com/rajrajak99/kavach-ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "kavach",
-        "local",
-        "ast",
-        "security"
-      ],
-      "foundAt": "2026-12-15T16:23:46.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/taoeffect/dez",
-      "title": "Show HN: Dez – AI multimedia studio in a plain text editor",
-      "url": "https://github.com/taoeffect/dez",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "dez",
-        "multimedia",
-        "studio",
-        "plain"
-      ],
-      "foundAt": "2026-12-15T15:56:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/ankit-aglawe/sweepy",
-      "title": "Sweepy, an open-source cleaner for what AI coding tools leave behind",
-      "url": "https://github.com/ankit-aglawe/sweepy",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "sweepy",
-        "open-source",
-        "cleaner",
-        "what",
-        "coding"
-      ],
-      "foundAt": "2026-12-15T13:56:27.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex",
-      "title": "Free Open-Source Tools for Managing Your AI Stack and Database",
-      "url": "https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
+        "browsevo",
         "free",
-        "open-source",
-        "tools",
-        "managing",
-        "your"
+        "arc",
+        "export",
+        "converter"
       ],
-      "foundAt": "2026-12-15T04:14:39.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://strawly.ai/sign-in",
-      "title": "Show HN: Strawly, a market research tool for your agent",
-      "url": "https://strawly.ai/sign-in",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "strawly",
-        "market",
-        "research",
-        "tool"
-      ],
-      "foundAt": "2026-12-15T01:08:54.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.aikeyboard.in",
-      "title": "Show HN: AI Keyboard",
-      "url": "https://www.aikeyboard.in",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "keyboard"
-      ],
-      "foundAt": "2026-12-03T14:14:23.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.infyva.ai/tools/interview-question-generator",
-      "title": "Free interview question and rubric generator, no sign-up",
-      "url": "https://www.infyva.ai/tools/interview-question-generator",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "free",
-        "interview",
-        "question",
-        "rubric",
-        "generator"
-      ],
-      "foundAt": "2026-12-14T21:29:26.000Z",
+      "foundAt": "2026-12-17T12:39:40.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -386,19 +388,19 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
-      "title": "Can You Convert a Bitcoin Mining Rig into an AI Compute Node?",
-      "url": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
+      "id": "https://snipmill.com",
+      "title": "Show HN: Snipmill – compress, trim, convert and transcribe video and audio",
+      "url": "https://snipmill.com",
       "source": "Hacker News",
-      "category": "AI工具",
+      "category": "效率工具",
       "keywords": [
-        "can",
-        "you",
-        "convert",
-        "bitcoin",
-        "mining"
+        "show",
+        "snipmill",
+        "compress",
+        "trim",
+        "convert"
       ],
-      "foundAt": "2026-12-11T22:00:02.000Z",
+      "foundAt": "2026-12-11T19:15:39.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -416,6 +418,23 @@
         "converter"
       ],
       "foundAt": "2026-12-11T00:09:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://snapshot.hamsterbase.com",
+      "title": "Show HN: Convert HTML, Mhtml, and WebArchive Snapshots to Markdown/PDF Locally",
+      "url": "https://snapshot.hamsterbase.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "convert",
+        "html",
+        "mhtml",
+        "webarchive"
+      ],
+      "foundAt": "2026-12-10T18:26:12.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -488,19 +507,53 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://variation.app",
-      "title": "Show HN: Real-time audio converter on the web",
-      "url": "https://variation.app",
+      "id": "https://voltquote.axiom-studio.workers.dev",
+      "title": "VoltQuote – Free browser-based CCTV storage, PoE budget and quote calculator",
+      "url": "https://voltquote.axiom-studio.workers.dev",
       "source": "Hacker News",
-      "category": "文件工具",
+      "category": "计算器",
       "keywords": [
-        "show",
-        "real-time",
-        "audio",
-        "converter",
-        "web"
+        "voltquote",
+        "free",
+        "browser-based",
+        "cctv",
+        "storage"
       ],
-      "foundAt": "2026-12-01T09:09:32.000Z",
+      "foundAt": "2026-12-18T07:37:11.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://pickle.com/m/eFmZ07cfaT_0Ykjny752Ew",
+      "title": "Customs calculator for US/EU low-value parcels after the 2025-26 rule changes",
+      "url": "https://pickle.com/m/eFmZ07cfaT_0Ykjny752Ew",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "customs",
+        "calculator",
+        "low-value",
+        "parcels",
+        "after"
+      ],
+      "foundAt": "2026-12-18T06:27:22.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://chadnauseam.com/coding/random/calculator-app",
+      "title": "\"A calculator app? Anyone could make that\" (2025)",
+      "url": "https://chadnauseam.com/coding/random/calculator-app",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "calculator",
+        "app",
+        "anyone",
+        "could",
+        "make"
+      ],
+      "foundAt": "2026-12-18T02:01:11.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -774,22 +827,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
-      "title": "Theoretical physicists brace for AI's impact",
-      "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "theoretical",
-        "physicists",
-        "brace",
-        "impact"
-      ],
-      "foundAt": "2026-12-07T01:28:35.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://adaysince.com",
       "title": "Show HN: Days Since Calculator",
       "url": "https://adaysince.com",
@@ -806,6 +843,23 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://martechpricing.com/tools/email-tco-calculator",
+      "title": "Show HN: 12-Month Email Marketing TCO Calculator (list growth and tier jumps)",
+      "url": "https://martechpricing.com/tools/email-tco-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "month",
+        "email",
+        "marketing",
+        "tco"
+      ],
+      "foundAt": "2026-12-04T13:45:03.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://api.github.com/repos/RealDeerCall/PDF-Text-Table-Batch-Extractor",
       "title": "PDF-Text-Table-Batch-Extractor",
       "url": "https://api.github.com/repos/RealDeerCall/PDF-Text-Table-Batch-Extractor",
@@ -816,6 +870,257 @@
       ],
       "foundAt": "2026-12-13T11:58:27.000Z",
       "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
+      "title": "Show HN: An AI agent for iOS developers who struggle with app marketing",
+      "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "agent",
+        "ios",
+        "developers",
+        "who"
+      ],
+      "foundAt": "2026-12-16T13:02:08.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
+      "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+      "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "general",
+        "purpose",
+        "agent",
+        "coding"
+      ],
+      "foundAt": "2026-12-16T12:35:28.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d",
+      "title": "When Google's AI Told a Teen to Cut Off Her Parents",
+      "url": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "when",
+        "google",
+        "told",
+        "teen",
+        "cut"
+      ],
+      "foundAt": "2026-12-16T08:05:07.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "attack",
+        "tools",
+        "are",
+        "making",
+        "margin"
+      ],
+      "foundAt": "2026-12-16T03:26:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/tautvilas/purr",
+      "title": "Show HN: Purr – review tool for AI generated code",
+      "url": "https://github.com/tautvilas/purr",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "purr",
+        "review",
+        "tool",
+        "generated"
+      ],
+      "foundAt": "2026-12-15T18:02:28.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/rajrajak99/kavach-ai",
+      "title": "Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches",
+      "url": "https://github.com/rajrajak99/kavach-ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "kavach",
+        "local",
+        "ast",
+        "security"
+      ],
+      "foundAt": "2026-12-15T16:23:46.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/taoeffect/dez",
+      "title": "Show HN: Dez – AI multimedia studio in a plain text editor",
+      "url": "https://github.com/taoeffect/dez",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "dez",
+        "multimedia",
+        "studio",
+        "plain"
+      ],
+      "foundAt": "2026-12-15T15:56:53.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/ankit-aglawe/sweepy",
+      "title": "Sweepy, an open-source cleaner for what AI coding tools leave behind",
+      "url": "https://github.com/ankit-aglawe/sweepy",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "sweepy",
+        "open-source",
+        "cleaner",
+        "what",
+        "coding"
+      ],
+      "foundAt": "2026-12-15T13:56:27.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex",
+      "title": "Free Open-Source Tools for Managing Your AI Stack and Database",
+      "url": "https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "free",
+        "open-source",
+        "tools",
+        "managing",
+        "your"
+      ],
+      "foundAt": "2026-12-15T04:14:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://strawly.ai/sign-in",
+      "title": "Show HN: Strawly, a market research tool for your agent",
+      "url": "https://strawly.ai/sign-in",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "strawly",
+        "market",
+        "research",
+        "tool"
+      ],
+      "foundAt": "2026-12-15T01:08:54.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.aikeyboard.in",
+      "title": "Show HN: AI Keyboard",
+      "url": "https://www.aikeyboard.in",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "keyboard"
+      ],
+      "foundAt": "2026-12-03T14:14:23.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.infyva.ai/tools/interview-question-generator",
+      "title": "Free interview question and rubric generator, no sign-up",
+      "url": "https://www.infyva.ai/tools/interview-question-generator",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "free",
+        "interview",
+        "question",
+        "rubric",
+        "generator"
+      ],
+      "foundAt": "2026-12-14T21:29:26.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
+      "title": "Can You Convert a Bitcoin Mining Rig into an AI Compute Node?",
+      "url": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "can",
+        "you",
+        "convert",
+        "bitcoin",
+        "mining"
+      ],
+      "foundAt": "2026-12-11T22:00:02.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://variation.app",
+      "title": "Show HN: Real-time audio converter on the web",
+      "url": "https://variation.app",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "real-time",
+        "audio",
+        "converter",
+        "web"
+      ],
+      "foundAt": "2026-12-01T09:09:32.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
+      "title": "Theoretical physicists brace for AI's impact",
+      "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "theoretical",
+        "physicists",
+        "brace",
+        "impact"
+      ],
+      "foundAt": "2026-12-07T01:28:35.000Z",
+      "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -917,40 +1222,6 @@
         "free"
       ],
       "foundAt": "2026-12-13T20:50:22.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://snapshot.hamsterbase.com",
-      "title": "Show HN: Convert HTML, Mhtml, and WebArchive Snapshots to Markdown/PDF Locally",
-      "url": "https://snapshot.hamsterbase.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "convert",
-        "html",
-        "mhtml",
-        "webarchive"
-      ],
-      "foundAt": "2026-12-10T18:26:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://martechpricing.com/tools/email-tco-calculator",
-      "title": "Show HN: 12-Month Email Marketing TCO Calculator (list growth and tier jumps)",
-      "url": "https://martechpricing.com/tools/email-tco-calculator",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "month",
-        "email",
-        "marketing",
-        "tco"
-      ],
-      "foundAt": "2026-12-04T13:45:03.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -1446,23 +1717,6 @@
         "agentic"
       ],
       "foundAt": "2026-12-11T15:48:58.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://snipmill.com",
-      "title": "Show HN: Snipmill – compress, trim, convert and transcribe video and audio",
-      "url": "https://snipmill.com",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "snipmill",
-        "compress",
-        "trim",
-        "convert"
-      ],
-      "foundAt": "2026-12-11T19:15:39.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2257,245 +2511,6 @@
         "pasted"
       ],
       "foundAt": "2026-12-07T18:25:23.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://theoma.ai",
-      "title": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team",
-      "url": "https://theoma.ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "multiplayer",
-        "agents",
-        "sits",
-        "channels"
-      ],
-      "foundAt": "2026-12-07T18:15:39.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
-      "title": "lovo-ai-pro-2026",
-      "url": "https://api.github.com/repos/walkerjoko/lovo-ai-pro-2026",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "lovo-ai-pro-2026"
-      ],
-      "foundAt": "2026-11-28T15:30:52.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/riverstudio29/freepik-ai-pro-2026",
-      "title": "freepik-ai-pro-2026",
-      "url": "https://api.github.com/repos/riverstudio29/freepik-ai-pro-2026",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "freepik-ai-pro-2026"
-      ],
-      "foundAt": "2026-11-28T15:48:37.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/saadhall941/mem-ai-labs",
-      "title": "mem-ai-labs",
-      "url": "https://api.github.com/repos/saadhall941/mem-ai-labs",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "mem-ai-labs"
-      ],
-      "foundAt": "2026-11-28T14:35:25.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/snowwood1997/murf-ai-pro-2026",
-      "title": "murf-ai-pro-2026",
-      "url": "https://api.github.com/repos/snowwood1997/murf-ai-pro-2026",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "murf-ai-pro-2026"
-      ],
-      "foundAt": "2026-11-28T15:00:06.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://studybolt.ai",
-      "title": "StudyBolt – Every AI study tool combined into one platform",
-      "url": "https://studybolt.ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "studybolt",
-        "every",
-        "study",
-        "tool",
-        "combined"
-      ],
-      "foundAt": "2026-12-06T20:59:31.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort",
-      "title": "Try Pillowfort, an experimental game creation tool built with game creators",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "try",
-        "pillowfort",
-        "experimental",
-        "game",
-        "creation"
-      ],
-      "foundAt": "2026-12-03T18:21:24.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://nyneon.net/tools/ai-detector",
-      "title": "Free Private AI Text Detector in the Browser",
-      "url": "https://nyneon.net/tools/ai-detector",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "free",
-        "private",
-        "text",
-        "detector",
-        "browser"
-      ],
-      "foundAt": "2026-12-05T20:43:03.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://vrek.dasfad.com",
-      "title": "VREK A local lightweight knowledge graph toolkit to help guide your AI",
-      "url": "https://vrek.dasfad.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "vrek",
-        "local",
-        "lightweight",
-        "knowledge",
-        "graph"
-      ],
-      "foundAt": "2026-12-05T18:11:38.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/allenjoseph05/pithio",
-      "title": "Show HN: Fewer AI tokens. Better context. No silent information loss",
-      "url": "https://github.com/allenjoseph05/pithio",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "fewer",
-        "tokens",
-        "better",
-        "context"
-      ],
-      "foundAt": "2026-12-05T18:02:40.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/akadeepesh/contextzip",
-      "title": "Show HN: I've built contextzip, a tool to package codebase for a free AI chat",
-      "url": "https://github.com/akadeepesh/contextzip",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "built",
-        "contextzip",
-        "tool",
-        "package"
-      ],
-      "foundAt": "2026-12-05T08:19:10.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://vektormemory.com/blog/ai-coding-agents-2027",
-      "title": "AI coding agents in 2027: market report on 40 tools",
-      "url": "https://vektormemory.com/blog/ai-coding-agents-2027",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "coding",
-        "agents",
-        "market",
-        "report",
-        "tools"
-      ],
-      "foundAt": "2026-12-05T02:12:01.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/francozanardi/tscaps",
-      "title": "Show HN: Tscaps – Yet another browser video editor (HTML/CSS, WebCodecs, MCP)",
-      "url": "https://github.com/francozanardi/tscaps",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "tscaps",
-        "yet",
-        "another",
-        "browser"
-      ],
-      "foundAt": "2026-11-30T19:20:00.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/insanai/sibuna",
-      "title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
-      "url": "https://github.com/insanai/sibuna",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "sibuna",
-        "foss",
-        "easy",
-        "clustered"
-      ],
-      "foundAt": "2026-11-30T03:26:08.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://vyroclipping.org",
-      "title": "Show HN: Vyro Clipping Calculator – what your views actually pay",
-      "url": "https://vyroclipping.org",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "vyro",
-        "clipping",
-        "calculator",
-        "what"
-      ],
-      "foundAt": "2026-11-17T22:51:06.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
