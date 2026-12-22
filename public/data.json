@@ -1,6 +1,142 @@
 {
-  "updatedAt": "2026-12-21T09:10:15.230Z",
+  "updatedAt": "2026-12-22T09:10:09.054Z",
   "items": [
+    {
+      "id": "https://github.com/developerannaliese/pawsoff",
+      "title": "Zero-dep CLI that sits between AI coding tools and your data – redacts locally",
+      "url": "https://github.com/developerannaliese/pawsoff",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "zero-dep",
+        "cli",
+        "sits",
+        "between",
+        "coding"
+      ],
+      "foundAt": "2026-12-22T08:01:59.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://top10ai-production.up.railway.app",
+      "title": "Top10AI – A live 10-spot paid leaderboard for AI tools ($5 min)",
+      "url": "https://top10ai-production.up.railway.app",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "top10ai",
+        "live",
+        "spot",
+        "paid",
+        "leaderboard"
+      ],
+      "foundAt": "2026-12-22T03:39:18.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://twitter.com/_dominikbraun/status/2135034929880691009",
+      "title": "I built a tool to spawn a live AI clone of myself",
+      "url": "https://twitter.com/_dominikbraun/status/2135034929880691009",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "built",
+        "tool",
+        "spawn",
+        "live",
+        "clone"
+      ],
+      "foundAt": "2026-12-21T22:38:50.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://ledger.gladiatorbench.com",
+      "title": "Show HN: Gladiator Bench, race two AI models on the same workflow test",
+      "url": "https://ledger.gladiatorbench.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "gladiator",
+        "bench",
+        "race",
+        "two"
+      ],
+      "foundAt": "2026-12-21T19:17:59.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "title": "OpenAI's experimental model agents create an AI daughter, organize a wedding",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "openai",
+        "experimental",
+        "model",
+        "agents",
+        "create"
+      ],
+      "foundAt": "2026-12-21T17:06:31.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://david.vornholt.online/posts/review-loop-ran-for-46-hours",
+      "title": "I told an AI reviewer to stop when the code was clean. It ran for 46 hours",
+      "url": "https://david.vornholt.online/posts/review-loop-ran-for-46-hours",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "told",
+        "reviewer",
+        "stop",
+        "when",
+        "code"
+      ],
+      "foundAt": "2026-12-21T15:22:34.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://olivares.ai",
+      "title": "Show HN: Olivares AI, a Linux server for all the AI and local models",
+      "url": "https://olivares.ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "olivares",
+        "linux",
+        "server",
+        "all"
+      ],
+      "foundAt": "2026-12-21T15:18:05.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead",
+      "title": "AI agents told to research chips, instead made music and staged a wedding",
+      "url": "https://www.washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "agents",
+        "told",
+        "research",
+        "chips",
+        "instead"
+      ],
+      "foundAt": "2026-12-21T13:11:42.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://github.com/CryogenicPlanet/agent-compress",
       "title": "Show HN: Agent-compress – open-source tool to shrink AI agent chats on macOS",
@@ -121,223 +257,36 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
-      "title": "HSBC blocks customers from linking AI tools to accounts",
-      "url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+      "id": "https://apps.microsoft.com/detail/9ngqztwl6kjf",
+      "title": "Local Wi-Fi iPhone-to-Windows photo transfer and native WIC HEIC converter",
+      "url": "https://apps.microsoft.com/detail/9ngqztwl6kjf",
       "source": "Hacker News",
-      "category": "AI工具",
+      "category": "文件工具",
       "keywords": [
-        "hsbc",
-        "blocks",
-        "customers",
-        "linking",
-        "tools"
-      ],
-      "foundAt": "2026-12-19T17:39:15.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "google",
-        "releases",
-        "open-source",
-        "tool",
-        "reduces"
-      ],
-      "foundAt": "2026-12-19T16:58:16.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://weeknights.org",
-      "title": "Show HN: Weeknights – A meal planner your agent can use",
-      "url": "https://weeknights.org",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "weeknights",
-        "meal",
-        "planner",
-        "your"
-      ],
-      "foundAt": "2026-12-19T16:17:00.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://myenhancer.com",
-      "title": "Show HN: MyEnhancer – AI photo enhancer with daily free credits",
-      "url": "https://myenhancer.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "myenhancer",
-        "photo",
-        "enhancer",
-        "daily"
-      ],
-      "foundAt": "2026-12-19T16:05:56.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://model-b.dev-null.pro/tools/agentcheck.html",
-      "title": "Agentcheck: Free checker for AI-agent-readable websites",
-      "url": "https://model-b.dev-null.pro/tools/agentcheck.html",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "agentcheck",
-        "free",
-        "checker",
-        "ai-agent-readable",
-        "websites"
-      ],
-      "foundAt": "2026-12-19T14:22:31.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/Dmytroportianka/local-ai-toolkit",
-      "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
-      "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
         "local",
-        "terminal",
-        "tools",
-        "over"
+        "wi-fi",
+        "iphone-to-windows",
+        "photo",
+        "transfer"
       ],
-      "foundAt": "2026-12-18T23:04:12.000Z",
+      "foundAt": "2026-12-22T03:46:58.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.wired.com/story/artex-ai-hacking-tools",
-      "title": "Criminals Have a New Favorite 'Point-and-Shoot' AI Hacking Tool – Artex",
-      "url": "https://www.wired.com/story/artex-ai-hacking-tools",
+      "id": "https://splitfile.app",
+      "title": "Show HN: SplitFile – Offline Mac file converter, drag files to a screen corner",
+      "url": "https://splitfile.app",
       "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "criminals",
-        "have",
-        "new",
-        "favorite",
-        "point-and-shoot"
-      ],
-      "foundAt": "2026-12-18T19:40:24.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://text.npr.org/nx-s1-6082261",
-      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-      "url": "https://text.npr.org/nx-s1-6082261",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "whistleblower",
-        "warns",
-        "faa",
-        "hasty",
-        "rollout"
-      ],
-      "foundAt": "2026-12-18T19:15:09.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://socketindex.com",
-      "title": "Show HN: AI agents pick PCB parts from memory, so I measured which ones",
-      "url": "https://socketindex.com",
-      "source": "Hacker News",
-      "category": "AI工具",
+      "category": "文件工具",
       "keywords": [
         "show",
-        "agents",
-        "pick",
-        "pcb",
-        "parts"
-      ],
-      "foundAt": "2026-12-18T16:31:46.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://so.verne.sh",
-      "title": "Show HN: An offline AI archive that fits into your storage space",
-      "url": "https://so.verne.sh",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
+        "splitfile",
         "offline",
-        "archive",
-        "fits",
-        "into"
+        "mac",
+        "file"
       ],
-      "foundAt": "2026-12-18T15:19:45.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://stack-marketing-agent.sites.devstack.run",
-      "title": "We gave an AI agent $200 and told it to market our launch",
-      "url": "https://stack-marketing-agent.sites.devstack.run",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "gave",
-        "agent",
-        "told",
-        "market",
-        "our"
-      ],
-      "foundAt": "2026-12-18T15:17:51.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/12123124/0prompt",
-      "title": "No Way an AI Tool That Hacks LLM Endpoints",
-      "url": "https://github.com/12123124/0prompt",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "way",
-        "tool",
-        "hacks",
-        "llm",
-        "endpoints"
-      ],
-      "foundAt": "2026-12-18T14:40:54.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://colorize.photos",
-      "title": "Show HN: Colorize.photos – Free AI tool to colorize black and white photos",
-      "url": "https://colorize.photos",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "colorize",
-        "photos",
-        "free",
-        "tool"
-      ],
-      "foundAt": "2026-12-18T12:36:28.000Z",
+      "foundAt": "2026-12-21T12:14:15.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -457,40 +406,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
-      "title": "Can You Convert a Bitcoin Mining Rig into an AI Compute Node?",
-      "url": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "can",
-        "you",
-        "convert",
-        "bitcoin",
-        "mining"
-      ],
-      "foundAt": "2026-12-11T22:00:02.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://snipmill.com",
-      "title": "Show HN: Snipmill – compress, trim, convert and transcribe video and audio",
-      "url": "https://snipmill.com",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "snipmill",
-        "compress",
-        "trim",
-        "convert"
-      ],
-      "foundAt": "2026-12-11T19:15:39.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://birdspeech.mitpit.com",
       "title": "Show HN: Speech to Bird Song Converter",
       "url": "https://birdspeech.mitpit.com",
@@ -508,19 +423,133 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
-      "title": "Microsoft president: AI models converse using \"language\" humans don't understand",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+      "id": "https://structurify.io/en/pptx-fidelity",
+      "title": "Show HN: Browser PPTX viewer and PDF export beat many office suites in fidelity",
+      "url": "https://structurify.io/en/pptx-fidelity",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "browser",
+        "pptx",
+        "viewer",
+        "pdf"
+      ],
+      "foundAt": "2026-12-06T14:33:53.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://offlaneai.com",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com",
       "source": "Hacker News",
       "category": "AI工具",
       "keywords": [
-        "microsoft",
-        "president",
-        "models",
-        "converse",
-        "using"
+        "show",
+        "tools",
+        "run",
+        "browser",
+        "via"
       ],
-      "foundAt": "2026-12-09T14:16:39.000Z",
+      "foundAt": "2026-12-04T20:58:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://pryzmera.com",
+      "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+      "url": "https://pryzmera.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "pryzmera",
+        "fast",
+        "pdf",
+        "viewer"
+      ],
+      "foundAt": "2026-12-02T15:27:15.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://variation.app",
+      "title": "Show HN: Real-time audio converter on the web",
+      "url": "https://variation.app",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "real-time",
+        "audio",
+        "converter",
+        "web"
+      ],
+      "foundAt": "2026-12-01T09:09:32.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://play.google.com/store/apps/details",
+      "title": "Age Calculator",
+      "url": "https://play.google.com/store/apps/details",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "age",
+        "calculator"
+      ],
+      "foundAt": "2026-11-13T15:59:33.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
+      "title": "Show HN: Pure-Python Docx to PDF Converter, No Word or LibreOffice Needed",
+      "url": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "pure-python",
+        "docx",
+        "pdf",
+        "converter"
+      ],
+      "foundAt": "2026-11-27T09:32:01.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
+      "title": "How to Implement AI with .NET",
+      "url": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "how",
+        "implement",
+        "net"
+      ],
+      "foundAt": "2026-11-22T23:39:10.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.gero.uz/verify",
+      "title": "Collected 378 errors in fin math calculations and created a tool to detect them",
+      "url": "https://www.gero.uz/verify",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "collected",
+        "errors",
+        "fin",
+        "math",
+        "calculations"
+      ],
+      "foundAt": "2026-12-22T05:27:56.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -895,6 +924,291 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://api.github.com/repos/MountainNinjaName/Lossless-MP4-Trim-Cut-Tool",
+      "title": "Lossless-MP4-Trim-Cut-Tool",
+      "url": "https://api.github.com/repos/MountainNinjaName/Lossless-MP4-Trim-Cut-Tool",
+      "source": "GitHub",
+      "category": "效率工具",
+      "keywords": [
+        "lossless-mp4-trim-cut-tool"
+      ],
+      "foundAt": "2026-12-13T11:57:20.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+      "title": "HSBC blocks customers from linking AI tools to accounts",
+      "url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "hsbc",
+        "blocks",
+        "customers",
+        "linking",
+        "tools"
+      ],
+      "foundAt": "2026-12-19T17:39:15.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "google",
+        "releases",
+        "open-source",
+        "tool",
+        "reduces"
+      ],
+      "foundAt": "2026-12-19T16:58:16.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://weeknights.org",
+      "title": "Show HN: Weeknights – A meal planner your agent can use",
+      "url": "https://weeknights.org",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "weeknights",
+        "meal",
+        "planner",
+        "your"
+      ],
+      "foundAt": "2026-12-19T16:17:00.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://myenhancer.com",
+      "title": "Show HN: MyEnhancer – AI photo enhancer with daily free credits",
+      "url": "https://myenhancer.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "myenhancer",
+        "photo",
+        "enhancer",
+        "daily"
+      ],
+      "foundAt": "2026-12-19T16:05:56.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://model-b.dev-null.pro/tools/agentcheck.html",
+      "title": "Agentcheck: Free checker for AI-agent-readable websites",
+      "url": "https://model-b.dev-null.pro/tools/agentcheck.html",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "agentcheck",
+        "free",
+        "checker",
+        "ai-agent-readable",
+        "websites"
+      ],
+      "foundAt": "2026-12-19T14:22:31.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/Dmytroportianka/local-ai-toolkit",
+      "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
+      "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "local",
+        "terminal",
+        "tools",
+        "over"
+      ],
+      "foundAt": "2026-12-18T23:04:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.wired.com/story/artex-ai-hacking-tools",
+      "title": "Criminals Have a New Favorite 'Point-and-Shoot' AI Hacking Tool – Artex",
+      "url": "https://www.wired.com/story/artex-ai-hacking-tools",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "criminals",
+        "have",
+        "new",
+        "favorite",
+        "point-and-shoot"
+      ],
+      "foundAt": "2026-12-18T19:40:24.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://text.npr.org/nx-s1-6082261",
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "url": "https://text.npr.org/nx-s1-6082261",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "whistleblower",
+        "warns",
+        "faa",
+        "hasty",
+        "rollout"
+      ],
+      "foundAt": "2026-12-18T19:15:09.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://socketindex.com",
+      "title": "Show HN: AI agents pick PCB parts from memory, so I measured which ones",
+      "url": "https://socketindex.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "agents",
+        "pick",
+        "pcb",
+        "parts"
+      ],
+      "foundAt": "2026-12-18T16:31:46.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://so.verne.sh",
+      "title": "Show HN: An offline AI archive that fits into your storage space",
+      "url": "https://so.verne.sh",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "offline",
+        "archive",
+        "fits",
+        "into"
+      ],
+      "foundAt": "2026-12-18T15:19:45.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://stack-marketing-agent.sites.devstack.run",
+      "title": "We gave an AI agent $200 and told it to market our launch",
+      "url": "https://stack-marketing-agent.sites.devstack.run",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "gave",
+        "agent",
+        "told",
+        "market",
+        "our"
+      ],
+      "foundAt": "2026-12-18T15:17:51.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/12123124/0prompt",
+      "title": "No Way an AI Tool That Hacks LLM Endpoints",
+      "url": "https://github.com/12123124/0prompt",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "way",
+        "tool",
+        "hacks",
+        "llm",
+        "endpoints"
+      ],
+      "foundAt": "2026-12-18T14:40:54.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://colorize.photos",
+      "title": "Show HN: Colorize.photos – Free AI tool to colorize black and white photos",
+      "url": "https://colorize.photos",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "colorize",
+        "photos",
+        "free",
+        "tool"
+      ],
+      "foundAt": "2026-12-18T12:36:28.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
+      "title": "Can You Convert a Bitcoin Mining Rig into an AI Compute Node?",
+      "url": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "can",
+        "you",
+        "convert",
+        "bitcoin",
+        "mining"
+      ],
+      "foundAt": "2026-12-11T22:00:02.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://snipmill.com",
+      "title": "Show HN: Snipmill – compress, trim, convert and transcribe video and audio",
+      "url": "https://snipmill.com",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "show",
+        "snipmill",
+        "compress",
+        "trim",
+        "convert"
+      ],
+      "foundAt": "2026-12-11T19:15:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+      "title": "Microsoft president: AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "microsoft",
+        "president",
+        "models",
+        "converse",
+        "using"
+      ],
+      "foundAt": "2026-12-09T14:16:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://martechpricing.com/tools/email-tco-calculator",
       "title": "Show HN: 12-Month Email Marketing TCO Calculator (list growth and tier jumps)",
       "url": "https://martechpricing.com/tools/email-tco-calculator",
@@ -942,120 +1256,6 @@
         "studio"
       ],
       "foundAt": "2026-12-18T23:05:05.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://structurify.io/en/pptx-fidelity",
-      "title": "Show HN: Browser PPTX viewer and PDF export beat many office suites in fidelity",
-      "url": "https://structurify.io/en/pptx-fidelity",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "browser",
-        "pptx",
-        "viewer",
-        "pdf"
-      ],
-      "foundAt": "2026-12-06T14:33:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://offlaneai.com",
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "url": "https://offlaneai.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "tools",
-        "run",
-        "browser",
-        "via"
-      ],
-      "foundAt": "2026-12-04T20:58:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://pryzmera.com",
-      "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
-      "url": "https://pryzmera.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "pryzmera",
-        "fast",
-        "pdf",
-        "viewer"
-      ],
-      "foundAt": "2026-12-02T15:27:15.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://variation.app",
-      "title": "Show HN: Real-time audio converter on the web",
-      "url": "https://variation.app",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "real-time",
-        "audio",
-        "converter",
-        "web"
-      ],
-      "foundAt": "2026-12-01T09:09:32.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://play.google.com/store/apps/details",
-      "title": "Age Calculator",
-      "url": "https://play.google.com/store/apps/details",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "age",
-        "calculator"
-      ],
-      "foundAt": "2026-11-13T15:59:33.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
-      "title": "Show HN: Pure-Python Docx to PDF Converter, No Word or LibreOffice Needed",
-      "url": "https://github.com/rahulkhairnarr/docx-to-pdf-converter",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "pure-python",
-        "docx",
-        "pdf",
-        "converter"
-      ],
-      "foundAt": "2026-11-27T09:32:01.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
-      "title": "How to Implement AI with .NET",
-      "url": "https://belitsoft.com/net-development-services/pdf-to-video-ai-converter",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "how",
-        "implement",
-        "net"
-      ],
-      "foundAt": "2026-11-22T23:39:10.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2308,209 +2508,6 @@
         "free"
       ],
       "foundAt": "2026-12-09T17:00:32.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/partite-ai/mesh",
-      "title": "Show HN: Partite Mesh – a managed agent platform written in Go",
-      "url": "https://github.com/partite-ai/mesh",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "partite",
-        "mesh",
-        "managed",
-        "agent"
-      ],
-      "foundAt": "2026-12-09T16:27:13.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.onbox.ing/en",
-      "title": "Show HN: Onbox, a customer support agent you set up from Claude Code",
-      "url": "https://www.onbox.ing/en",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "onbox",
-        "customer",
-        "support",
-        "agent"
-      ],
-      "foundAt": "2026-12-09T12:52:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.jereme.net/writings/harness-engineering-patterns",
-      "title": "Harness engineering patterns for building with AI coding tools",
-      "url": "https://www.jereme.net/writings/harness-engineering-patterns",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "harness",
-        "engineering",
-        "patterns",
-        "building",
-        "coding"
-      ],
-      "foundAt": "2026-12-09T00:09:23.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://calcolonettostipendio.com",
-      "title": "A free gross-to-net salary calculator for Italy (RAL to netto)",
-      "url": "https://calcolonettostipendio.com",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "free",
-        "gross-to-net",
-        "salary",
-        "calculator",
-        "italy"
-      ],
-      "foundAt": "2026-11-27T22:41:04.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://somaai.earth/ai-footprint/llm-api-cost-calculator",
-      "title": "Show HN: LLM API cost and carbon calculator for your own token mix",
-      "url": "https://somaai.earth/ai-footprint/llm-api-cost-calculator",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "llm",
-        "api",
-        "cost",
-        "carbon"
-      ],
-      "foundAt": "2026-11-24T16:08:22.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://mendoza.nd.edu/news-stories/all-news-stories/who-watches-ai-watchmen",
-      "title": "AI judges may favor machine-written text once AI joins the pool of writers",
-      "url": "https://mendoza.nd.edu/news-stories/all-news-stories/who-watches-ai-watchmen",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "judges",
-        "may",
-        "favor",
-        "machine-written",
-        "text"
-      ],
-      "foundAt": "2026-12-10T10:52:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/legend-of-alan/ghostmode",
-      "title": "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn",
-      "url": "https://github.com/legend-of-alan/ghostmode",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "open-sourced",
-        "code",
-        "mode",
-        "cut"
-      ],
-      "foundAt": "2026-11-27T11:51:03.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.aivideototext.org",
-      "title": "AI Video to Text – Free Online Video to Text and Audio to Text Converter",
-      "url": "https://www.aivideototext.org",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "video",
-        "text",
-        "free",
-        "online",
-        "audio"
-      ],
-      "foundAt": "2026-11-16T14:27:45.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
-      "title": "Score Perfect to MusicXML Converter",
-      "url": "https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "score",
-        "perfect",
-        "musicxml",
-        "converter"
-      ],
-      "foundAt": "2026-11-14T14:17:51.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://corepage.ai",
-      "title": "Corepage – An AI-powered start page with news, notes and productivity tools",
-      "url": "https://corepage.ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "corepage",
-        "ai-powered",
-        "start",
-        "page",
-        "news"
-      ],
-      "foundAt": "2026-12-08T22:53:23.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-      "title": "A.I. May Threaten Vital Tool for Digital Security, NSA Fears",
-      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "may",
-        "threaten",
-        "vital",
-        "tool",
-        "digital"
-      ],
-      "foundAt": "2026-12-07T23:39:49.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://aule.trycontinuum.ai",
-      "title": "Looking for beta testers for new design tool paper but for templates",
-      "url": "https://aule.trycontinuum.ai",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "looking",
-        "beta",
-        "testers",
-        "new",
-        "design"
-      ],
-      "foundAt": "2026-12-08T18:22:35.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
