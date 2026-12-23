@@ -1,6 +1,159 @@
 {
-  "updatedAt": "2026-12-22T09:10:09.054Z",
+  "updatedAt": "2026-12-23T08:53:57.653Z",
   "items": [
+    {
+      "id": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "title": "Update: Google took down the blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "update",
+        "google",
+        "took",
+        "down",
+        "blog"
+      ],
+      "foundAt": "2026-12-23T06:40:41.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.tomshardware.com/software/applications/new-open-source-tool-revives-searching-the-shuttered-annas-archive-swarmholler-packs-11-86-million-records-into-1-71-gib-draws-ai-coding-scrutiny",
+      "title": "New open-source tool revives searching the shuttered Anna's Archive–Swarmholler",
+      "url": "https://www.tomshardware.com/software/applications/new-open-source-tool-revives-searching-the-shuttered-annas-archive-swarmholler-packs-11-86-million-records-into-1-71-gib-draws-ai-coding-scrutiny",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "new",
+        "open-source",
+        "tool",
+        "revives",
+        "searching"
+      ],
+      "foundAt": "2026-12-23T05:58:02.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://loopibot.com",
+      "title": "Show HN: Loopi, AI/Automation power tools for everyone",
+      "url": "https://loopibot.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "loopi",
+        "automation",
+        "power",
+        "tools"
+      ],
+      "foundAt": "2026-12-22T23:34:54.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://geteverydaytools.com/ai/token-counter",
+      "title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
+      "url": "https://geteverydaytools.com/ai/token-counter",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "free",
+        "in-browser",
+        "tools",
+        "devs"
+      ],
+      "foundAt": "2026-12-22T20:04:53.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
+      "title": "Grammarly and Authors Settle Lawsuit over A.I. Tool",
+      "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "grammarly",
+        "authors",
+        "settle",
+        "lawsuit",
+        "over"
+      ],
+      "foundAt": "2026-12-22T20:00:32.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+      "title": "Anthropic's offer to fund biology research turns humans into tools of AI",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "anthropic",
+        "offer",
+        "fund",
+        "biology",
+        "research"
+      ],
+      "foundAt": "2026-12-22T16:14:17.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://davidgu.dev/prodbench",
+      "title": "I audited 36 apps from 6 AI coding tools; 1 passed after security checks",
+      "url": "https://davidgu.dev/prodbench",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "audited",
+        "apps",
+        "coding",
+        "tools",
+        "passed"
+      ],
+      "foundAt": "2026-12-22T15:40:17.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/airowe/syrup-ai-kit",
+      "title": "Show HN: Syrup AI Kit – build and test Siri AI tools for iOS 27.3",
+      "url": "https://github.com/airowe/syrup-ai-kit",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "syrup",
+        "kit",
+        "build",
+        "test"
+      ],
+      "foundAt": "2026-12-22T15:29:34.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://hyperfence.io/blog/ai-told-me-to-let-a-stranger-into-my-home",
+      "title": "AI told me to let a stranger into my home while my children slept",
+      "url": "https://hyperfence.io/blog/ai-told-me-to-let-a-stranger-into-my-home",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "told",
+        "let",
+        "stranger",
+        "into",
+        "home"
+      ],
+      "foundAt": "2026-12-22T13:19:16.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://github.com/developerannaliese/pawsoff",
       "title": "Zero-dep CLI that sits between AI coding tools and your data – redacts locally",
@@ -70,189 +223,19 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
-      "title": "OpenAI's experimental model agents create an AI daughter, organize a wedding",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "id": "https://celpix.app",
+      "title": "Show HN: Celpix – Local-only browser sprite sheet tools and FNF XML converter",
+      "url": "https://celpix.app",
       "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "openai",
-        "experimental",
-        "model",
-        "agents",
-        "create"
-      ],
-      "foundAt": "2026-12-21T17:06:31.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://david.vornholt.online/posts/review-loop-ran-for-46-hours",
-      "title": "I told an AI reviewer to stop when the code was clean. It ran for 46 hours",
-      "url": "https://david.vornholt.online/posts/review-loop-ran-for-46-hours",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "told",
-        "reviewer",
-        "stop",
-        "when",
-        "code"
-      ],
-      "foundAt": "2026-12-21T15:22:34.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://olivares.ai",
-      "title": "Show HN: Olivares AI, a Linux server for all the AI and local models",
-      "url": "https://olivares.ai",
-      "source": "Hacker News",
-      "category": "AI工具",
+      "category": "文件工具",
       "keywords": [
         "show",
-        "olivares",
-        "linux",
-        "server",
-        "all"
+        "celpix",
+        "local-only",
+        "browser",
+        "sprite"
       ],
-      "foundAt": "2026-12-21T15:18:05.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead",
-      "title": "AI agents told to research chips, instead made music and staged a wedding",
-      "url": "https://www.washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "agents",
-        "told",
-        "research",
-        "chips",
-        "instead"
-      ],
-      "foundAt": "2026-12-21T13:11:42.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/CryogenicPlanet/agent-compress",
-      "title": "Show HN: Agent-compress – open-source tool to shrink AI agent chats on macOS",
-      "url": "https://github.com/CryogenicPlanet/agent-compress",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "agent-compress",
-        "open-source",
-        "tool",
-        "shrink"
-      ],
-      "foundAt": "2026-12-21T07:43:15.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/sigmashakeinc/sigmashake",
-      "title": "Show HN: Open-source guardrails for AI coding agents",
-      "url": "https://github.com/sigmashakeinc/sigmashake",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "open-source",
-        "guardrails",
-        "coding",
-        "agents"
-      ],
-      "foundAt": "2026-12-21T03:50:33.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
-      "title": "He Built an AI Tool to Fix Networks. Hackers Turned It into a Weapon",
-      "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "built",
-        "tool",
-        "fix",
-        "networks",
-        "hackers"
-      ],
-      "foundAt": "2026-12-21T02:13:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://hbr.org/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill",
-      "title": "AI Is Making Risk Tolerance a Core Leadership Skill",
-      "url": "https://hbr.org/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "making",
-        "risk",
-        "tolerance",
-        "core",
-        "leadership"
-      ],
-      "foundAt": "2026-12-20T16:32:24.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "whistleblower",
-        "warns",
-        "faa",
-        "hasty",
-        "rollout"
-      ],
-      "foundAt": "2026-12-18T19:32:48.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/xibe-ai/xibe",
-      "title": "Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
-      "url": "https://github.com/xibe-ai/xibe",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "xibe",
-        "coding",
-        "agent",
-        "starts"
-      ],
-      "foundAt": "2026-12-20T06:11:45.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://tools.spbasic.com/lip-sync-studio",
-      "title": "Show HN: Lip-sync cartoon avatars in the browser (no AI model, no upload)",
-      "url": "https://tools.spbasic.com/lip-sync-studio",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "lip-sync",
-        "cartoon",
-        "avatars",
-        "browser"
-      ],
-      "foundAt": "2026-12-20T05:39:33.000Z",
+      "foundAt": "2026-12-22T09:24:26.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -537,19 +520,19 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.gero.uz/verify",
-      "title": "Collected 378 errors in fin math calculations and created a tool to detect them",
-      "url": "https://www.gero.uz/verify",
+      "id": "https://tokenhubs.dev",
+      "title": "Show HN: TokenHubs – Monthly LLM API cost calculator, shareable links",
+      "url": "https://tokenhubs.dev",
       "source": "Hacker News",
       "category": "计算器",
       "keywords": [
-        "collected",
-        "errors",
-        "fin",
-        "math",
-        "calculations"
+        "show",
+        "tokenhubs",
+        "monthly",
+        "llm",
+        "api"
       ],
-      "foundAt": "2026-12-22T05:27:56.000Z",
+      "foundAt": "2026-12-22T15:10:25.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -924,6 +907,19 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://api.github.com/repos/RealDeerCall/PDF-Text-Table-Batch-Extractor",
+      "title": "PDF-Text-Table-Batch-Extractor",
+      "url": "https://api.github.com/repos/RealDeerCall/PDF-Text-Table-Batch-Extractor",
+      "source": "GitHub",
+      "category": "文件工具",
+      "keywords": [
+        "pdf-text-table-batch-extractor"
+      ],
+      "foundAt": "2026-12-13T11:58:27.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://api.github.com/repos/MountainNinjaName/Lossless-MP4-Trim-Cut-Tool",
       "title": "Lossless-MP4-Trim-Cut-Tool",
       "url": "https://api.github.com/repos/MountainNinjaName/Lossless-MP4-Trim-Cut-Tool",
@@ -934,6 +930,210 @@
       ],
       "foundAt": "2026-12-13T11:57:20.000Z",
       "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "title": "OpenAI's experimental model agents create an AI daughter, organize a wedding",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "openai",
+        "experimental",
+        "model",
+        "agents",
+        "create"
+      ],
+      "foundAt": "2026-12-21T17:06:31.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://david.vornholt.online/posts/review-loop-ran-for-46-hours",
+      "title": "I told an AI reviewer to stop when the code was clean. It ran for 46 hours",
+      "url": "https://david.vornholt.online/posts/review-loop-ran-for-46-hours",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "told",
+        "reviewer",
+        "stop",
+        "when",
+        "code"
+      ],
+      "foundAt": "2026-12-21T15:22:34.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://olivares.ai",
+      "title": "Show HN: Olivares AI, a Linux server for all the AI and local models",
+      "url": "https://olivares.ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "olivares",
+        "linux",
+        "server",
+        "all"
+      ],
+      "foundAt": "2026-12-21T15:18:05.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead",
+      "title": "AI agents told to research chips, instead made music and staged a wedding",
+      "url": "https://www.washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "agents",
+        "told",
+        "research",
+        "chips",
+        "instead"
+      ],
+      "foundAt": "2026-12-21T13:11:42.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/CryogenicPlanet/agent-compress",
+      "title": "Show HN: Agent-compress – open-source tool to shrink AI agent chats on macOS",
+      "url": "https://github.com/CryogenicPlanet/agent-compress",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "agent-compress",
+        "open-source",
+        "tool",
+        "shrink"
+      ],
+      "foundAt": "2026-12-21T07:43:15.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/sigmashakeinc/sigmashake",
+      "title": "Show HN: Open-source guardrails for AI coding agents",
+      "url": "https://github.com/sigmashakeinc/sigmashake",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "open-source",
+        "guardrails",
+        "coding",
+        "agents"
+      ],
+      "foundAt": "2026-12-21T03:50:33.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+      "title": "He Built an AI Tool to Fix Networks. Hackers Turned It into a Weapon",
+      "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "built",
+        "tool",
+        "fix",
+        "networks",
+        "hackers"
+      ],
+      "foundAt": "2026-12-21T02:13:55.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://hbr.org/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill",
+      "title": "AI Is Making Risk Tolerance a Core Leadership Skill",
+      "url": "https://hbr.org/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "making",
+        "risk",
+        "tolerance",
+        "core",
+        "leadership"
+      ],
+      "foundAt": "2026-12-20T16:32:24.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "whistleblower",
+        "warns",
+        "faa",
+        "hasty",
+        "rollout"
+      ],
+      "foundAt": "2026-12-18T19:32:48.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/xibe-ai/xibe",
+      "title": "Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
+      "url": "https://github.com/xibe-ai/xibe",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "xibe",
+        "coding",
+        "agent",
+        "starts"
+      ],
+      "foundAt": "2026-12-20T06:11:45.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://tools.spbasic.com/lip-sync-studio",
+      "title": "Show HN: Lip-sync cartoon avatars in the browser (no AI model, no upload)",
+      "url": "https://tools.spbasic.com/lip-sync-studio",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "lip-sync",
+        "cartoon",
+        "avatars",
+        "browser"
+      ],
+      "foundAt": "2026-12-20T05:39:33.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.gero.uz/verify",
+      "title": "Collected 378 errors in fin math calculations and created a tool to detect them",
+      "url": "https://www.gero.uz/verify",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "collected",
+        "errors",
+        "fin",
+        "math",
+        "calculations"
+      ],
+      "foundAt": "2026-12-22T05:27:56.000Z",
+      "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -1443,19 +1643,6 @@
       ],
       "foundAt": "2026-12-10T18:26:12.000Z",
       "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/RealDeerCall/PDF-Text-Table-Batch-Extractor",
-      "title": "PDF-Text-Table-Batch-Extractor",
-      "url": "https://api.github.com/repos/RealDeerCall/PDF-Text-Table-Batch-Extractor",
-      "source": "GitHub",
-      "category": "文件工具",
-      "keywords": [
-        "pdf-text-table-batch-extractor"
-      ],
-      "foundAt": "2026-12-13T11:58:27.000Z",
-      "score": 45,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -2325,189 +2512,6 @@
         "reproducible"
       ],
       "foundAt": "2026-12-11T15:52:00.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.aicredits.space",
-      "title": "Free credits for AI tokens, GPUs and Agentic tools",
-      "url": "https://www.aicredits.space",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "free",
-        "credits",
-        "tokens",
-        "gpus",
-        "agentic"
-      ],
-      "foundAt": "2026-12-11T15:48:58.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://twostrangers.org",
-      "title": "Show HN: I built an anonymous chat site with AI and Cloudflare",
-      "url": "https://twostrangers.org",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "built",
-        "anonymous",
-        "chat",
-        "site"
-      ],
-      "foundAt": "2026-12-12T02:43:09.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://merrai.co",
-      "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
-      "url": "https://merrai.co",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "merrai",
-        "general",
-        "interface",
-        "interoperable"
-      ],
-      "foundAt": "2026-12-10T18:57:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://institute.anthropic.com/your-thoughts-on-ai",
-      "title": "What 490k people told Anthropic they want from AI",
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "what",
-        "people",
-        "told",
-        "anthropic",
-        "they"
-      ],
-      "foundAt": "2026-12-10T17:04:23.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://webrail.dev",
-      "title": "Show HN: Webrail - Compile websites into 0.2s HTTP calls for AI agents",
-      "url": "https://webrail.dev",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "webrail",
-        "compile",
-        "websites",
-        "into"
-      ],
-      "foundAt": "2026-12-10T14:33:36.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "palantir",
-        "alums",
-        "hit",
-        "valuation",
-        "betting"
-      ],
-      "foundAt": "2026-12-10T14:05:03.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://tempthreads.com/tools",
-      "title": "Simple tool for calculating gusset length from geometry",
-      "url": "https://tempthreads.com/tools",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "simple",
-        "tool",
-        "calculating",
-        "gusset",
-        "length"
-      ],
-      "foundAt": "2026-12-01T17:48:28.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/bugx14/lovo-ai-pro",
-      "title": "lovo-ai-pro",
-      "url": "https://api.github.com/repos/bugx14/lovo-ai-pro",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "lovo-ai-pro"
-      ],
-      "foundAt": "2026-11-30T18:50:05.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "title": "Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "google",
-        "ultra",
-        "plan",
-        "eligible",
-        "coding"
-      ],
-      "foundAt": "2026-12-09T22:38:06.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://pgveil.com/en/tools",
-      "title": "Pgveil – Zero-AI DB masking and subsetting CLI (6 engines) + 12 local tools",
-      "url": "https://pgveil.com/en/tools",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "pgveil",
-        "zero-ai",
-        "masking",
-        "subsetting",
-        "cli"
-      ],
-      "foundAt": "2026-12-09T21:19:40.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://techgenerous.com",
-      "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
-      "url": "https://techgenerous.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "techgenerous",
-        "directory",
-        "genuinely",
-        "free"
-      ],
-      "foundAt": "2026-12-09T17:00:32.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
