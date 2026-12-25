@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-24T08:59:30.190Z",
+  "updatedAt": "2026-12-25T09:12:15.394Z",
   "items": [
+    {
+      "id": "https://eric.ed.gov",
+      "title": "AI in Reverse: Computer Tools That Become Cognitive (1988) [pdf]",
+      "url": "https://eric.ed.gov",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "reverse",
+        "computer",
+        "tools",
+        "become",
+        "cognitive"
+      ],
+      "foundAt": "2026-12-25T05:06:44.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://sielen.me/a-photo-transcription-benchmark-for-ai",
+      "title": "A photo transcription benchmark for AI",
+      "url": "https://sielen.me/a-photo-transcription-benchmark-for-ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "photo",
+        "transcription",
+        "benchmark"
+      ],
+      "foundAt": "2026-12-25T03:09:32.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
+      "title": "Grammarly and Authors Settle Lawsuit over A.I. Tool",
+      "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "grammarly",
+        "authors",
+        "settle",
+        "lawsuit",
+        "over"
+      ],
+      "foundAt": "2026-12-22T20:00:32.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://opennoe.com",
+      "title": "Show HN: OpenNöe – A memory layer for all MCP agents and AI-native teams",
+      "url": "https://opennoe.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "openn",
+        "memory",
+        "layer",
+        "all"
+      ],
+      "foundAt": "2026-12-24T12:40:07.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools",
       "title": "Artex and AI-Powered Red Teaming Tools: What Defenders Need to Know",
@@ -53,21 +119,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://shamshiai.multiscreensite.com",
-      "title": "Shamshi AI new AI cool",
-      "url": "https://shamshiai.multiscreensite.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "shamshi",
-        "new",
-        "cool"
-      ],
-      "foundAt": "2026-12-23T17:09:39.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://github.com/zsthimself/fatedial-bazi-mcp",
       "title": "Show HN: FateDial BaZi MCP Server – Deterministic Chinese Calendar Tools for AI",
       "url": "https://github.com/zsthimself/fatedial-bazi-mcp",
@@ -81,23 +132,6 @@
         "server"
       ],
       "foundAt": "2026-12-23T13:08:48.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
-      "title": "Update: Google took down the blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "update",
-        "google",
-        "took",
-        "down",
-        "blog"
-      ],
-      "foundAt": "2026-12-23T06:40:41.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -153,23 +187,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
-      "title": "Grammarly and Authors Settle Lawsuit over A.I. Tool",
-      "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "grammarly",
-        "authors",
-        "settle",
-        "lawsuit",
-        "over"
-      ],
-      "foundAt": "2026-12-22T20:00:32.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
       "title": "Anthropic's offer to fund biology research turns humans into tools of AI",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
@@ -217,6 +234,23 @@
         "test"
       ],
       "foundAt": "2026-12-22T15:29:34.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://bankstatementconverteronline.com",
+      "title": "Show HN: Bank Statement Converter – Text PDF Bank Statements to CSV and Excel",
+      "url": "https://bankstatementconverteronline.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "bank",
+        "statement",
+        "converter",
+        "text"
+      ],
+      "foundAt": "2026-12-24T16:58:47.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -404,23 +438,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://snipmill.com",
-      "title": "Show HN: Snipmill – compress, trim, convert and transcribe video and audio",
-      "url": "https://snipmill.com",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "snipmill",
-        "compress",
-        "trim",
-        "convert"
-      ],
-      "foundAt": "2026-12-11T19:15:39.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://birdspeech.mitpit.com",
       "title": "Show HN: Speech to Bird Song Converter",
       "url": "https://birdspeech.mitpit.com",
@@ -451,6 +468,40 @@
         "using"
       ],
       "foundAt": "2026-12-09T14:16:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://structurify.io/en/pptx-fidelity",
+      "title": "Show HN: Browser PPTX viewer and PDF export beat many office suites in fidelity",
+      "url": "https://structurify.io/en/pptx-fidelity",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "browser",
+        "pptx",
+        "viewer",
+        "pdf"
+      ],
+      "foundAt": "2026-12-06T14:33:53.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://homeofficepicks.com/tools/ergonomic-fit-calculator",
+      "title": "Show HN: A spec-verified desk and ergonomic chair fit calculator",
+      "url": "https://homeofficepicks.com/tools/ergonomic-fit-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "spec-verified",
+        "desk",
+        "ergonomic",
+        "chair"
+      ],
+      "foundAt": "2026-12-25T00:36:40.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -793,6 +844,81 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://api.github.com/repos/Gunes91/raycast-ai",
+      "title": "raycast-ai",
+      "url": "https://api.github.com/repos/Gunes91/raycast-ai",
+      "source": "GitHub",
+      "category": "AI工具",
+      "keywords": [
+        "raycast-ai"
+      ],
+      "foundAt": "2026-12-22T23:24:47.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/Mariowatson09/marvin-ai",
+      "title": "marvin-ai",
+      "url": "https://api.github.com/repos/Mariowatson09/marvin-ai",
+      "source": "GitHub",
+      "category": "AI工具",
+      "keywords": [
+        "marvin-ai"
+      ],
+      "foundAt": "2026-12-22T23:41:04.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://shamshiai.multiscreensite.com",
+      "title": "Shamshi AI new AI cool",
+      "url": "https://shamshiai.multiscreensite.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "shamshi",
+        "new",
+        "cool"
+      ],
+      "foundAt": "2026-12-23T17:09:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "title": "Update: Google took down the blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "update",
+        "google",
+        "took",
+        "down",
+        "blog"
+      ],
+      "foundAt": "2026-12-23T06:40:41.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://snipmill.com",
+      "title": "Show HN: Snipmill – compress, trim, convert and transcribe video and audio",
+      "url": "https://snipmill.com",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "show",
+        "snipmill",
+        "compress",
+        "trim",
+        "convert"
+      ],
+      "foundAt": "2026-12-11T19:15:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://kdpfit.com",
       "title": "Show HN: KDPFit – free KDP cover size and spine width calculator",
       "url": "https://kdpfit.com",
@@ -841,32 +967,6 @@
       ],
       "foundAt": "2026-12-09T15:15:34.000Z",
       "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/Gunes91/raycast-ai",
-      "title": "raycast-ai",
-      "url": "https://api.github.com/repos/Gunes91/raycast-ai",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "raycast-ai"
-      ],
-      "foundAt": "2026-12-22T23:24:47.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/Mariowatson09/marvin-ai",
-      "title": "marvin-ai",
-      "url": "https://api.github.com/repos/Mariowatson09/marvin-ai",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "marvin-ai"
-      ],
-      "foundAt": "2026-12-22T23:41:04.000Z",
-      "score": 45,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -951,23 +1051,6 @@
         "two"
       ],
       "foundAt": "2026-12-21T19:17:59.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://structurify.io/en/pptx-fidelity",
-      "title": "Show HN: Browser PPTX viewer and PDF export beat many office suites in fidelity",
-      "url": "https://structurify.io/en/pptx-fidelity",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "browser",
-        "pptx",
-        "viewer",
-        "pdf"
-      ],
-      "foundAt": "2026-12-06T14:33:53.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2421,87 +2504,6 @@
         "calculator"
       ],
       "foundAt": "2026-11-25T20:43:25.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/ObsidianPacker/Stirling-PDF",
-      "title": "Stirling-PDF",
-      "url": "https://api.github.com/repos/ObsidianPacker/Stirling-PDF",
-      "source": "GitHub",
-      "category": "文件工具",
-      "keywords": [
-        "stirling-pdf"
-      ],
-      "foundAt": "2026-12-02T21:56:28.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://agentjam.com",
-      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "url": "https://agentjam.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "launch",
-        "agentjam",
-        "w25",
-        "allow",
-        "your"
-      ],
-      "foundAt": "2026-12-14T15:50:47.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://arxiv.org/abs/2609.05364",
-      "title": "Design Docs Are All You Need: An AI-Native Machine-Learning Performance Tool",
-      "url": "https://arxiv.org/abs/2609.05364",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "design",
-        "docs",
-        "are",
-        "all",
-        "you"
-      ],
-      "foundAt": "2026-12-13T19:32:22.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://play.agentflit.com",
-      "title": "Show HN: I built a fake $10M bank and asked AI agents to rob it",
-      "url": "https://play.agentflit.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "built",
-        "fake",
-        "bank",
-        "asked"
-      ],
-      "foundAt": "2026-12-13T13:53:10.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://atkachenko.com/tools/directories",
-      "title": "Show HN: I let an AI agent submit site to startup directories",
-      "url": "https://atkachenko.com/tools/directories",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "let",
-        "agent",
-        "submit",
-        "site"
-      ],
-      "foundAt": "2026-12-13T12:54:19.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
