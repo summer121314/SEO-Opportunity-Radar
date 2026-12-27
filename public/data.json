@@ -1,37 +1,70 @@
 {
-  "updatedAt": "2026-12-26T08:47:59.785Z",
+  "updatedAt": "2026-12-27T08:59:26.805Z",
   "items": [
     {
-      "id": "https://www.youtube.com/watch",
-      "title": "Lego Analog calculator (BDP) [video]",
-      "url": "https://www.youtube.com/watch",
+      "id": "https://github.com/boristsr/buncha.ai",
+      "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+      "url": "https://github.com/boristsr/buncha.ai",
       "source": "Hacker News",
-      "category": "计算器",
+      "category": "AI工具",
       "keywords": [
-        "lego",
-        "analog",
-        "calculator",
-        "bdp",
-        "video"
+        "show",
+        "buncha",
+        "router",
+        "built",
+        "self-hosted"
       ],
-      "foundAt": "2026-10-03T12:07:12.000Z",
+      "foundAt": "2026-12-26T23:33:23.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://0dtebot.com/ai-wrote-our-trading-bot-in-a-day",
-      "title": "AI wrote our trading bot in a day. Making it safer took three months",
-      "url": "https://0dtebot.com/ai-wrote-our-trading-bot-in-a-day",
+      "id": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "title": "Every AI Tool You Need in 2027",
+      "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
       "source": "Hacker News",
       "category": "AI工具",
       "keywords": [
-        "wrote",
-        "our",
-        "trading",
-        "bot",
-        "day"
+        "every",
+        "tool",
+        "you",
+        "need"
       ],
-      "foundAt": "2026-12-26T01:04:26.000Z",
+      "foundAt": "2026-12-26T19:20:31.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://unresolved.io/stories/artex-ai-hacking-tool-orlando-health",
+      "title": "Orlando Health is fighting Artex, the AI break-in tool the FBI warned about",
+      "url": "https://unresolved.io/stories/artex-ai-hacking-tool-orlando-health",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "orlando",
+        "health",
+        "fighting",
+        "artex",
+        "break-in"
+      ],
+      "foundAt": "2026-12-26T16:38:45.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://aiclippingtool.org",
+      "title": "Show HN: Free browser-local AI clipping tool (9:16 Shorts, zero watermark)",
+      "url": "https://aiclippingtool.org",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "free",
+        "browser-local",
+        "clipping",
+        "tool"
+      ],
+      "foundAt": "2026-12-26T12:44:07.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -133,21 +166,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://sielen.me/a-photo-transcription-benchmark-for-ai",
-      "title": "A photo transcription benchmark for AI",
-      "url": "https://sielen.me/a-photo-transcription-benchmark-for-ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "photo",
-        "transcription",
-        "benchmark"
-      ],
-      "foundAt": "2026-12-25T03:09:32.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
       "title": "Grammarly and Authors Settle Lawsuit over A.I. Tool",
       "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
@@ -161,91 +179,6 @@
         "over"
       ],
       "foundAt": "2026-12-22T20:00:32.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://opennoe.com",
-      "title": "Show HN: OpenNöe – A memory layer for all MCP agents and AI-native teams",
-      "url": "https://opennoe.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "openn",
-        "memory",
-        "layer",
-        "all"
-      ],
-      "foundAt": "2026-12-24T12:40:07.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools",
-      "title": "Artex and AI-Powered Red Teaming Tools: What Defenders Need to Know",
-      "url": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "artex",
-        "ai-powered",
-        "red",
-        "teaming",
-        "tools"
-      ],
-      "foundAt": "2026-12-24T07:51:25.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/duelpointai/duelpoint-bench",
-      "title": "Show HN: AI agents paid wrong invoices, then told us the prices matched",
-      "url": "https://github.com/duelpointai/duelpoint-bench",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "agents",
-        "paid",
-        "wrong",
-        "invoices"
-      ],
-      "foundAt": "2026-12-24T03:02:57.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://vernolabs.ai/verno-index",
-      "title": "Vulnerabilities in AI agents, MCP servers and agent tooling exploitable today",
-      "url": "https://vernolabs.ai/verno-index",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "vulnerabilities",
-        "agents",
-        "mcp",
-        "servers",
-        "agent"
-      ],
-      "foundAt": "2026-12-23T21:15:28.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/zsthimself/fatedial-bazi-mcp",
-      "title": "Show HN: FateDial BaZi MCP Server – Deterministic Chinese Calendar Tools for AI",
-      "url": "https://github.com/zsthimself/fatedial-bazi-mcp",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "fatedial",
-        "bazi",
-        "mcp",
-        "server"
-      ],
-      "foundAt": "2026-12-23T13:08:48.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -280,23 +213,6 @@
         "text"
       ],
       "foundAt": "2026-12-24T16:58:47.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://economist.com/the-world-ahead/2026/11/18/american-and-chinese-approaches-to-ai-will-converge",
-      "title": "American and Chinese approaches to AI will converge",
-      "url": "https://economist.com/the-world-ahead/2026/11/18/american-and-chinese-approaches-to-ai-will-converge",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "american",
-        "chinese",
-        "approaches",
-        "will",
-        "converge"
-      ],
-      "foundAt": "2026-12-24T11:01:39.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -386,19 +302,19 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://ycmmm-hub.github.io/pubrescue",
-      "title": "Show HN: Convert Publisher .pub files to PDF in the browser (WASM)",
-      "url": "https://ycmmm-hub.github.io/pubrescue",
+      "id": "https://www.youtube.com/watch",
+      "title": "Lego Analog calculator (BDP) [video]",
+      "url": "https://www.youtube.com/watch",
       "source": "Hacker News",
-      "category": "文件工具",
+      "category": "计算器",
       "keywords": [
-        "show",
-        "convert",
-        "publisher",
-        "pub",
-        "files"
+        "lego",
+        "analog",
+        "calculator",
+        "bdp",
+        "video"
       ],
-      "foundAt": "2026-12-16T13:09:44.000Z",
+      "foundAt": "2026-10-03T12:07:12.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -501,6 +417,57 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://birdspeech.mitpit.com",
+      "title": "Show HN: Speech to Bird Song Converter",
+      "url": "https://birdspeech.mitpit.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "speech",
+        "bird",
+        "song",
+        "converter"
+      ],
+      "foundAt": "2026-12-11T00:09:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+      "title": "Microsoft president: AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "microsoft",
+        "president",
+        "models",
+        "converse",
+        "using"
+      ],
+      "foundAt": "2026-12-09T14:16:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://twitter.com/tomkidner1/status/2131073574085513501",
+      "title": "The Wait Calculation: why \"let's wait for AI to get better\" is the wrong lesson",
+      "url": "https://twitter.com/tomkidner1/status/2131073574085513501",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "wait",
+        "calculation",
+        "why",
+        "let",
+        "get"
+      ],
+      "foundAt": "2026-12-26T12:12:17.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://homeofficepicks.com/tools/ergonomic-fit-calculator",
       "title": "Show HN: A spec-verified desk and ergonomic chair fit calculator",
       "url": "https://homeofficepicks.com/tools/ergonomic-fit-calculator",
@@ -569,6 +536,23 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://www.gero.uz/verify",
+      "title": "Collected 378 errors in fin math calculations and created a tool to detect them",
+      "url": "https://www.gero.uz/verify",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "collected",
+        "errors",
+        "fin",
+        "math",
+        "calculations"
+      ],
+      "foundAt": "2026-12-22T05:27:56.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://aiplandiff.com",
       "title": "Show HN: AI Plan Diff – Compare AI subscription prices and usage limits",
       "url": "https://aiplandiff.com",
@@ -582,6 +566,23 @@
         "subscription"
       ],
       "foundAt": "2026-12-19T23:19:34.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://citadel5.com/gs-base.html",
+      "title": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
+      "url": "https://citadel5.com/gs-base.html",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "show",
+        "gs-base",
+        "high-performance",
+        "data",
+        "management"
+      ],
+      "foundAt": "2026-12-19T20:16:01.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -788,6 +789,183 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://api.github.com/repos/Gunes91/raycast-ai",
+      "title": "raycast-ai",
+      "url": "https://api.github.com/repos/Gunes91/raycast-ai",
+      "source": "GitHub",
+      "category": "AI工具",
+      "keywords": [
+        "raycast-ai"
+      ],
+      "foundAt": "2026-12-22T23:24:47.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/Mariowatson09/marvin-ai",
+      "title": "marvin-ai",
+      "url": "https://api.github.com/repos/Mariowatson09/marvin-ai",
+      "source": "GitHub",
+      "category": "AI工具",
+      "keywords": [
+        "marvin-ai"
+      ],
+      "foundAt": "2026-12-22T23:41:04.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://0dtebot.com/ai-wrote-our-trading-bot-in-a-day",
+      "title": "AI wrote our trading bot in a day. Making it safer took three months",
+      "url": "https://0dtebot.com/ai-wrote-our-trading-bot-in-a-day",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "wrote",
+        "our",
+        "trading",
+        "bot",
+        "day"
+      ],
+      "foundAt": "2026-12-26T01:04:26.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://sielen.me/a-photo-transcription-benchmark-for-ai",
+      "title": "A photo transcription benchmark for AI",
+      "url": "https://sielen.me/a-photo-transcription-benchmark-for-ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "photo",
+        "transcription",
+        "benchmark"
+      ],
+      "foundAt": "2026-12-25T03:09:32.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://opennoe.com",
+      "title": "Show HN: OpenNöe – A memory layer for all MCP agents and AI-native teams",
+      "url": "https://opennoe.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "openn",
+        "memory",
+        "layer",
+        "all"
+      ],
+      "foundAt": "2026-12-24T12:40:07.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools",
+      "title": "Artex and AI-Powered Red Teaming Tools: What Defenders Need to Know",
+      "url": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "artex",
+        "ai-powered",
+        "red",
+        "teaming",
+        "tools"
+      ],
+      "foundAt": "2026-12-24T07:51:25.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/duelpointai/duelpoint-bench",
+      "title": "Show HN: AI agents paid wrong invoices, then told us the prices matched",
+      "url": "https://github.com/duelpointai/duelpoint-bench",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "agents",
+        "paid",
+        "wrong",
+        "invoices"
+      ],
+      "foundAt": "2026-12-24T03:02:57.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://vernolabs.ai/verno-index",
+      "title": "Vulnerabilities in AI agents, MCP servers and agent tooling exploitable today",
+      "url": "https://vernolabs.ai/verno-index",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "vulnerabilities",
+        "agents",
+        "mcp",
+        "servers",
+        "agent"
+      ],
+      "foundAt": "2026-12-23T21:15:28.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/zsthimself/fatedial-bazi-mcp",
+      "title": "Show HN: FateDial BaZi MCP Server – Deterministic Chinese Calendar Tools for AI",
+      "url": "https://github.com/zsthimself/fatedial-bazi-mcp",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "fatedial",
+        "bazi",
+        "mcp",
+        "server"
+      ],
+      "foundAt": "2026-12-23T13:08:48.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://economist.com/the-world-ahead/2026/11/18/american-and-chinese-approaches-to-ai-will-converge",
+      "title": "American and Chinese approaches to AI will converge",
+      "url": "https://economist.com/the-world-ahead/2026/11/18/american-and-chinese-approaches-to-ai-will-converge",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "american",
+        "chinese",
+        "approaches",
+        "will",
+        "converge"
+      ],
+      "foundAt": "2026-12-24T11:01:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://ycmmm-hub.github.io/pubrescue",
+      "title": "Show HN: Convert Publisher .pub files to PDF in the browser (WASM)",
+      "url": "https://ycmmm-hub.github.io/pubrescue",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "convert",
+        "publisher",
+        "pub",
+        "files"
+      ],
+      "foundAt": "2026-12-16T13:09:44.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://privacycmp.com",
       "title": "Show HN: Cookieless calculator for real CMP pricing (subpages vs. pageviews)",
       "url": "https://privacycmp.com",
@@ -887,32 +1065,6 @@
       ],
       "foundAt": "2026-12-09T15:15:34.000Z",
       "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/Gunes91/raycast-ai",
-      "title": "raycast-ai",
-      "url": "https://api.github.com/repos/Gunes91/raycast-ai",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "raycast-ai"
-      ],
-      "foundAt": "2026-12-22T23:24:47.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/Mariowatson09/marvin-ai",
-      "title": "marvin-ai",
-      "url": "https://api.github.com/repos/Mariowatson09/marvin-ai",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "marvin-ai"
-      ],
-      "foundAt": "2026-12-22T23:41:04.000Z",
-      "score": 45,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -1018,40 +1170,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://birdspeech.mitpit.com",
-      "title": "Show HN: Speech to Bird Song Converter",
-      "url": "https://birdspeech.mitpit.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "speech",
-        "bird",
-        "song",
-        "converter"
-      ],
-      "foundAt": "2026-12-11T00:09:39.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
-      "title": "Microsoft president: AI models converse using \"language\" humans don't understand",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "microsoft",
-        "president",
-        "models",
-        "converse",
-        "using"
-      ],
-      "foundAt": "2026-12-09T14:16:39.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://structurify.io/en/pptx-fidelity",
       "title": "Show HN: Browser PPTX viewer and PDF export beat many office suites in fidelity",
       "url": "https://structurify.io/en/pptx-fidelity",
@@ -1065,23 +1183,6 @@
         "pdf"
       ],
       "foundAt": "2026-12-06T14:33:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.gero.uz/verify",
-      "title": "Collected 378 errors in fin math calculations and created a tool to detect them",
-      "url": "https://www.gero.uz/verify",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "collected",
-        "errors",
-        "fin",
-        "math",
-        "calculations"
-      ],
-      "foundAt": "2026-12-22T05:27:56.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -1834,23 +1935,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://citadel5.com/gs-base.html",
-      "title": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
-      "url": "https://citadel5.com/gs-base.html",
-      "source": "Hacker News",
-      "category": "效率工具",
-      "keywords": [
-        "show",
-        "gs-base",
-        "high-performance",
-        "data",
-        "management"
-      ],
-      "foundAt": "2026-12-19T20:16:01.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://rico-agent.com",
       "title": "Rico – AI agents for your tickets, inside the AI tool you use",
       "url": "https://rico-agent.com",
@@ -2420,91 +2504,6 @@
         "diagramming"
       ],
       "foundAt": "2026-12-13T23:15:13.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and",
-      "title": "Point-and-click hacking is here: what free AI tools can and can't do",
-      "url": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "point-and-click",
-        "hacking",
-        "here",
-        "what",
-        "free"
-      ],
-      "foundAt": "2026-12-13T20:50:22.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://calculator.fatlosstimeline.workers.dev",
-      "title": "Fat loss calculator based on the Hall dynamic model (no sign-up, no tracking)",
-      "url": "https://calculator.fatlosstimeline.workers.dev",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "fat",
-        "loss",
-        "calculator",
-        "based",
-        "hall"
-      ],
-      "foundAt": "2026-12-03T14:19:42.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://sniperjournal.io/tools/prop-firm-drawdown-calculator",
-      "title": "Show HN: Prop Firm Drawdown Calculator",
-      "url": "https://sniperjournal.io/tools/prop-firm-drawdown-calculator",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "prop",
-        "firm",
-        "drawdown",
-        "calculator"
-      ],
-      "foundAt": "2026-12-02T13:59:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://pepplotter.com",
-      "title": "Show HN: PepPlotter – Peptide reconstitution calculator with syringe visualizer",
-      "url": "https://pepplotter.com",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "pepplotter",
-        "peptide",
-        "reconstitution",
-        "calculator"
-      ],
-      "foundAt": "2026-12-01T13:17:58.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://solederlego8-a11y.github.io/fers",
-      "title": "Show HN: FERS Annuity Calculator – sick-leave conversion using OPM's Chart 2",
-      "url": "https://solederlego8-a11y.github.io/fers",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "fers",
-        "annuity",
-        "calculator",
-        "sick-leave"
-      ],
-      "foundAt": "2026-11-30T09:13:34.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
