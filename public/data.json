@@ -1,6 +1,176 @@
 {
-  "updatedAt": "2026-12-28T09:57:46.730Z",
+  "updatedAt": "2026-12-29T09:44:36.265Z",
   "items": [
+    {
+      "id": "https://reinsec.io/blog/amazon-health-ai-agent-research",
+      "title": "How We Took Control of Amazon’s Health AI Agent",
+      "url": "https://reinsec.io/blog/amazon-health-ai-agent-research",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "how",
+        "took",
+        "control",
+        "amazon",
+        "health"
+      ],
+      "foundAt": "2026-12-29T09:11:34.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://chatsights.com/blog/ai-search-citation-study-53000-citations",
+      "title": "We analyzed 53,002 AI citations: 88.8% of paid guest-post domains got zero",
+      "url": "https://chatsights.com/blog/ai-search-citation-study-53000-citations",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "analyzed",
+        "citations",
+        "paid",
+        "guest-post",
+        "domains"
+      ],
+      "foundAt": "2026-12-29T06:26:44.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/awesome-vale/awesome-vale",
+      "title": "Vale: Tools for checking Docs and AI writing",
+      "url": "https://github.com/awesome-vale/awesome-vale",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "vale",
+        "tools",
+        "checking",
+        "docs",
+        "writing"
+      ],
+      "foundAt": "2026-12-28T23:35:21.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/Dmytroportianka/local-ai-toolkit",
+      "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
+      "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "local",
+        "terminal",
+        "tools",
+        "over"
+      ],
+      "foundAt": "2026-12-18T23:04:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107",
+      "title": "Historian finds 1593 lawsuit against Shakespeare, located with AI tools",
+      "url": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "historian",
+        "finds",
+        "lawsuit",
+        "against",
+        "shakespeare"
+      ],
+      "foundAt": "2026-12-28T13:30:16.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://charterhq.io",
+      "title": "Show HN: Charter – open-source AI agents builder, alternative to Dify",
+      "url": "https://charterhq.io",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "charter",
+        "open-source",
+        "agents",
+        "builder"
+      ],
+      "foundAt": "2026-12-28T12:20:41.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://lxmone.xyz/tools/ai-video-api-cost-calculator",
+      "title": "Show HN: AI Video API Cost Calculator (Seedance 2.6 4K, Wan 3.0, Kling 4.5, H3)",
+      "url": "https://lxmone.xyz/tools/ai-video-api-cost-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "video",
+        "api",
+        "cost",
+        "calculator"
+      ],
+      "foundAt": "2026-12-28T11:48:08.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/giulioea/DiodeBug-core",
+      "title": "Show HN: DiodeBug – Open-source AI reviewer for PCB schematics",
+      "url": "https://github.com/giulioea/DiodeBug-core",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "diodebug",
+        "open-source",
+        "reviewer",
+        "pcb"
+      ],
+      "foundAt": "2026-12-28T10:36:51.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+      "title": "Anthropic's offer to fund biology research turns humans into tools of AI",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "anthropic",
+        "offer",
+        "fund",
+        "biology",
+        "research"
+      ],
+      "foundAt": "2026-12-22T16:14:17.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/Demonddy/ainiconva",
+      "title": "Ainiconva – Encrypted cloud library to move AI chats across tools via MCP",
+      "url": "https://github.com/Demonddy/ainiconva",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "ainiconva",
+        "encrypted",
+        "cloud",
+        "library",
+        "move"
+      ],
+      "foundAt": "2026-12-28T10:25:49.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
       "title": "US AI Compute to More Than Quintuple by 2028",
@@ -14,40 +184,6 @@
         "quintuple"
       ],
       "foundAt": "2026-12-27T21:24:28.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/denniscorsi/free-time",
-      "title": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week",
-      "url": "https://github.com/denniscorsi/free-time",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "gave",
-        "two",
-        "agents",
-        "computer"
-      ],
-      "foundAt": "2026-12-27T20:20:56.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.kkdatasvc.com/lab/air-cooled-ai-data-center-design",
-      "title": "Drawing sheets for converting an old warehouse into a 5 MW AI data center",
-      "url": "https://www.kkdatasvc.com/lab/air-cooled-ai-data-center-design",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "drawing",
-        "sheets",
-        "converting",
-        "old",
-        "warehouse"
-      ],
-      "foundAt": "2026-12-27T18:46:04.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -69,120 +205,53 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://github.com/yeufonic/yeufonic",
-      "title": "Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)",
-      "url": "https://github.com/yeufonic/yeufonic",
+      "id": "https://pcbx.tools",
+      "title": "Show HN: Browser converter for 100 PCB CAD formats, tested on 200k boards",
+      "url": "https://pcbx.tools",
       "source": "Hacker News",
-      "category": "AI工具",
+      "category": "文件工具",
       "keywords": [
         "show",
-        "yeufonic",
-        "local",
-        "music",
-        "studio"
+        "browser",
+        "converter",
+        "pcb",
+        "cad"
       ],
-      "foundAt": "2026-12-27T15:25:04.000Z",
+      "foundAt": "2026-12-29T08:28:27.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://codefloe.com/arbinel/arbinel",
-      "title": "Arbinel: A soft fork of Forgejo open to contributions from anyone (AI too)",
-      "url": "https://codefloe.com/arbinel/arbinel",
+      "id": "https://roderickgreen.com/demos/circuit-equity",
+      "title": "Show HN: WebGPU exact poker hand equity calculator",
+      "url": "https://roderickgreen.com/demos/circuit-equity",
       "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "arbinel",
-        "soft",
-        "fork",
-        "forgejo",
-        "contributions"
-      ],
-      "foundAt": "2026-12-27T13:45:42.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/boristsr/buncha.ai",
-      "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
-      "url": "https://github.com/boristsr/buncha.ai",
-      "source": "Hacker News",
-      "category": "AI工具",
+      "category": "计算器",
       "keywords": [
         "show",
-        "buncha",
-        "router",
-        "built",
-        "self-hosted"
+        "webgpu",
+        "exact",
+        "poker",
+        "hand"
       ],
-      "foundAt": "2026-12-26T23:33:23.000Z",
+      "foundAt": "2026-12-28T18:27:42.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-      "title": "Every AI Tool You Need in 2027",
-      "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "id": "https://trydishcraft.com/import/paprika",
+      "title": "Show HN: Browser-local .paprikarecipes to Markdown/JSON converter",
+      "url": "https://trydishcraft.com/import/paprika",
       "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "every",
-        "tool",
-        "you",
-        "need"
-      ],
-      "foundAt": "2026-12-26T19:20:31.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://unresolved.io/stories/artex-ai-hacking-tool-orlando-health",
-      "title": "Orlando Health is fighting Artex, the AI break-in tool the FBI warned about",
-      "url": "https://unresolved.io/stories/artex-ai-hacking-tool-orlando-health",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "orlando",
-        "health",
-        "fighting",
-        "artex",
-        "break-in"
-      ],
-      "foundAt": "2026-12-26T16:38:45.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://aiclippingtool.org",
-      "title": "Show HN: Free browser-local AI clipping tool (9:16 Shorts, zero watermark)",
-      "url": "https://aiclippingtool.org",
-      "source": "Hacker News",
-      "category": "AI工具",
+      "category": "文件工具",
       "keywords": [
         "show",
-        "free",
         "browser-local",
-        "clipping",
-        "tool"
+        "paprikarecipes",
+        "markdown",
+        "json"
       ],
-      "foundAt": "2026-12-26T12:44:07.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/alex0com/AgentiSH",
-      "title": "Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox",
-      "url": "https://github.com/alex0com/AgentiSH",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "sloppy",
-        "vibez",
-        "ios",
-        "local"
-      ],
-      "foundAt": "2026-12-28T03:56:10.000Z",
+      "foundAt": "2026-12-28T17:05:12.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -499,6 +568,23 @@
         "converter"
       ],
       "foundAt": "2026-11-27T09:32:01.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://tenmyth.com/bazi-calculator",
+      "title": "Show HN: Tenmyth – Ad-free BaZi calculator with VSOP87B solar terms and DST",
+      "url": "https://tenmyth.com/bazi-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "tenmyth",
+        "ad-free",
+        "bazi",
+        "calculator"
+      ],
+      "foundAt": "2026-12-29T08:18:51.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -841,6 +927,210 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://api.github.com/repos/Gunes91/raycast-ai",
+      "title": "raycast-ai",
+      "url": "https://api.github.com/repos/Gunes91/raycast-ai",
+      "source": "GitHub",
+      "category": "AI工具",
+      "keywords": [
+        "raycast-ai"
+      ],
+      "foundAt": "2026-12-22T23:24:47.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/Mariowatson09/marvin-ai",
+      "title": "marvin-ai",
+      "url": "https://api.github.com/repos/Mariowatson09/marvin-ai",
+      "source": "GitHub",
+      "category": "AI工具",
+      "keywords": [
+        "marvin-ai"
+      ],
+      "foundAt": "2026-12-22T23:41:04.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/datagitbyte/soda-pdf-pro-12",
+      "title": "soda-pdf-pro-12",
+      "url": "https://api.github.com/repos/datagitbyte/soda-pdf-pro-12",
+      "source": "GitHub",
+      "category": "文件工具",
+      "keywords": [
+        "soda-pdf-pro-12"
+      ],
+      "foundAt": "2026-12-27T00:31:54.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/snaidu696/kofax-power-pdf-standard-5",
+      "title": "kofax-power-pdf-standard-5",
+      "url": "https://api.github.com/repos/snaidu696/kofax-power-pdf-standard-5",
+      "source": "GitHub",
+      "category": "文件工具",
+      "keywords": [
+        "kofax-power-pdf-standard-5"
+      ],
+      "foundAt": "2026-12-27T00:54:30.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/denniscorsi/free-time",
+      "title": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week",
+      "url": "https://github.com/denniscorsi/free-time",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "gave",
+        "two",
+        "agents",
+        "computer"
+      ],
+      "foundAt": "2026-12-27T20:20:56.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.kkdatasvc.com/lab/air-cooled-ai-data-center-design",
+      "title": "Drawing sheets for converting an old warehouse into a 5 MW AI data center",
+      "url": "https://www.kkdatasvc.com/lab/air-cooled-ai-data-center-design",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "drawing",
+        "sheets",
+        "converting",
+        "old",
+        "warehouse"
+      ],
+      "foundAt": "2026-12-27T18:46:04.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/yeufonic/yeufonic",
+      "title": "Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)",
+      "url": "https://github.com/yeufonic/yeufonic",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "yeufonic",
+        "local",
+        "music",
+        "studio"
+      ],
+      "foundAt": "2026-12-27T15:25:04.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://codefloe.com/arbinel/arbinel",
+      "title": "Arbinel: A soft fork of Forgejo open to contributions from anyone (AI too)",
+      "url": "https://codefloe.com/arbinel/arbinel",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "arbinel",
+        "soft",
+        "fork",
+        "forgejo",
+        "contributions"
+      ],
+      "foundAt": "2026-12-27T13:45:42.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/boristsr/buncha.ai",
+      "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+      "url": "https://github.com/boristsr/buncha.ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "buncha",
+        "router",
+        "built",
+        "self-hosted"
+      ],
+      "foundAt": "2026-12-26T23:33:23.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "title": "Every AI Tool You Need in 2027",
+      "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "every",
+        "tool",
+        "you",
+        "need"
+      ],
+      "foundAt": "2026-12-26T19:20:31.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://unresolved.io/stories/artex-ai-hacking-tool-orlando-health",
+      "title": "Orlando Health is fighting Artex, the AI break-in tool the FBI warned about",
+      "url": "https://unresolved.io/stories/artex-ai-hacking-tool-orlando-health",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "orlando",
+        "health",
+        "fighting",
+        "artex",
+        "break-in"
+      ],
+      "foundAt": "2026-12-26T16:38:45.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://aiclippingtool.org",
+      "title": "Show HN: Free browser-local AI clipping tool (9:16 Shorts, zero watermark)",
+      "url": "https://aiclippingtool.org",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "free",
+        "browser-local",
+        "clipping",
+        "tool"
+      ],
+      "foundAt": "2026-12-26T12:44:07.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/alex0com/AgentiSH",
+      "title": "Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox",
+      "url": "https://github.com/alex0com/AgentiSH",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "sloppy",
+        "vibez",
+        "ios",
+        "local"
+      ],
+      "foundAt": "2026-12-28T03:56:10.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://whentoscorp.com",
       "title": "Show HN: 50-state LLC vs. S-Corp break-even calculator (with CA/NYC/DC traps)",
       "url": "https://whentoscorp.com",
@@ -906,45 +1196,6 @@
       ],
       "foundAt": "2026-12-09T15:15:34.000Z",
       "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/Gunes91/raycast-ai",
-      "title": "raycast-ai",
-      "url": "https://api.github.com/repos/Gunes91/raycast-ai",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "raycast-ai"
-      ],
-      "foundAt": "2026-12-22T23:24:47.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/Mariowatson09/marvin-ai",
-      "title": "marvin-ai",
-      "url": "https://api.github.com/repos/Mariowatson09/marvin-ai",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "marvin-ai"
-      ],
-      "foundAt": "2026-12-22T23:41:04.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/datagitbyte/soda-pdf-pro-12",
-      "title": "soda-pdf-pro-12",
-      "url": "https://api.github.com/repos/datagitbyte/soda-pdf-pro-12",
-      "source": "GitHub",
-      "category": "文件工具",
-      "keywords": [
-        "soda-pdf-pro-12"
-      ],
-      "foundAt": "2026-12-27T00:31:54.000Z",
-      "score": 45,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -1362,23 +1613,6 @@
         "devs"
       ],
       "foundAt": "2026-12-22T20:04:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
-      "title": "Anthropic's offer to fund biology research turns humans into tools of AI",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "anthropic",
-        "offer",
-        "fund",
-        "biology",
-        "research"
-      ],
-      "foundAt": "2026-12-22T16:14:17.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -1896,23 +2130,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://github.com/Dmytroportianka/local-ai-toolkit",
-      "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
-      "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "local",
-        "terminal",
-        "tools",
-        "over"
-      ],
-      "foundAt": "2026-12-18T23:04:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://www.wired.com/story/artex-ai-hacking-tools",
       "title": "Criminals Have a New Favorite 'Point-and-Shoot' AI Hacking Tool – Artex",
       "url": "https://www.wired.com/story/artex-ai-hacking-tools",
@@ -2282,227 +2499,6 @@
         "tokens"
       ],
       "foundAt": "2026-12-17T06:50:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://ispostquantumready.com",
-      "title": "I built a $29 AI cybersecurity pen testing tool",
-      "url": "https://ispostquantumready.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "built",
-        "cybersecurity",
-        "pen",
-        "testing",
-        "tool"
-      ],
-      "foundAt": "2026-12-17T00:38:36.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/tasn/dssh",
-      "title": "Show HN: Dssh – Durable SSH sessions with working agent forwarding",
-      "url": "https://github.com/tasn/dssh",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "dssh",
-        "durable",
-        "ssh",
-        "sessions"
-      ],
-      "foundAt": "2026-12-16T16:26:47.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.allstate.com/serviceupdate",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "allstate",
-        "has",
-        "been",
-        "attacked",
-        "almost"
-      ],
-      "foundAt": "2026-12-16T16:22:03.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/mathnotes-app/OpenNotes",
-      "title": "Show HN: OpenNotes: Open-source handwritten notes and PDF markup for iPad",
-      "url": "https://github.com/mathnotes-app/OpenNotes",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "opennotes",
-        "open-source",
-        "handwritten",
-        "notes"
-      ],
-      "foundAt": "2026-12-16T15:12:02.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
-      "title": "Show HN: An AI agent for iOS developers who struggle with app marketing",
-      "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "agent",
-        "ios",
-        "developers",
-        "who"
-      ],
-      "foundAt": "2026-12-16T13:02:08.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
-      "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
-      "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "general",
-        "purpose",
-        "agent",
-        "coding"
-      ],
-      "foundAt": "2026-12-16T12:35:28.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d",
-      "title": "When Google's AI Told a Teen to Cut Off Her Parents",
-      "url": "https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "when",
-        "google",
-        "told",
-        "teen",
-        "cut"
-      ],
-      "foundAt": "2026-12-16T08:05:07.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "attack",
-        "tools",
-        "are",
-        "making",
-        "margin"
-      ],
-      "foundAt": "2026-12-16T03:26:39.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/tautvilas/purr",
-      "title": "Show HN: Purr – review tool for AI generated code",
-      "url": "https://github.com/tautvilas/purr",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "purr",
-        "review",
-        "tool",
-        "generated"
-      ],
-      "foundAt": "2026-12-15T18:02:28.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/rajrajak99/kavach-ai",
-      "title": "Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches",
-      "url": "https://github.com/rajrajak99/kavach-ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "kavach",
-        "local",
-        "ast",
-        "security"
-      ],
-      "foundAt": "2026-12-15T16:23:46.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/taoeffect/dez",
-      "title": "Show HN: Dez – AI multimedia studio in a plain text editor",
-      "url": "https://github.com/taoeffect/dez",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "dez",
-        "multimedia",
-        "studio",
-        "plain"
-      ],
-      "foundAt": "2026-12-15T15:56:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/ankit-aglawe/sweepy",
-      "title": "Sweepy, an open-source cleaner for what AI coding tools leave behind",
-      "url": "https://github.com/ankit-aglawe/sweepy",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "sweepy",
-        "open-source",
-        "cleaner",
-        "what",
-        "coding"
-      ],
-      "foundAt": "2026-12-15T13:56:27.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex",
-      "title": "Free Open-Source Tools for Managing Your AI Stack and Database",
-      "url": "https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "free",
-        "open-source",
-        "tools",
-        "managing",
-        "your"
-      ],
-      "foundAt": "2026-12-15T04:14:39.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
