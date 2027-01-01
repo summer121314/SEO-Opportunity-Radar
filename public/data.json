@@ -1,6 +1,104 @@
 {
-  "updatedAt": "2026-12-31T09:36:26.043Z",
+  "updatedAt": "2027-01-01T09:55:23.845Z",
   "items": [
+    {
+      "id": "https://induwara.lk/tools/ai-mfu-calculator",
+      "title": "AI Model FLOPs Utilization (MFU) Calculator",
+      "url": "https://induwara.lk/tools/ai-mfu-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "model",
+        "flops",
+        "utilization",
+        "mfu",
+        "calculator"
+      ],
+      "foundAt": "2027-01-01T08:36:52.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://henrygetz.github.io/PhotoBomb3D",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "url": "https://henrygetz.github.io/PhotoBomb3D",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "show",
+        "photobomb3d",
+        "print",
+        "any",
+        "image"
+      ],
+      "foundAt": "2027-01-01T06:00:27.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://coolmaths.ai",
+      "title": "CoolMaths AI",
+      "url": "https://coolmaths.ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "coolmaths"
+      ],
+      "foundAt": "2026-12-31T22:55:23.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.reuters.com/legal/litigation/us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools-2026-12-30",
+      "title": "US judge will not block Meta layoffs allegedly guided by AI tools",
+      "url": "https://www.reuters.com/legal/litigation/us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools-2026-12-30",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "judge",
+        "will",
+        "not",
+        "block",
+        "meta"
+      ],
+      "foundAt": "2026-12-31T18:45:15.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/fritzpaz/agent-web-ranker",
+      "title": "Show HN: Zero-dependency tool to audit sites for AI crawlers, MCP, SEO and GEO",
+      "url": "https://github.com/fritzpaz/agent-web-ranker",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "zero-dependency",
+        "tool",
+        "audit",
+        "sites"
+      ],
+      "foundAt": "2026-12-31T18:38:48.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.bostonglobe.com/2026/12/31/business/ai-math-tutor-teacher-umass",
+      "title": "AI is good at math. Can it teach it, too?",
+      "url": "https://www.bostonglobe.com/2026/12/31/business/ai-math-tutor-teacher-umass",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "good",
+        "math",
+        "can",
+        "teach",
+        "too"
+      ],
+      "foundAt": "2026-12-31T14:29:17.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "title": "California outlaws free AI tools that won't tag your pictures",
@@ -186,57 +284,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
-      "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "italy",
-        "drops",
-        "planned",
-        "data",
-        "center"
-      ],
-      "foundAt": "2026-12-29T15:34:40.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/randomNinja64/NyoCoder",
-      "title": "Show HN: NyoCoder – Agentic AI for Visual Studio 2005-2026 (Windows XP+)",
-      "url": "https://github.com/randomNinja64/NyoCoder",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "nyocoder",
-        "agentic",
-        "visual",
-        "studio"
-      ],
-      "foundAt": "2026-12-29T14:20:05.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/awesome-vale/awesome-vale",
-      "title": "Vale: Tools for checking Docs and AI writing",
-      "url": "https://github.com/awesome-vale/awesome-vale",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "vale",
-        "tools",
-        "checking",
-        "docs",
-        "writing"
-      ],
-      "foundAt": "2026-12-28T23:35:21.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://toolbanyan.com/bank-statement-converter",
       "title": "Show HN: Bank statement to spreadsheet converter that runs in the browser",
       "url": "https://toolbanyan.com/bank-statement-converter",
@@ -271,6 +318,23 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://roderickgreen.com/demos/circuit-equity",
+      "title": "Show HN: WebGPU exact poker hand equity calculator",
+      "url": "https://roderickgreen.com/demos/circuit-equity",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "webgpu",
+        "exact",
+        "poker",
+        "hand"
+      ],
+      "foundAt": "2026-12-28T18:27:42.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://trydishcraft.com/import/paprika",
       "title": "Show HN: Browser-local .paprikarecipes to Markdown/JSON converter",
       "url": "https://trydishcraft.com/import/paprika",
@@ -284,6 +348,23 @@
         "json"
       ],
       "foundAt": "2026-12-28T17:05:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/alex0com/AgentiSH",
+      "title": "Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox",
+      "url": "https://github.com/alex0com/AgentiSH",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "sloppy",
+        "vibez",
+        "ios",
+        "local"
+      ],
+      "foundAt": "2026-12-28T03:56:10.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -453,6 +534,442 @@
         "tool"
       ],
       "foundAt": "2026-12-12T11:27:47.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://abacvia.com/calculators/eitc-cliff-calculator",
+      "title": "Show HN: EITC cliff calculator – where $1 of dividends triggers an 823,100% tax",
+      "url": "https://abacvia.com/calculators/eitc-cliff-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "eitc",
+        "cliff",
+        "calculator",
+        "where"
+      ],
+      "foundAt": "2026-12-31T07:11:25.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://varlig.com",
+      "title": "Notes App with Sidebar Calculator",
+      "url": "https://varlig.com",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "notes",
+        "app",
+        "sidebar",
+        "calculator"
+      ],
+      "foundAt": "2026-12-31T03:47:55.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://diggsey.github.io/blog/posts/how-do-you-know-its-zero",
+      "title": "A Calculator with Exact Precision",
+      "url": "https://diggsey.github.io/blog/posts/how-do-you-know-its-zero",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "calculator",
+        "exact",
+        "precision"
+      ],
+      "foundAt": "2026-12-30T02:51:40.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://tenmyth.com/bazi-calculator",
+      "title": "Show HN: Tenmyth – Ad-free BaZi calculator with VSOP87B solar terms and DST",
+      "url": "https://tenmyth.com/bazi-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "tenmyth",
+        "ad-free",
+        "bazi",
+        "calculator"
+      ],
+      "foundAt": "2026-12-29T08:18:51.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://lxmone.xyz/tools/ai-video-api-cost-calculator",
+      "title": "Show HN: AI Video API Cost Calculator (Seedance 2.6 4K, Wan 3.0, Kling 4.5, H3)",
+      "url": "https://lxmone.xyz/tools/ai-video-api-cost-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "video",
+        "api",
+        "cost",
+        "calculator"
+      ],
+      "foundAt": "2026-12-28T11:48:08.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/denniscorsi/free-time",
+      "title": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week",
+      "url": "https://github.com/denniscorsi/free-time",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "gave",
+        "two",
+        "agents",
+        "computer"
+      ],
+      "foundAt": "2026-12-27T20:20:56.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://tooltri.com",
+      "title": "Show HN: Tooltri – Free online calculators, PDF and developer tools",
+      "url": "https://tooltri.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "tooltri",
+        "free",
+        "online",
+        "calculators"
+      ],
+      "foundAt": "2026-12-27T16:05:26.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://twitter.com/tomkidner1/status/2131073574085513501",
+      "title": "The Wait Calculation: why \"let's wait for AI to get better\" is the wrong lesson",
+      "url": "https://twitter.com/tomkidner1/status/2131073574085513501",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "wait",
+        "calculation",
+        "why",
+        "let",
+        "get"
+      ],
+      "foundAt": "2026-12-26T12:12:17.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://homeofficepicks.com/tools/ergonomic-fit-calculator",
+      "title": "Show HN: A spec-verified desk and ergonomic chair fit calculator",
+      "url": "https://homeofficepicks.com/tools/ergonomic-fit-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "spec-verified",
+        "desk",
+        "ergonomic",
+        "chair"
+      ],
+      "foundAt": "2026-12-25T00:36:40.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://calcmint-woad.vercel.app",
+      "title": "Show HN: CalcMint – 14 finance and AI cost calculators (6.3 kB JavaScript)",
+      "url": "https://calcmint-woad.vercel.app",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "calcmint",
+        "finance",
+        "cost",
+        "calculators"
+      ],
+      "foundAt": "2026-12-24T07:20:25.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://antoinemopa.github.io/lunarsolve",
+      "title": "Show HN: I vibe coded my dream calculator that I wish I had in uni",
+      "url": "https://antoinemopa.github.io/lunarsolve",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "vibe",
+        "coded",
+        "dream",
+        "calculator"
+      ],
+      "foundAt": "2026-12-23T15:07:13.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://tokenhubs.dev",
+      "title": "Show HN: TokenHubs – Monthly LLM API cost calculator, shareable links",
+      "url": "https://tokenhubs.dev",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "tokenhubs",
+        "monthly",
+        "llm",
+        "api"
+      ],
+      "foundAt": "2026-12-22T15:10:25.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://aiplandiff.com",
+      "title": "Show HN: AI Plan Diff – Compare AI subscription prices and usage limits",
+      "url": "https://aiplandiff.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "plan",
+        "diff",
+        "compare",
+        "subscription"
+      ],
+      "foundAt": "2026-12-19T23:19:34.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://remoteteamops.com/tools/biweekly-time-card-calculator",
+      "title": "Show HN: Biweekly Time Card Calculator – spreadsheet-style, zero-back end",
+      "url": "https://remoteteamops.com/tools/biweekly-time-card-calculator",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "biweekly",
+        "time",
+        "card",
+        "calculator"
+      ],
+      "foundAt": "2026-12-19T07:35:47.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://voltquote.axiom-studio.workers.dev",
+      "title": "VoltQuote – Free browser-based CCTV storage, PoE budget and quote calculator",
+      "url": "https://voltquote.axiom-studio.workers.dev",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "voltquote",
+        "free",
+        "browser-based",
+        "cctv",
+        "storage"
+      ],
+      "foundAt": "2026-12-18T07:37:11.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://pickle.com/m/eFmZ07cfaT_0Ykjny752Ew",
+      "title": "Customs calculator for US/EU low-value parcels after the 2025-26 rule changes",
+      "url": "https://pickle.com/m/eFmZ07cfaT_0Ykjny752Ew",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "customs",
+        "calculator",
+        "low-value",
+        "parcels",
+        "after"
+      ],
+      "foundAt": "2026-12-18T06:27:22.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://chadnauseam.com/coding/random/calculator-app",
+      "title": "\"A calculator app? Anyone could make that\" (2025)",
+      "url": "https://chadnauseam.com/coding/random/calculator-app",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "calculator",
+        "app",
+        "anyone",
+        "could",
+        "make"
+      ],
+      "foundAt": "2026-12-18T02:01:11.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/GorillaSapiens/Uge",
+      "title": "Uge – An exact rational and complex number calculator",
+      "url": "https://github.com/GorillaSapiens/Uge",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "uge",
+        "exact",
+        "rational",
+        "complex",
+        "number"
+      ],
+      "foundAt": "2026-12-17T06:34:51.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://huggingface.co/spaces/sriharsha-cr/execution-confidence-gate",
+      "title": "Execution Confidence Gate Calculator – should your agent act or escalate?",
+      "url": "https://huggingface.co/spaces/sriharsha-cr/execution-confidence-gate",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "execution",
+        "confidence",
+        "gate",
+        "calculator",
+        "should"
+      ],
+      "foundAt": "2026-12-17T05:12:42.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/Mariowatson09/marvin-ai",
+      "title": "marvin-ai",
+      "url": "https://api.github.com/repos/Mariowatson09/marvin-ai",
+      "source": "GitHub",
+      "category": "AI工具",
+      "keywords": [
+        "marvin-ai"
+      ],
+      "foundAt": "2026-12-22T23:41:04.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/datagitbyte/soda-pdf-pro-12",
+      "title": "soda-pdf-pro-12",
+      "url": "https://api.github.com/repos/datagitbyte/soda-pdf-pro-12",
+      "source": "GitHub",
+      "category": "文件工具",
+      "keywords": [
+        "soda-pdf-pro-12"
+      ],
+      "foundAt": "2026-12-27T00:31:54.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/snaidu696/kofax-power-pdf-standard-5",
+      "title": "kofax-power-pdf-standard-5",
+      "url": "https://api.github.com/repos/snaidu696/kofax-power-pdf-standard-5",
+      "source": "GitHub",
+      "category": "文件工具",
+      "keywords": [
+        "kofax-power-pdf-standard-5"
+      ],
+      "foundAt": "2026-12-27T00:54:30.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/bayu-santos/pdf-reducer-pro-4",
+      "title": "pdf-reducer-pro-4",
+      "url": "https://api.github.com/repos/bayu-santos/pdf-reducer-pro-4",
+      "source": "GitHub",
+      "category": "文件工具",
+      "keywords": [
+        "pdf-reducer-pro-4"
+      ],
+      "foundAt": "2026-12-27T00:27:06.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/Riverbirdleaf/apowersoft-video-download-capture-pro",
+      "title": "apowersoft-video-download-capture-pro",
+      "url": "https://api.github.com/repos/Riverbirdleaf/apowersoft-video-download-capture-pro",
+      "source": "GitHub",
+      "category": "效率工具",
+      "keywords": [
+        "apowersoft-video-download-capture-pro"
+      ],
+      "foundAt": "2026-12-27T00:51:21.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+      "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "italy",
+        "drops",
+        "planned",
+        "data",
+        "center"
+      ],
+      "foundAt": "2026-12-29T15:34:40.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/randomNinja64/NyoCoder",
+      "title": "Show HN: NyoCoder – Agentic AI for Visual Studio 2005-2026 (Windows XP+)",
+      "url": "https://github.com/randomNinja64/NyoCoder",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "nyocoder",
+        "agentic",
+        "visual",
+        "studio"
+      ],
+      "foundAt": "2026-12-29T14:20:05.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/awesome-vale/awesome-vale",
+      "title": "Vale: Tools for checking Docs and AI writing",
+      "url": "https://github.com/awesome-vale/awesome-vale",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "vale",
+        "tools",
+        "checking",
+        "docs",
+        "writing"
+      ],
+      "foundAt": "2026-12-28T23:35:21.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -720,224 +1237,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://abacvia.com/calculators/eitc-cliff-calculator",
-      "title": "Show HN: EITC cliff calculator – where $1 of dividends triggers an 823,100% tax",
-      "url": "https://abacvia.com/calculators/eitc-cliff-calculator",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "eitc",
-        "cliff",
-        "calculator",
-        "where"
-      ],
-      "foundAt": "2026-12-31T07:11:25.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://varlig.com",
-      "title": "Notes App with Sidebar Calculator",
-      "url": "https://varlig.com",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "notes",
-        "app",
-        "sidebar",
-        "calculator"
-      ],
-      "foundAt": "2026-12-31T03:47:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://diggsey.github.io/blog/posts/how-do-you-know-its-zero",
-      "title": "A Calculator with Exact Precision",
-      "url": "https://diggsey.github.io/blog/posts/how-do-you-know-its-zero",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "calculator",
-        "exact",
-        "precision"
-      ],
-      "foundAt": "2026-12-30T02:51:40.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://tenmyth.com/bazi-calculator",
-      "title": "Show HN: Tenmyth – Ad-free BaZi calculator with VSOP87B solar terms and DST",
-      "url": "https://tenmyth.com/bazi-calculator",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "tenmyth",
-        "ad-free",
-        "bazi",
-        "calculator"
-      ],
-      "foundAt": "2026-12-29T08:18:51.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://roderickgreen.com/demos/circuit-equity",
-      "title": "Show HN: WebGPU exact poker hand equity calculator",
-      "url": "https://roderickgreen.com/demos/circuit-equity",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "webgpu",
-        "exact",
-        "poker",
-        "hand"
-      ],
-      "foundAt": "2026-12-28T18:27:42.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://lxmone.xyz/tools/ai-video-api-cost-calculator",
-      "title": "Show HN: AI Video API Cost Calculator (Seedance 2.6 4K, Wan 3.0, Kling 4.5, H3)",
-      "url": "https://lxmone.xyz/tools/ai-video-api-cost-calculator",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "video",
-        "api",
-        "cost",
-        "calculator"
-      ],
-      "foundAt": "2026-12-28T11:48:08.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/denniscorsi/free-time",
-      "title": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week",
-      "url": "https://github.com/denniscorsi/free-time",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "gave",
-        "two",
-        "agents",
-        "computer"
-      ],
-      "foundAt": "2026-12-27T20:20:56.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://tooltri.com",
-      "title": "Show HN: Tooltri – Free online calculators, PDF and developer tools",
-      "url": "https://tooltri.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "tooltri",
-        "free",
-        "online",
-        "calculators"
-      ],
-      "foundAt": "2026-12-27T16:05:26.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://twitter.com/tomkidner1/status/2131073574085513501",
-      "title": "The Wait Calculation: why \"let's wait for AI to get better\" is the wrong lesson",
-      "url": "https://twitter.com/tomkidner1/status/2131073574085513501",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "wait",
-        "calculation",
-        "why",
-        "let",
-        "get"
-      ],
-      "foundAt": "2026-12-26T12:12:17.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://homeofficepicks.com/tools/ergonomic-fit-calculator",
-      "title": "Show HN: A spec-verified desk and ergonomic chair fit calculator",
-      "url": "https://homeofficepicks.com/tools/ergonomic-fit-calculator",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "spec-verified",
-        "desk",
-        "ergonomic",
-        "chair"
-      ],
-      "foundAt": "2026-12-25T00:36:40.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://calcmint-woad.vercel.app",
-      "title": "Show HN: CalcMint – 14 finance and AI cost calculators (6.3 kB JavaScript)",
-      "url": "https://calcmint-woad.vercel.app",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "calcmint",
-        "finance",
-        "cost",
-        "calculators"
-      ],
-      "foundAt": "2026-12-24T07:20:25.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://antoinemopa.github.io/lunarsolve",
-      "title": "Show HN: I vibe coded my dream calculator that I wish I had in uni",
-      "url": "https://antoinemopa.github.io/lunarsolve",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "vibe",
-        "coded",
-        "dream",
-        "calculator"
-      ],
-      "foundAt": "2026-12-23T15:07:13.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://tokenhubs.dev",
-      "title": "Show HN: TokenHubs – Monthly LLM API cost calculator, shareable links",
-      "url": "https://tokenhubs.dev",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "tokenhubs",
-        "monthly",
-        "llm",
-        "api"
-      ],
-      "foundAt": "2026-12-22T15:10:25.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://www.gero.uz/verify",
       "title": "Collected 378 errors in fin math calculations and created a tool to detect them",
       "url": "https://www.gero.uz/verify",
@@ -952,138 +1251,6 @@
       ],
       "foundAt": "2026-12-22T05:27:56.000Z",
       "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://aiplandiff.com",
-      "title": "Show HN: AI Plan Diff – Compare AI subscription prices and usage limits",
-      "url": "https://aiplandiff.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "plan",
-        "diff",
-        "compare",
-        "subscription"
-      ],
-      "foundAt": "2026-12-19T23:19:34.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://remoteteamops.com/tools/biweekly-time-card-calculator",
-      "title": "Show HN: Biweekly Time Card Calculator – spreadsheet-style, zero-back end",
-      "url": "https://remoteteamops.com/tools/biweekly-time-card-calculator",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "biweekly",
-        "time",
-        "card",
-        "calculator"
-      ],
-      "foundAt": "2026-12-19T07:35:47.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://voltquote.axiom-studio.workers.dev",
-      "title": "VoltQuote – Free browser-based CCTV storage, PoE budget and quote calculator",
-      "url": "https://voltquote.axiom-studio.workers.dev",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "voltquote",
-        "free",
-        "browser-based",
-        "cctv",
-        "storage"
-      ],
-      "foundAt": "2026-12-18T07:37:11.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://pickle.com/m/eFmZ07cfaT_0Ykjny752Ew",
-      "title": "Customs calculator for US/EU low-value parcels after the 2025-26 rule changes",
-      "url": "https://pickle.com/m/eFmZ07cfaT_0Ykjny752Ew",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "customs",
-        "calculator",
-        "low-value",
-        "parcels",
-        "after"
-      ],
-      "foundAt": "2026-12-18T06:27:22.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://chadnauseam.com/coding/random/calculator-app",
-      "title": "\"A calculator app? Anyone could make that\" (2025)",
-      "url": "https://chadnauseam.com/coding/random/calculator-app",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "calculator",
-        "app",
-        "anyone",
-        "could",
-        "make"
-      ],
-      "foundAt": "2026-12-18T02:01:11.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/GorillaSapiens/Uge",
-      "title": "Uge – An exact rational and complex number calculator",
-      "url": "https://github.com/GorillaSapiens/Uge",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "uge",
-        "exact",
-        "rational",
-        "complex",
-        "number"
-      ],
-      "foundAt": "2026-12-17T06:34:51.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://huggingface.co/spaces/sriharsha-cr/execution-confidence-gate",
-      "title": "Execution Confidence Gate Calculator – should your agent act or escalate?",
-      "url": "https://huggingface.co/spaces/sriharsha-cr/execution-confidence-gate",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "execution",
-        "confidence",
-        "gate",
-        "calculator",
-        "should"
-      ],
-      "foundAt": "2026-12-17T05:12:42.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/Mariowatson09/marvin-ai",
-      "title": "marvin-ai",
-      "url": "https://api.github.com/repos/Mariowatson09/marvin-ai",
-      "source": "GitHub",
-      "category": "AI工具",
-      "keywords": [
-        "marvin-ai"
-      ],
-      "foundAt": "2026-12-22T23:41:04.000Z",
-      "score": 45,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -1109,45 +1276,6 @@
         "pdf-expert-mac-pro"
       ],
       "foundAt": "2026-12-27T00:29:29.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/bayu-santos/pdf-reducer-pro-4",
-      "title": "pdf-reducer-pro-4",
-      "url": "https://api.github.com/repos/bayu-santos/pdf-reducer-pro-4",
-      "source": "GitHub",
-      "category": "文件工具",
-      "keywords": [
-        "pdf-reducer-pro-4"
-      ],
-      "foundAt": "2026-12-27T00:27:06.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/datagitbyte/soda-pdf-pro-12",
-      "title": "soda-pdf-pro-12",
-      "url": "https://api.github.com/repos/datagitbyte/soda-pdf-pro-12",
-      "source": "GitHub",
-      "category": "文件工具",
-      "keywords": [
-        "soda-pdf-pro-12"
-      ],
-      "foundAt": "2026-12-27T00:31:54.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/snaidu696/kofax-power-pdf-standard-5",
-      "title": "kofax-power-pdf-standard-5",
-      "url": "https://api.github.com/repos/snaidu696/kofax-power-pdf-standard-5",
-      "source": "GitHub",
-      "category": "文件工具",
-      "keywords": [
-        "kofax-power-pdf-standard-5"
-      ],
-      "foundAt": "2026-12-27T00:54:30.000Z",
       "score": 45,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -1271,23 +1399,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://github.com/alex0com/AgentiSH",
-      "title": "Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox",
-      "url": "https://github.com/alex0com/AgentiSH",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "sloppy",
-        "vibez",
-        "ios",
-        "local"
-      ],
-      "foundAt": "2026-12-28T03:56:10.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
       "title": "Can You Convert a Bitcoin Mining Rig into an AI Compute Node?",
       "url": "https://d-central.tech/can-you-convert-bitcoin-mining-rig-to-ai-compute",
@@ -1385,19 +1496,6 @@
       ],
       "foundAt": "2026-12-14T16:01:18.000Z",
       "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/Riverbirdleaf/apowersoft-video-download-capture-pro",
-      "title": "apowersoft-video-download-capture-pro",
-      "url": "https://api.github.com/repos/Riverbirdleaf/apowersoft-video-download-capture-pro",
-      "source": "GitHub",
-      "category": "效率工具",
-      "keywords": [
-        "apowersoft-video-download-capture-pro"
-      ],
-      "foundAt": "2026-12-27T00:51:21.000Z",
-      "score": 45,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -2375,108 +2473,6 @@
         "all"
       ],
       "foundAt": "2026-12-21T15:18:05.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead",
-      "title": "AI agents told to research chips, instead made music and staged a wedding",
-      "url": "https://www.washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "agents",
-        "told",
-        "research",
-        "chips",
-        "instead"
-      ],
-      "foundAt": "2026-12-21T13:11:42.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/CryogenicPlanet/agent-compress",
-      "title": "Show HN: Agent-compress – open-source tool to shrink AI agent chats on macOS",
-      "url": "https://github.com/CryogenicPlanet/agent-compress",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "agent-compress",
-        "open-source",
-        "tool",
-        "shrink"
-      ],
-      "foundAt": "2026-12-21T07:43:15.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/sigmashakeinc/sigmashake",
-      "title": "Show HN: Open-source guardrails for AI coding agents",
-      "url": "https://github.com/sigmashakeinc/sigmashake",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "open-source",
-        "guardrails",
-        "coding",
-        "agents"
-      ],
-      "foundAt": "2026-12-21T03:50:33.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
-      "title": "He Built an AI Tool to Fix Networks. Hackers Turned It into a Weapon",
-      "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "built",
-        "tool",
-        "fix",
-        "networks",
-        "hackers"
-      ],
-      "foundAt": "2026-12-21T02:13:55.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://hbr.org/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill",
-      "title": "AI Is Making Risk Tolerance a Core Leadership Skill",
-      "url": "https://hbr.org/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "making",
-        "risk",
-        "tolerance",
-        "core",
-        "leadership"
-      ],
-      "foundAt": "2026-12-20T16:32:24.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "whistleblower",
-        "warns",
-        "faa",
-        "hasty",
-        "rollout"
-      ],
-      "foundAt": "2026-12-18T19:32:48.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
