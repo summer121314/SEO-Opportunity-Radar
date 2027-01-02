@@ -1,6 +1,74 @@
 {
-  "updatedAt": "2027-01-01T09:55:23.845Z",
+  "updatedAt": "2027-01-02T09:20:32.136Z",
   "items": [
+    {
+      "id": "https://www.youtube.com/watch",
+      "title": "Lego Analog calculator (BDP) [video]",
+      "url": "https://www.youtube.com/watch",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "lego",
+        "analog",
+        "calculator",
+        "bdp",
+        "video"
+      ],
+      "foundAt": "2026-10-03T12:07:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.local.link",
+      "title": "Show HN: Local Link – Portable AI Agents (MIT/Apache)",
+      "url": "https://www.local.link",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "local",
+        "link",
+        "portable",
+        "agents"
+      ],
+      "foundAt": "2027-01-01T19:03:23.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/ossianericson/netsentinel",
+      "title": "Show HN: NetSentinel – my network dropped every minute, so I built this tool",
+      "url": "https://github.com/ossianericson/netsentinel",
+      "source": "Hacker News",
+      "category": "效率工具",
+      "keywords": [
+        "show",
+        "netsentinel",
+        "network",
+        "dropped",
+        "every"
+      ],
+      "foundAt": "2027-01-01T16:03:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://tradingaihub.com/blog/finance-ai-agent-tools-2026-in-data",
+      "title": "State of Finance AI Agent Tools: 2026 in Data",
+      "url": "https://tradingaihub.com/blog/finance-ai-agent-tools-2026-in-data",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "state",
+        "finance",
+        "agent",
+        "tools",
+        "data"
+      ],
+      "foundAt": "2027-01-01T14:01:21.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
     {
       "id": "https://induwara.lk/tools/ai-mfu-calculator",
       "title": "AI Model FLOPs Utilization (MFU) Calculator",
@@ -32,19 +100,6 @@
         "image"
       ],
       "foundAt": "2027-01-01T06:00:27.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://coolmaths.ai",
-      "title": "CoolMaths AI",
-      "url": "https://coolmaths.ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "coolmaths"
-      ],
-      "foundAt": "2026-12-31T22:55:23.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -83,23 +138,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.bostonglobe.com/2026/12/31/business/ai-math-tutor-teacher-umass",
-      "title": "AI is good at math. Can it teach it, too?",
-      "url": "https://www.bostonglobe.com/2026/12/31/business/ai-math-tutor-teacher-umass",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "good",
-        "math",
-        "can",
-        "teach",
-        "too"
-      ],
-      "foundAt": "2026-12-31T14:29:17.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "title": "California outlaws free AI tools that won't tag your pictures",
       "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
@@ -113,23 +151,6 @@
         "won"
       ],
       "foundAt": "2026-12-31T08:00:01.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/Parad0x-Labs/vool",
-      "title": "VOOL Goblin – Native, local-first AI agent workspace (Tauri, Rust)",
-      "url": "https://github.com/Parad0x-Labs/vool",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "vool",
-        "goblin",
-        "native",
-        "local-first",
-        "agent"
-      ],
-      "foundAt": "2026-12-31T06:06:30.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -267,19 +288,19 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-      "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-      "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+      "id": "https://temanashi.pages.dev/tool",
+      "title": "Show HN: Convert Japanese invoice PDFs to CSV in the browser, no upload",
+      "url": "https://temanashi.pages.dev/tool",
       "source": "Hacker News",
-      "category": "AI工具",
+      "category": "文件工具",
       "keywords": [
-        "new",
-        "tool",
-        "spots",
-        "heart",
-        "inflammation"
+        "show",
+        "convert",
+        "japanese",
+        "invoice",
+        "pdfs"
       ],
-      "foundAt": "2026-12-29T17:11:01.000Z",
+      "foundAt": "2027-01-01T14:36:26.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -348,23 +369,6 @@
         "json"
       ],
       "foundAt": "2026-12-28T17:05:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/alex0com/AgentiSH",
-      "title": "Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox",
-      "url": "https://github.com/alex0com/AgentiSH",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "sloppy",
-        "vibez",
-        "ios",
-        "local"
-      ],
-      "foundAt": "2026-12-28T03:56:10.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -488,23 +492,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://www.youtube.com/watch",
-      "title": "Lego Analog calculator (BDP) [video]",
-      "url": "https://www.youtube.com/watch",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "lego",
-        "analog",
-        "calculator",
-        "bdp",
-        "video"
-      ],
-      "foundAt": "2026-10-03T12:07:12.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://google.github.io/tenji",
       "title": "Tenji – Japanese Text-to-Braille Converter",
       "url": "https://google.github.io/tenji",
@@ -534,6 +521,122 @@
         "tool"
       ],
       "foundAt": "2026-12-12T11:27:47.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://zippixo.com/tool/crypto-currency-converter",
+      "title": "Crypto Currency Converter – Free Online Tool – Zippixo",
+      "url": "https://zippixo.com/tool/crypto-currency-converter",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "crypto",
+        "currency",
+        "converter",
+        "free",
+        "online"
+      ],
+      "foundAt": "2026-12-12T11:27:03.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://zippixo.com/tool/currency-converter",
+      "title": "Currency Converter",
+      "url": "https://zippixo.com/tool/currency-converter",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "currency",
+        "converter"
+      ],
+      "foundAt": "2026-12-12T04:21:47.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://birdspeech.mitpit.com",
+      "title": "Show HN: Speech to Bird Song Converter",
+      "url": "https://birdspeech.mitpit.com",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "speech",
+        "bird",
+        "song",
+        "converter"
+      ],
+      "foundAt": "2026-12-11T00:09:39.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://structurify.io/en/pptx-fidelity",
+      "title": "Show HN: Browser PPTX viewer and PDF export beat many office suites in fidelity",
+      "url": "https://structurify.io/en/pptx-fidelity",
+      "source": "Hacker News",
+      "category": "文件工具",
+      "keywords": [
+        "show",
+        "browser",
+        "pptx",
+        "viewer",
+        "pdf"
+      ],
+      "foundAt": "2026-12-06T14:33:53.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://offlaneai.com",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "tools",
+        "run",
+        "browser",
+        "via"
+      ],
+      "foundAt": "2026-12-04T20:58:12.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://foshanfurniture.app",
+      "title": "Show HN: Foshan Furniture 2027 Landed Cost Calculator and Neutral Sourcing Index",
+      "url": "https://foshanfurniture.app",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "foshan",
+        "furniture",
+        "landed",
+        "cost"
+      ],
+      "foundAt": "2027-01-02T09:05:43.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.folklore.org/Calculator_Construction_Set.html",
+      "title": "The Steve Jobs Roll Your Own Calculator Construction Set",
+      "url": "https://www.folklore.org/Calculator_Construction_Set.html",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "steve",
+        "jobs",
+        "roll",
+        "your",
+        "own"
+      ],
+      "foundAt": "2027-01-02T00:43:10.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -620,23 +723,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://github.com/denniscorsi/free-time",
-      "title": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week",
-      "url": "https://github.com/denniscorsi/free-time",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "gave",
-        "two",
-        "agents",
-        "computer"
-      ],
-      "foundAt": "2026-12-27T20:20:56.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://tooltri.com",
       "title": "Show HN: Tooltri – Free online calculators, PDF and developer tools",
       "url": "https://tooltri.com",
@@ -650,23 +736,6 @@
         "calculators"
       ],
       "foundAt": "2026-12-27T16:05:26.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://twitter.com/tomkidner1/status/2131073574085513501",
-      "title": "The Wait Calculation: why \"let's wait for AI to get better\" is the wrong lesson",
-      "url": "https://twitter.com/tomkidner1/status/2131073574085513501",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "wait",
-        "calculation",
-        "why",
-        "let",
-        "get"
-      ],
-      "foundAt": "2026-12-26T12:12:17.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -858,6 +927,23 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
+      "id": "https://github.com/narkco-kang/dutybom-cli",
+      "title": "Show HN: DutyBOM – Python Decimal calculator for Section 232 <15% BOM math",
+      "url": "https://github.com/narkco-kang/dutybom-cli",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "show",
+        "dutybom",
+        "python",
+        "decimal",
+        "calculator"
+      ],
+      "foundAt": "2026-12-16T22:07:45.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
       "id": "https://api.github.com/repos/Mariowatson09/marvin-ai",
       "title": "marvin-ai",
       "url": "https://api.github.com/repos/Mariowatson09/marvin-ai",
@@ -907,6 +993,147 @@
       ],
       "foundAt": "2026-12-27T00:27:06.000Z",
       "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/luprakash/puma-pdf-ocr-pro",
+      "title": "puma-pdf-ocr-pro",
+      "url": "https://api.github.com/repos/luprakash/puma-pdf-ocr-pro",
+      "source": "GitHub",
+      "category": "文件工具",
+      "keywords": [
+        "puma-pdf-ocr-pro"
+      ],
+      "foundAt": "2026-12-27T00:43:02.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://api.github.com/repos/CarlosSoft813/pdf-expert-mac-pro",
+      "title": "pdf-expert-mac-pro",
+      "url": "https://api.github.com/repos/CarlosSoft813/pdf-expert-mac-pro",
+      "source": "GitHub",
+      "category": "文件工具",
+      "keywords": [
+        "pdf-expert-mac-pro"
+      ],
+      "foundAt": "2026-12-27T00:29:29.000Z",
+      "score": 45,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://coolmaths.ai",
+      "title": "CoolMaths AI",
+      "url": "https://coolmaths.ai",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "coolmaths"
+      ],
+      "foundAt": "2026-12-31T22:55:23.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.bostonglobe.com/2026/12/31/business/ai-math-tutor-teacher-umass",
+      "title": "AI is good at math. Can it teach it, too?",
+      "url": "https://www.bostonglobe.com/2026/12/31/business/ai-math-tutor-teacher-umass",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "good",
+        "math",
+        "can",
+        "teach",
+        "too"
+      ],
+      "foundAt": "2026-12-31T14:29:17.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/Parad0x-Labs/vool",
+      "title": "VOOL Goblin – Native, local-first AI agent workspace (Tauri, Rust)",
+      "url": "https://github.com/Parad0x-Labs/vool",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "vool",
+        "goblin",
+        "native",
+        "local-first",
+        "agent"
+      ],
+      "foundAt": "2026-12-31T06:06:30.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+      "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+      "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "new",
+        "tool",
+        "spots",
+        "heart",
+        "inflammation"
+      ],
+      "foundAt": "2026-12-29T17:11:01.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/alex0com/AgentiSH",
+      "title": "Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox",
+      "url": "https://github.com/alex0com/AgentiSH",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "sloppy",
+        "vibez",
+        "ios",
+        "local"
+      ],
+      "foundAt": "2026-12-28T03:56:10.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://github.com/denniscorsi/free-time",
+      "title": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week",
+      "url": "https://github.com/denniscorsi/free-time",
+      "source": "Hacker News",
+      "category": "AI工具",
+      "keywords": [
+        "show",
+        "gave",
+        "two",
+        "agents",
+        "computer"
+      ],
+      "foundAt": "2026-12-27T20:20:56.000Z",
+      "score": 32,
+      "evidence": "公开发布线索，未验证自然搜索流量"
+    },
+    {
+      "id": "https://twitter.com/tomkidner1/status/2131073574085513501",
+      "title": "The Wait Calculation: why \"let's wait for AI to get better\" is the wrong lesson",
+      "url": "https://twitter.com/tomkidner1/status/2131073574085513501",
+      "source": "Hacker News",
+      "category": "计算器",
+      "keywords": [
+        "wait",
+        "calculation",
+        "why",
+        "let",
+        "get"
+      ],
+      "foundAt": "2026-12-26T12:12:17.000Z",
+      "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
@@ -970,88 +1197,6 @@
         "writing"
       ],
       "foundAt": "2026-12-28T23:35:21.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://zippixo.com/tool/crypto-currency-converter",
-      "title": "Crypto Currency Converter – Free Online Tool – Zippixo",
-      "url": "https://zippixo.com/tool/crypto-currency-converter",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "crypto",
-        "currency",
-        "converter",
-        "free",
-        "online"
-      ],
-      "foundAt": "2026-12-12T11:27:03.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://zippixo.com/tool/currency-converter",
-      "title": "Currency Converter",
-      "url": "https://zippixo.com/tool/currency-converter",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "currency",
-        "converter"
-      ],
-      "foundAt": "2026-12-12T04:21:47.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://birdspeech.mitpit.com",
-      "title": "Show HN: Speech to Bird Song Converter",
-      "url": "https://birdspeech.mitpit.com",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "speech",
-        "bird",
-        "song",
-        "converter"
-      ],
-      "foundAt": "2026-12-11T00:09:39.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://structurify.io/en/pptx-fidelity",
-      "title": "Show HN: Browser PPTX viewer and PDF export beat many office suites in fidelity",
-      "url": "https://structurify.io/en/pptx-fidelity",
-      "source": "Hacker News",
-      "category": "文件工具",
-      "keywords": [
-        "show",
-        "browser",
-        "pptx",
-        "viewer",
-        "pdf"
-      ],
-      "foundAt": "2026-12-06T14:33:53.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://offlaneai.com",
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "url": "https://offlaneai.com",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "tools",
-        "run",
-        "browser",
-        "via"
-      ],
-      "foundAt": "2026-12-04T20:58:12.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -1254,32 +1399,6 @@
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
     {
-      "id": "https://api.github.com/repos/luprakash/puma-pdf-ocr-pro",
-      "title": "puma-pdf-ocr-pro",
-      "url": "https://api.github.com/repos/luprakash/puma-pdf-ocr-pro",
-      "source": "GitHub",
-      "category": "文件工具",
-      "keywords": [
-        "puma-pdf-ocr-pro"
-      ],
-      "foundAt": "2026-12-27T00:43:02.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/CarlosSoft813/pdf-expert-mac-pro",
-      "title": "pdf-expert-mac-pro",
-      "url": "https://api.github.com/repos/CarlosSoft813/pdf-expert-mac-pro",
-      "source": "GitHub",
-      "category": "文件工具",
-      "keywords": [
-        "pdf-expert-mac-pro"
-      ],
-      "foundAt": "2026-12-27T00:29:29.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
       "id": "https://lackofimagination.org/2026/12/agents-are-users-too",
       "title": "Agents are users too: What AI agents love and hate about my library",
       "url": "https://lackofimagination.org/2026/12/agents-are-users-too",
@@ -1429,23 +1548,6 @@
         "management"
       ],
       "foundAt": "2026-12-19T20:16:01.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://github.com/narkco-kang/dutybom-cli",
-      "title": "Show HN: DutyBOM – Python Decimal calculator for Section 232 <15% BOM math",
-      "url": "https://github.com/narkco-kang/dutybom-cli",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "dutybom",
-        "python",
-        "decimal",
-        "calculator"
-      ],
-      "foundAt": "2026-12-16T22:07:45.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     },
@@ -2380,99 +2482,6 @@
         "calculator"
       ],
       "foundAt": "2026-12-08T05:05:37.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://adaysince.com",
-      "title": "Show HN: Days Since Calculator",
-      "url": "https://adaysince.com",
-      "source": "Hacker News",
-      "category": "计算器",
-      "keywords": [
-        "show",
-        "days",
-        "since",
-        "calculator"
-      ],
-      "foundAt": "2026-12-06T17:17:36.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/RealDeerCall/PDF-Text-Table-Batch-Extractor",
-      "title": "PDF-Text-Table-Batch-Extractor",
-      "url": "https://api.github.com/repos/RealDeerCall/PDF-Text-Table-Batch-Extractor",
-      "source": "GitHub",
-      "category": "文件工具",
-      "keywords": [
-        "pdf-text-table-batch-extractor"
-      ],
-      "foundAt": "2026-12-13T11:58:27.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://api.github.com/repos/MountainNinjaName/Lossless-MP4-Trim-Cut-Tool",
-      "title": "Lossless-MP4-Trim-Cut-Tool",
-      "url": "https://api.github.com/repos/MountainNinjaName/Lossless-MP4-Trim-Cut-Tool",
-      "source": "GitHub",
-      "category": "效率工具",
-      "keywords": [
-        "lossless-mp4-trim-cut-tool"
-      ],
-      "foundAt": "2026-12-13T11:57:20.000Z",
-      "score": 45,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
-      "title": "OpenAI's experimental model agents create an AI daughter, organize a wedding",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "openai",
-        "experimental",
-        "model",
-        "agents",
-        "create"
-      ],
-      "foundAt": "2026-12-21T17:06:31.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://david.vornholt.online/posts/review-loop-ran-for-46-hours",
-      "title": "I told an AI reviewer to stop when the code was clean. It ran for 46 hours",
-      "url": "https://david.vornholt.online/posts/review-loop-ran-for-46-hours",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "told",
-        "reviewer",
-        "stop",
-        "when",
-        "code"
-      ],
-      "foundAt": "2026-12-21T15:22:34.000Z",
-      "score": 32,
-      "evidence": "公开发布线索，未验证自然搜索流量"
-    },
-    {
-      "id": "https://olivares.ai",
-      "title": "Show HN: Olivares AI, a Linux server for all the AI and local models",
-      "url": "https://olivares.ai",
-      "source": "Hacker News",
-      "category": "AI工具",
-      "keywords": [
-        "show",
-        "olivares",
-        "linux",
-        "server",
-        "all"
-      ],
-      "foundAt": "2026-12-21T15:18:05.000Z",
       "score": 32,
       "evidence": "公开发布线索，未验证自然搜索流量"
     }
